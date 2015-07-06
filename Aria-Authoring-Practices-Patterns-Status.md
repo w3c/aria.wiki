@@ -15,7 +15,7 @@
 |Grid (Simple Data Tables)   |   |   |   |
 |Actionable, Sortable Column Headers in Grid   |   |   |   |
 |Landmarks   |   |   |   |
-|Links   | Y  |Y   |   |
+|Links   | Y  |Y   |  Y |
 |Listbox   |   |   |   |
 |Media Player   |   |   |   |
 |Menu or Menu bar   |   |   |   |
@@ -26,7 +26,7 @@
 |Site Navigator - general   |   |   |   |
 |Site Navigator - tree   |   |   |   |
 |Site Navigator - Tabbed Style   |   |   |   |
-|Slider   | Y  | Y  |   |
+|Slider   | Y  | Y  | Y  |
 |Slider (Multi-Thumb)   | Y  |  Y |   |
 |Spinbutton   | Y  | Y  |   |
 |Tab panel   |   |   |   |
