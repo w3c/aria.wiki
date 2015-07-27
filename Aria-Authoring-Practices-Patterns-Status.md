@@ -1,10 +1,10 @@
 |Pattern|Reviewed|Edits Made|Code Example|
 |---|---|---|---|
 |Accordion  |   |   |   |
-|Alert   | Y  | Y  |   |
+|Alert   | Y  | Y  | Michiel  |
 |Alert Dialog or Message Dialog   |   |   |   |
 |Auto Complete   |   |   |   |
-|Button   | Y  | Y  |   |
+|Button   | Y  | Y  | Y |
 |Checkbox   | Y  |  Y |   |
 |Combo Box   |   |   |   |
 |Date Picker   |   |   |   |
@@ -28,7 +28,7 @@
 |Site Navigator - Tabbed Style   |   |   |   |
 |Slider   | Y  | Y  | Y  |
 |Slider (Multi-Thumb)   | Y  |  Y |   |
-|Spinbutton   | Y  | Y  |   |
+|Spinbutton   | Y  | Y  | Michiel  |
 |Tab panel   |   |   |   |
 |Tool Bar   |   |   |   |
 |Tooltip Widget   | Y  | Y  |   |
