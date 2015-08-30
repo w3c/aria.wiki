@@ -1,3 +1,5 @@
+=== Design pattern status ===
+
 |Pattern|Reviewed|Edits Made|Code Example|
 |---|---|---|---|
 |Accordion  |   |   |   |
