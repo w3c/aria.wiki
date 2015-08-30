@@ -1,4 +1,4 @@
-=== Design pattern status ===
+### Design pattern status###
 
 |Pattern|Reviewed|Edits Made|Code Example|
 |---|---|---|---|
