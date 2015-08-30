@@ -39,4 +39,13 @@
 |Window Splitter   | Y  | Y  |   |
 |Wizard   |   |   |   |
 
+###Review plan###
+
+The taskforce is reviewing the design pattern sections of the APG  in the following sequence.
+
+1link
+1button
+2checkbox
+3radiobutton/Radio group
+
 
