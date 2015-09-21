@@ -23,7 +23,7 @@ The following table shows the status of work on each APG design pattern section.
 |Listbox   |   |   |   |
 |Media Player   |   |   |   |
 |Menu or Menu bar   |   |   |   |
-|Menu Button   |   |   |   |
+|Menu Button   | Y  |   |   |
 |popup Help   |   |   |   |
 |Radio Group   | Y  | Y  |   |
 |Rich Text Editor   |   |   |   |
