@@ -35,7 +35,7 @@ The following table shows the status of work on each APG design pattern section.
 |Spinbutton   | Y  | Y  | Michiel  |
 |Tab panel   |   |   |   |
 |Tool Bar   |   |   |   |
-|Tooltip Widget   | Y  | Y  |   |
+|Tooltip Widget   | Y  | Y  | Michiel  |
 |tree grid   |   |   |   |
 |Tree view   |   |   |   |
 |Window Splitter   | Y  | Y  |   |
