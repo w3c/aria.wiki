@@ -14,7 +14,7 @@ The following table shows the status of work on each APG design pattern section.
 |Date Picker   |   |   |   |
 |Dialog (modal)   |   |   |   |
 |Dialog (non-Modal)   |   |   |   |
-|Dialog (tooltip)   | Y  | Y  |   |
+|Dialog (tooltip)   |   |   |   |
 |Drag And Drop   |   |   |   |
 |Grid (Simple Data Tables)   |   |   |   |
 |Actionable, Sortable Column Headers in Grid   |   |   |   |
