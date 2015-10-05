@@ -33,11 +33,11 @@ The following table shows the status of work on each APG design pattern section.
 |Slider   | Y  | Y  | Y  |
 |Slider (Multi-Thumb)   | Y  |  Y |   |
 |Spinbutton   | Y  | Y  | (Michiel)  |
-|Tab panel   |   |   |   |
+|Tab panel   | Y  |   |   |
 |Tool Bar   |   |   |   |
 |Tooltip Widget   | Y  | Y  | (Michiel)  |
 |tree grid   |   |   |   |
-|Tree view   |   |   |   |
+|Tree view   | Y  |   |   |
 |Window Splitter   | Y  | Y  |   |
 |Wizard   |   |   |   |
 
