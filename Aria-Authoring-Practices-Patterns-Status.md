@@ -5,7 +5,7 @@ The following table shows the status of work on each APG design pattern section.
 |Pattern|Reviewed|Edits Done|Example Coded|
 |---|---|---|---|
 |Accordion  |   |   |   |
-|Alert   | Y  | Y  | Michiel  |
+|Alert   | Y  | Y  | Y  |
 |Alert Dialog or Message Dialog   |   |   |   |
 |Auto Complete   |   |   |   |
 |Button   | Y  | Y  | Y |
