@@ -8,22 +8,22 @@ The following table shows the status of work on each APG design pattern section.
 |Alert   | Y  | Y  | Y  |
 |Alert Dialog or Message Dialog   |   |   |   |
 |Auto Complete   |   |   |   |
-|Button   | Y  | Y  | Y |
+|Button   | Y  | Y  | Y (needs template update) |
 |Checkbox   | Y  |  Y | Jemma/Jon  |
 |Combo Box   |   |   |   |
 |Date Picker   |   |   |   |
-|Dialog (modal)   |   |   |   |
+|Dialog (modal)   | Y |   |   |
 |Dialog (non-Modal)   |   |   |   |
 |Dialog (tooltip)   |   |   |   |
 |Drag And Drop   |   |   |   |
 |Grid (Simple Data Tables)   |   |   |   |
 |Actionable, Sortable Column Headers in Grid   |   |   |   |
 |Landmarks   | Y  | Jon G  |   |
-|Links   | Y  |Y   |  Y |
-|Listbox   |   |   |   |
+|Links   | Y  |Y   |  Y (needs template update) |
+|Listbox   | Y |   |   |
 |Media Player   |   |   |   |
-|Menu or Menu bar   |   |   |   |
-|Menu Button   | Y  |   |   |
+|Menu or Menu bar   | Y | Y |   |
+|Menu Button   | Y  | Y |   |
 |popup Help   |   |   |   |
 |Radio Group   | Y  | Y  | Jemma/Jon  |
 |Rich Text Editor   |   |   |   |
