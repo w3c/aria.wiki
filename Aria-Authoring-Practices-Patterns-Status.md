@@ -18,12 +18,12 @@ The following table shows the status of work on each APG design pattern section.
 |Drag And Drop   |   |   |   |
 |Grid (Simple Data Tables)   |   |   |   |
 |Actionable, Sortable Column Headers in Grid   |   |   |   |
-|Landmarks   | Y  | Jon G  |   |
+|Landmarks   | Y  | Jon G / Ann  |   |
 |Links   | Y  |Y   |  Y (needs template update) |
 |Listbox   | Y |   |   |
 |Media Player   |   |   |   |
-|Menu or Menu bar   | Y | Y |   |
-|Menu Button   | Y  | Y |   |
+|Menu or Menu bar   | Y | Y | (Jemma/Jon)  |
+|Menu Button   | Y  | Y | (Jemma/Jon)  |
 |popup Help   |   |   |   |
 |Radio Group   | Y  | Y  | Jemma/Jon  |
 |Rich Text Editor   |   |   |   |
