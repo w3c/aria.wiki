@@ -9,7 +9,7 @@ The following table shows the status of work on each APG design pattern section.
 |Alert Dialog or Message Dialog   |   |   |   |
 |Auto Complete   |   |   |   |
 |Button   | Y  | Y  | Y (needs template update) |
-|Checkbox   | Y  |  Y | Jemma/Jon  |
+|Checkbox   | Y  |  Y | Y  |
 |Combo Box   |   |   |   |
 |Date Picker   |   |   |   |
 |Dialog (modal)   | Y |   |   |
