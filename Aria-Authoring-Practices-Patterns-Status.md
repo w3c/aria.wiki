@@ -25,7 +25,7 @@ The following table shows the status of work on each APG design pattern section.
 |Menu or Menu bar   | Y | Y | (Jemma/Jon)  |
 |Menu Button   | Y  | Y | (Jemma/Jon)  |
 |popup Help   |   |   |   |
-|Radio Group   | Y  | Y  | Jemma/Jon  |
+|Radio Group   | Y  | Y  | Y  |
 |Rich Text Editor   |   |   |   |
 |Site Navigator - general   |   |   |   |
 |Site Navigator - tree   |   |   |   |
