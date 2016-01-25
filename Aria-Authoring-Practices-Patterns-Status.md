@@ -10,7 +10,7 @@ The following table shows the status of work on each APG design pattern section.
 |Auto Complete   |   |   |   |
 |Button   | Y  | Y  | Y (needs template update) |
 |Checkbox   | Y  |  Y | Y  |
-|Combo Box   |   |   |   |
+|Combo Box   |   |   | JG  |
 |Date Picker   |   |   |   |
 |Dialog (modal)   | Y |   |   |
 |Dialog (non-Modal)   |   |   |   |
