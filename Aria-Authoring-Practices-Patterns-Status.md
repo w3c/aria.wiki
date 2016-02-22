@@ -59,18 +59,18 @@ The taskforce is reviewing the design pattern sections of the APG  in the follow
 1. menubutton (*)
 1. Listbox
 1. TreeView (*)
-1. autocomplete
-1. combobox
+1. toolbar (*)
 1. tabpanel
-1. toolbar
-1. landmarks
+1. accordion
+1. Hide/Show or disclosure pattern (new)
 1. dialog_modal (*)
+1. dialog_nonmodal (*)
 1. alertdialog
 1. dialog_tooltip
 1. popup help
-1. dialog_nonmodal (*)
-1. Hide/Show or disclosure pattern (new)
-1. accordion
+1. landmarks
+1. combobox
+1. autocomplete
 1. grid
 1. sortable grid
 1. treegridd
