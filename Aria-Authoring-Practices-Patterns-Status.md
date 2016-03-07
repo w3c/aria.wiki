@@ -8,7 +8,7 @@ The following table shows the status of work on each APG design pattern section.
 |Alert   | Y  | Y  | Y  |
 |Alert Dialog or Message Dialog   |   |   |   |
 |Auto Complete   |   |   |   |
-|Button   | Y  | Y  | Y (needs template update) |
+|Button   | Y  | Y  | Y |
 |Checkbox   | Y  |  Y | Y  |
 |Combo Box   |   |   | JG  |
 |Date Picker   |   |   |   |
@@ -19,7 +19,7 @@ The following table shows the status of work on each APG design pattern section.
 |Grid (Simple Data Tables)   |   |   |   |
 |Actionable, Sortable Column Headers in Grid   |   |   |   |
 |Landmarks   | Y  | Jon G / Ann  |   |
-|Links   | Y  |Y   |  Y (needs template update) |
+|Links   | Y  |Y   |  Y  |
 |Listbox   | Y |   |   |
 |Media Player   |   |   |   |
 |Menu or Menu bar   | Y | Y | (Jemma/Jon)  |
