@@ -33,7 +33,7 @@ The following table shows the status of work on each APG design pattern section.
 |Slider   | Y  | Y  | Y  |
 |Slider (Multi-Thumb)   | Y  |  Y |   |
 |Spinbutton   | Y  | Y  | (Michiel)  |
-|Tab panel   | Y  | Y  | Y pending orientation issue [issue related to tabpanel](https://github.com/w3c/aria/issues/204) |
+|Tab panel   | Y  | Y pending orientation issue [issue related to tabpanel](https://github.com/w3c/aria/issues/204) | MB |
 |Tool Bar   | Y  | Y  | Y  |
 |Tooltip Widget   | Y  | Y  | (Michiel)  |
 |tree grid   |   |   |   |
