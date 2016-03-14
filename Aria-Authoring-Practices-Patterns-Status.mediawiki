@@ -1,4 +1,4 @@
-### Design pattern status###
+== Design pattern status ==
 
 The following table shows the status of work on each APG design pattern section. It is arranged by pattern. The section following the table shows the order in which the taskforce will be reviewing the patterns.
 {|
@@ -136,7 +136,11 @@ The following table shows the status of work on each APG design pattern section.
 |   
 |   
 |   
-|-!Slider   | Y  | Y  | Y  |
+|-
+!Slider   
+| Y  
+| Y  
+| Y  
 |-
 !Slider (Multi-Thumb)   
 | Y  
@@ -187,40 +191,40 @@ The following table shows the status of work on each APG design pattern section.
 
 The taskforce is reviewing the design pattern sections of the APG  in the following sequence. Patterns marked with an asterisk have been reviewed.
 
-1. link (*)
-1. button (*)
-1. checkbox (*) 
-1. radiobutton/Radio group (*) 
-1. spinbutton (*)
-1. slider (*)
-1. slider two thumb (*)
-1. alert (*)
-1. tooltip (*)
-1. windowsplitter (*)
-1. Menu or Menu bar (*)
-1. menubutton (*)
-1. Listbox (*)
-1. TreeView (*)
-1. toolbar (*)
-1. tabpanel (*)
-1. accordion (*)
-1. Hide/Show or disclosure pattern (new) (*)
-1. dialog_modal (*)
-1. dialog_nonmodal (*)
-1. alertdialog
-1. dialog_tooltip
-1. popup help
-1. landmarks
-1. grid
-1. sortable grid
-1. treegridd
-1. combobox
-1. autocomplete
-1. datepicker
-1. Site_Navigator_General
-1. Site_Navigator_Tabbed_Style
-1. Site_Navigator_Tree
-1. wizard
-1. draganddrop
-1. richtext
-1. mediaplayer
+# link (*)
+# button (*)
+# checkbox (*) 
+# radiobutton/Radio group (*) 
+# spinbutton (*)
+# slider (*)
+# slider two thumb (*)
+# alert (*)
+# tooltip (*)
+# windowsplitter (*)
+# Menu or Menu bar (*)
+# menubutton (*)
+# Listbox (*)
+# TreeView (*)
+# toolbar (*)
+# tabpanel (*)
+# accordion (*)
+# Hide/Show or disclosure pattern (new) (*)
+# dialog_modal (*)
+# dialog_nonmodal (*)
+# alertdialog
+# dialog_tooltip
+# popup help
+# landmarks
+# grid
+# sortable grid
+# treegridd
+# combobox
+# autocomplete
+# datepicker
+# Site_Navigator_General
+# Site_Navigator_Tabbed_Style
+# Site_Navigator_Tree
+# wizard
+# draganddrop
+# richtext
+# mediaplayer
