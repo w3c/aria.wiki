@@ -2,9 +2,20 @@
 
 The following table shows the status of work on each APG design pattern section. It is arranged by pattern. The section following the table shows the order in which the taskforce will be reviewing the patterns.
 {|
-|-!Pattern !Reviewed !Edits Done !Example Coded|
-|-!Accordion  |   |   | IP  |
-|-!Alert   | Y  | Y  | Y  |
+!Pattern 
+!Reviewed 
+!Edits Done 
+!Example Coded
+|-
+!Accordion  
+|   
+|   
+| IP  
+|-
+!Alert   
+| Y  
+| Y  
+| Y  
 |-!Alert Dialog or Message Dialog   |   |   |   |
 |-!Auto Complete   |   |   |   |
 |-!Button   | Y  | Y  | Y |
