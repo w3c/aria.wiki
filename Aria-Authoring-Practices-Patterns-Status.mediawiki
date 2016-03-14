@@ -1,7 +1,7 @@
 ### Design pattern status###
 
 The following table shows the status of work on each APG design pattern section. It is arranged by pattern. The section following the table shows the order in which the taskforce will be reviewing the patterns.
-
+{|
 !Pattern !Reviewed !Edits Done !Example Coded|
 !Accordion  |   |   | IP  |
 !Alert   | Y  | Y  | Y  |
@@ -39,7 +39,7 @@ The following table shows the status of work on each APG design pattern section.
 !Tree view   | Y  | Y  | Jemma  |
 !Window Splitter   | Y  | Y  |   |
 !Wizard   |   |   |   |
-
+|}
 ###Review plan###
 
 The taskforce is reviewing the design pattern sections of the APG  in the following sequence. Patterns marked with an asterisk have been reviewed.
