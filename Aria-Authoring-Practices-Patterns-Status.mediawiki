@@ -7,7 +7,7 @@ The following table shows the status of work on each APG design pattern section.
 !Edits Done 
 !Example Coded
 |-
-!Accordion  
+!style="text-align:left;"|Accordion  
 |   
 |   
 | IP  
