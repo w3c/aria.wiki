@@ -1,13 +1,13 @@
 == Design pattern status ==
 
 The following table shows the status of work on each APG design pattern section. It is arranged by pattern. The section following the table shows the order in which the taskforce will be reviewing the patterns.
-{| style="text-align:left;"
+{| 
 !Pattern 
 !Reviewed 
 !Edits Done 
 !Example Coded
 |-
-!style="text-align:left;"|Accordion  
+!Accordion  
 |   
 |   
 | IP  
