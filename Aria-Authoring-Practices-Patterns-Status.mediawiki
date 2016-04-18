@@ -62,11 +62,6 @@ The following table shows the status of work on each APG design pattern section.
 |   
 |   
 |-
-!Drag And Drop   
-|   
-|   
-|   
-|-
 !Grid (Simple Data Tables)   
 |   
 |   
@@ -225,6 +220,5 @@ The taskforce is reviewing the design pattern sections of the APG  in the follow
 # Site_Navigator_Tabbed_Style
 # Site_Navigator_Tree
 # wizard
-# draganddrop
 # richtext
 # mediaplayer
