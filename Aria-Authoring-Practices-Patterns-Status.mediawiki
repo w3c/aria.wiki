@@ -40,7 +40,8 @@ The following table shows the status of work on each APG design pattern section.
 !Combo Box   
 |   
 |   
-| JG (1.0)  ?? (1.1) 
+| JG (1.0)  
+?? (1.1) 
 |-
 !Date Picker   
 |   
