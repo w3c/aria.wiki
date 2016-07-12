@@ -57,13 +57,13 @@ APA has been interested in ways that CSS can be used for accessibility-optimized
 
 The CSS WCAG techniques are very old, and don't cover many features of CSS that have known accessibility utility and pitfalls. Some of these are covered in the CSS Best Practices. The following specs could benefit from coordination between CSS and WCAG to develop techniques and define the relationship between CSS Best Practices and WCAG techniques. 
 
-* CSS Fonts Level 3: Techniques on how to do UI glyphs accessibly. (may not be directly related to this spec) 
+* [CSS Fonts Level 3](http://www.w3.org/TR/css3-fonts): Techniques on how to do UI glyphs accessibly. (may not be directly related to this spec) 
 
-* CSS Values and Units Level 3:  There are known issues with resizing and re-layout when mixing different types of units.
+* [CSS Values and Units Level 3](http://www.w3.org/TR/css3-values):  There are known issues with resizing and re-layout when mixing different types of units.
 
-* CSS Animations, Web Animations 1.0, CSS Transitions: look into techniques for animations related to WCAG requirements for stopping/pausing motion, seizures, and improving understanding for user with cognitive disabilities.
+* [CSS Animations](http://www.w3.org/TR/css3-animations), [Web Animations 1.0](http://www.w3.org/TR/web-animations/), [CSS Transitions](http://www.w3.org/TR/css3-transitions): look into techniques for animations related to WCAG requirements for stopping/pausing motion, seizures, and improving understanding for user with cognitive disabilities.
 
-* Non-element Selectors WCAG technique for using role and aria-* attributes as selectors
+* [Non-element Selectors](http://www.w3.org/TR/selectors-nonelement-1): WCAG technique for using role and aria-* attributes as selectors
 
 ###Might be useful for other WCAG techniques
 These specs have features that could be leveraged in WCAG techniques, particularly WCAG techniques related to cognitive accessibility optimizations. Have the WCAG and COGA teams take a look at these.
