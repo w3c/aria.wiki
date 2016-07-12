@@ -16,7 +16,6 @@ The list below is a *first attempt* at slotting the various CSS modules into the
 
 ####The specs below are less clearly related, but are worth a look while thinking about holistic solutions
 * [CSS Multi-column Layout](http://www.w3.org/TR/css3-multicol) 
-* [CSS Image Values and Replaced Content Level 3](http://www.w3.org/TR/css3-images)
 * [CSS Fragmentation Level 3](http://www.w3.org/TR/css3-break)
 * [CSS Box Alignment Module Level 3](http://www.w3.org/TR/2016/WD-css-align-3-20160614/)
 * [CSS Paged Media Level 3](http://www.w3.org/TR/css3-page)
@@ -28,38 +27,22 @@ The list below is a *first attempt* at slotting the various CSS modules into the
 
 ###Document existing mappings and implementation consensus
 
-* CSS Display Level 3:  
-Display:none changes the AAPI tree. Document that and any other features that do.
-
-* CSS Generated Content for Paged Media:  Document how generated content should be exposed in AAPI
-* CSS Counter Styles Level 3: Document how to expose generated list numbers and bullets in AAPI
-* CSS Lists Level 3: Document how to expose lists in AAPI, including numbers and order
-
-* CSS Tables Level 3: Document how it impacts mappings of HTML tables
-
-* CSS Basic User Interface Module Level 4: Document how caret and keyboard direction maps to AAPI
-
-* CSS Image Values and Replaced Content Level 3: How does this interact with name calculation? Does it impact the accessibility tree structure?
-
-* CSS Writing Modes Level 3 Text: Direction needs to be exposed in AAPI. Discuss with bidi AT developers about what needs they have, if any.
-
-* CSS Ruby Level 1: Document how to expose Ruby in AAPI. Get input from international AT vendors, especially in Japan.
-
-* CSS Backgrounds and Borders Level 3: The way IE did high contrast caused some problems. Consider documenting how high contrast, themes, color inversion should be handled by browsers with respect to backgrounds and borders.
-
-* CSS Masking Level 1 
-* CSS Overflow Level 3: 
+* [CSS Display Level 3](http://www.w3.org/TR/css-display-3/): Display:none changes the AAPI tree. Document that and any other features that do.
+* [CSS Generated Content for Paged Media](http://www.w3.org/TR/css3-gcpm):  Document how generated content should be exposed in AAPI
+* [CSS Counter Styles Level 3](http://www.w3.org/TR/css-counter-styles-3/): Document how to expose generated list numbers and bullets in AAPI
+* [CSS Lists Level 3](http://www.w3.org/TR/css3-lists): Document how to expose lists in AAPI, including numbers and order
+* [CSS Tables Level 3](http://dev.w3.org/csswg/css3-tables/): Document how it impacts mappings of HTML tables
+* [CSS Basic User Interface Module Level 4](http://www.w3.org/TR/css3-ui): Document how caret and keyboard direction maps to AAPI
+* [CSS Image Values and Replaced Content Level 3](http://www.w3.org/TR/css3-images): How does this interact with name calculation? Does it impact the accessibility tree structure?
+* [CSS Writing Modes Level 3](http://www.w3.org/TR/css3-writing-modes): Text Direction exposed in AAPI. Discuss with bidi AT developers about what needs they have, if any.
+* [CSS Ruby Level 1](http://www.w3.org/TR/css3-ruby): Document how to expose Ruby in AAPI. Get input from international AT vendors, especially in Japan.
+* [CSS Backgrounds and Borders Level 3](http://www.w3.org/TR/css3-background): The way IE did high contrast caused some problems. Consider documenting how high contrast, themes, color inversion should be handled by browsers with respect to backgrounds and borders.
+* [CSS Masking Level 1](http://www.w3.org/TR/css-masking/), [CSS Overflow Level 3](http://www.w3.org/TR/css-overflow-3/): 
 Should masking and clipping impact what text is in AAPI? If so, when and how. Document consensus.
-
-* CSS Values and Units Level 3: Document how zooming and text sizing should impact each unit, to avoid situations like the differences in handling of pt and px in IE and Firefox.
-
-* CSSOM View, CSS Object Model, CSS Typed OM Level 1: Document how this impacts AAPI
-
-* CSS Pseudo-Elements Module Level 4: Should any pseudo-element styling be reflected in AAPI?
-
-* Filter Effects: Document interactions with high contrast, color inversion, etc.
-
-
+* [CSS Values and Units Level 3](http://www.w3.org/TR/css3-values): Document how zooming and text sizing should impact each unit, to avoid situations like the differences in handling of pt and px in IE and Firefox.
+* [CSSOM View](http://www.w3.org/TR/cssom-view), [CSS Object Model](http://www.w3.org/TR/cssom), [CSS Typed OM Level 1](http://www.w3.org/TR/css-typed-om-1/): Document relationship between CSSOM and AAPI
+* [CSS Pseudo-Elements Module Level 4](http://www.w3.org/TR/css-pseudo-4): Should any pseudo-element styling be reflected in AAPI?
+* [Filter Effects](http://www.w3.org/TR/filter-effects/): Document interactions with high contrast, color inversion, etc.
 
 #Authoring Advice Needed
 ##Using CSS to optimize for Accessibility
