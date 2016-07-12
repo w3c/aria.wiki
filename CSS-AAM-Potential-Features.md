@@ -66,20 +66,16 @@ The CSS WCAG techniques are very old, and don't cover many features of CSS that 
 * [Non-element Selectors](http://www.w3.org/TR/selectors-nonelement-1): WCAG technique for using role and aria-* attributes as selectors
 
 ###Might be useful for other WCAG techniques
-These specs have features that could be leveraged in WCAG techniques, particularly WCAG techniques related to cognitive accessibility optimizations. Have the WCAG and COGA teams take a look at these.
-* CSS Text Decoration Module Level 3 
-* CSS Text Level 3 
-* CSS Shapes Level 1 
+These specs have features that could be leveraged in WCAG techniques, particularly WCAG techniques related to cognitive accessibility optimizations. Have the WCAG and COGA teams take a look at these for technique ideas.
+* [CSS Text Decoration Module Level 3](http://www.w3.org/TR/css-text-decor-3/)
+* [CSS Text Level 3](http://www.w3.org/TR/css3-text) 
+* [CSS Shapes Level 1](http://www.w3.org/TR/css-shapes-1/)
 
 ##Do further review
-* CSS Level 1  (largely covered by existing WCAG techniques), CSS Level 2 Revision 1, CSS Level 2 Revision 2: Look for areas that are not covered by reviews of later modules
-
-* CSS Speech: Has much potential for accessibility enhancements
-* Compositing and Blending Level 1:  Look at interaction with SVG-AAM
-* CSS Transforms: Look at interaction with SVG-AAM and whether this has any relationship to the order issue.
-
-* CSS Painting API Level 1: Is there a mechanism for text alternatives?
-
-* CSS Properties and Values API Level 1: Extensibility mechanism for CSS. How will this impact AAPI construction? Will there be a way to reflect these new things in AAPI?
-
-* Worklets Level 1: Will this impact AAPI construction?
+* [CSS Level 1](http://www.w3.org/TR/CSS1) (largely covered by existing WCAG techniques), [CSS Level 2 Revision 1](http://www.w3.org/TR/CSS2/), [CSS Level 2 Revision 2](http://www.w3.org/TR/CSS22/): Look for areas that are not covered by reviews of later modules
+* [CSS Speech](http://www.w3.org/TR/css3-speech): Has much potential for accessibility enhancements
+* [Compositing and Blending Level 1](http://www.w3.org/TR/compositing-1/):  Look at interaction with SVG-AAM
+* [CSS Transforms](http://www.w3.org/TR/css3-transforms): Look at interaction with SVG-AAM and whether this has any relationship to the order issue.
+* [CSS Painting API Level 1](http://www.w3.org/TR/css-paint-api-1/): Is there a mechanism for text alternatives?
+* [CSS Properties and Values API Level 1](http://www.w3.org/TR/2016/WD-css-properties-values-api-1-20160607/): Extensibility mechanism for CSS. How will this impact AAPI construction? Will there be a way to reflect these new things in AAPI?
+* [Worklets Level 1](http://www.w3.org/TR/2016/WD-worklets-1-20160607/): Will this impact AAPI construction?
