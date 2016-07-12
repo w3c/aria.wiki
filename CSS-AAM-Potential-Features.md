@@ -10,9 +10,9 @@ The list below is a *first attempt* at slotting the various CSS modules into the
 ##CSS-AAM Candidates
 ###Possibly related to reading/navigation order question
 
-* [https://drafts.csswg.org/css-flexbox-1/](CSS Flexible Box Layout) 
-* [http://www.w3.org/TR/css-grid-1](CSS Grid Layout Level 1) 
-* [http://www.w3.org/TR/css3-positioning/](CSS Positioned Layout Level 3)
+* [CSS Flexible Box Layout](https://drafts.csswg.org/css-flexbox-1/) 
+* [CSS Grid Layout Level 1](http://www.w3.org/TR/css-grid-1) 
+* [CSS Positioned Layout Level 3](http://www.w3.org/TR/css3-positioning/)
 
 ####The specs below are less clearly related, but are worth a look while thinking about holistic solutions
 * CSS Multi-column Layout 
