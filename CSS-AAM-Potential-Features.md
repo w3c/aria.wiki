@@ -48,10 +48,10 @@ Should masking and clipping impact what text is in AAPI? If so, when and how. Do
 ##Using CSS to optimize for Accessibility
 
 APA has been interested in ways that CSS can be used for accessibility-optimized views. The CSS working group has a particular views on the intentions of these features and how they interact with accessibility. This is an area where a joint task force can be useful to understand the different viewpoints and seek common ground.
-* Media Queries 
-* Media Queries level 4 
-* CSS Conditional Rules Level 3 
-* CSS Device Adaptation Should accessibility views (e.g. magnification) be treated as devices?
+* [Media Queries](http://www.w3.org/TR/css3-mediaqueries)
+* [Media Queries level 4](http://www.w3.org/TR/2016/WD-mediaqueries-4-20160706/) 
+* [CSS Conditional Rules Level 3](http://www.w3.org/TR/css3-conditional)
+* [CSS Device Adaptation](http://www.w3.org/TR/css3-conditional): Should accessibility views (e.g. magnification) be treated as devices?
 
 ##WCAG techniques/failures and CSS Best Practices for how to use feature
 
