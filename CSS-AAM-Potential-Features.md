@@ -2,8 +2,8 @@
 The goal of this document is to provide a *preliminary* list the CSS Modules under development that have impacts on accessibility. Some of these require documenting how the CSS features should be mapped to Accessibility APIs on various platforms. Some need authoring advice, in the form of WCAG Techniques and Failures and/or CSS Best Practices. Others are potentially useful for accessibility scenarios, and should be further explored. Some were too long or complex for a cursory read to determine their accessibility implications, and need additional review.  
 
 Finally, there are two broad categories of issues where there is no consensus on how to proceed. These are areas where we hope that frank and open discussion among experts from the CSS and APA working groups can yield deeper understanding and new approaches. These are: 
-1) Order and Flow for screen-readers and sequential navigation on pages where visual layout and DOM order are not in synch.
-2) Whether and how to use CSS to create experiences optimized for accessibility scenarios and users.
+1. Order and Flow for screen-readers and sequential navigation on pages where visual layout and DOM order are not in synch.
+2. Whether and how to use CSS and media queries to create experiences optimized for accessibility scenarios and users. 
 
 The list below is a *first attempt* at slotting the various CSS modules into these categories for further exploration and discussion.
 
@@ -14,16 +14,16 @@ The list below is a *first attempt* at slotting the various CSS modules into the
 * CSS Positioned Layout Level 3 
 
 ####The specs below are less clearly related, but are worth a look while thinking about holistic solutions
-CSS Multi-column Layout 
-CSS Image Values and Replaced Content Level 3 
-CSS Fragmentation Level 3 
-CSS Box Alignment Module Level 3 
-CSS Paged Media Level 3 
-CSS Intrinsic & Extrinsic Sizing Module Level 3 
-CSS Template Layout 
-CSS Regions 
-CSS Round Display Level 1 
-CSS Basic User Interface Module Level 4  (resize section)
+* CSS Multi-column Layout 
+* CSS Image Values and Replaced Content Level 3 
+* CSS Fragmentation Level 3 
+* CSS Box Alignment Module Level 3 
+* CSS Paged Media Level 3 
+* CSS Intrinsic & Extrinsic Sizing Module Level 3 
+* CSS Template Layout 
+* CSS Regions 
+* CSS Round Display Level 1 
+* CSS Basic User Interface Module Level 4  (resize section)
 
 ###Document existing mappings and implementation consensus
 
