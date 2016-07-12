@@ -15,16 +15,16 @@ The list below is a *first attempt* at slotting the various CSS modules into the
 * [CSS Positioned Layout Level 3](http://www.w3.org/TR/css3-positioning/)
 
 ####The specs below are less clearly related, but are worth a look while thinking about holistic solutions
-* CSS Multi-column Layout 
-* CSS Image Values and Replaced Content Level 3 
-* CSS Fragmentation Level 3 
-* CSS Box Alignment Module Level 3 
-* CSS Paged Media Level 3 
-* CSS Intrinsic & Extrinsic Sizing Module Level 3 
-* CSS Template Layout 
-* CSS Regions 
-* CSS Round Display Level 1 
-* CSS Basic User Interface Module Level 4  (resize section)
+* [CSS Multi-column Layout](http://www.w3.org/TR/css3-multicol) 
+* [CSS Image Values and Replaced Content Level 3](http://www.w3.org/TR/css3-images)
+* [CSS Fragmentation Level 3](http://www.w3.org/TR/css3-break)
+* [CSS Box Alignment Module Level 3](http://www.w3.org/TR/2016/WD-css-align-3-20160614/)
+* [CSS Paged Media Level 3](http://www.w3.org/TR/css3-page)
+* [CSS Intrinsic & Extrinsic Sizing Module Level 3](http://www.w3.org/TR/css3-sizing/)
+* [CSS Template Layout](http://www.w3.org/TR/css-template-3)
+* [CSS Regions](http://www.w3.org/TR/css3-regions)
+* [CSS Round Display Level 1](http://www.w3.org/TR/css-round-display-1/)
+* [CSS Basic User Interface Module Level 4](http://www.w3.org/TR/css3-ui)  (resize section)
 
 ###Document existing mappings and implementation consensus
 
