@@ -5,7 +5,7 @@ Finally, there are two broad categories of issues where there is no consensus on
 1. Order and Flow for screen-readers and sequential navigation on pages where visual layout and DOM order are not in synch.
 2. Whether and how to use CSS and media queries to create experiences optimized for accessibility scenarios and users. 
 
-The list below is a *first attempt* at slotting the various CSS modules into these categories for further exploration and discussion.
+The list below is a *first attempt* at slotting the various CSS modules into these categories for further exploration and discussion. It is an early draft intended to stimulate further discussion among members of both APA and CSS.
 
 ##CSS-AAM Candidates
 ###Possibly related to reading/navigation order question
@@ -52,9 +52,7 @@ Should masking and clipping impact what text is in AAPI? If so, when and how. Do
 
 * CSS Values and Units Level 3: Document how zooming and text sizing should impact each unit, to avoid situations like the differences in handling of pt and px in IE and Firefox.
 
-* CSSOM View 
-* CSS Object Model 
-* CSS Typed OM Level 1: Document how this impacts AAPI
+* CSSOM View, CSS Object Model, CSS Typed OM Level 1: Document how this impacts AAPI
 
 * CSS Pseudo-Elements Module Level 4: Should any pseudo-element styling be reflected in AAPI?
 
@@ -66,43 +64,38 @@ Should masking and clipping impact what text is in AAPI? If so, when and how. Do
 ##Using CSS to optimize for Accessibility
 
 APA has been interested in ways that CSS can be used for accessibility-optimized views. The CSS working group has a particular views on the intentions of these features and how they interact with accessibility. This is an area where a joint task force can be useful to understand the different viewpoints and seek common ground.
-Media Queries 
-Media Queries level 4 
-CSS Conditional Rules Level 3 
-CSS Device Adaptation Should accessibility views (e.g. magnification) be treated as devices?
+* Media Queries 
+* Media Queries level 4 
+* CSS Conditional Rules Level 3 
+* CSS Device Adaptation Should accessibility views (e.g. magnification) be treated as devices?
 
 ##WCAG techniques/failures and CSS Best Practices for how to use feature
 
 The CSS WCAG techniques are very old, and don't cover many features of CSS that have known accessibility utility and pitfalls. Some of these are covered in the CSS Best Practices. The following specs could benefit from coordination between CSS and WCAG to develop techniques and define the relationship between CSS Best Practices and WCAG techniques. 
 
-CSS Fonts Level 3 Techniques on how to do UI glyphs accessibly. (may not be directly related to this spec) 
+* CSS Fonts Level 3: Techniques on how to do UI glyphs accessibly. (may not be directly related to this spec) 
 
-CSS Values and Units Level 3  There are known issues with resizing and re-layout when mixing different types of units.
+* CSS Values and Units Level 3:  There are known issues with resizing and re-layout when mixing different types of units.
 
-CSS Animations 
-Web Animations 1.0 
-CSS Transitions 
+* CSS Animations, Web Animations 1.0, CSS Transitions: look into techniques for animations related to WCAG requirements for stopping/pausing motion, seizures, and improving understanding for user with cognitive disabilities.
 
-Non-element Selectors WCAG technique for using role and aria-* attributes as selectors
+* Non-element Selectors WCAG technique for using role and aria-* attributes as selectors
 
 ###Might be useful for other WCAG techniques
 These specs have features that could be leveraged in WCAG techniques, particularly WCAG techniques related to cognitive accessibility optimizations. Have the WCAG and COGA teams take a look at these.
-CSS Text Decoration Module Level 3 
-CSS Text Level 3 
-CSS Shapes Level 1 
+* CSS Text Decoration Module Level 3 
+* CSS Text Level 3 
+* CSS Shapes Level 1 
 
 ##Do further review
-CSS Level 1  (largely covered by existing WCAG techniques)
-CSS Level 2 Revision 1 
-CSS Level 2 Revision 2 
-Look for areas that are not covered by reviews of later modules
+* CSS Level 1  (largely covered by existing WCAG techniques), CSS Level 2 Revision 1, CSS Level 2 Revision 2: Look for areas that are not covered by reviews of later modules
 
-CSS Speech Has much potential for accessibility 
-Compositing and Blending Level 1  Look at interaction with SVG-AAM
-CSS Transforms Look at interaction with SVG-AAM and whether this has any relationship to the order issue.
+* CSS Speech: Has much potential for accessibility enhancements
+* Compositing and Blending Level 1:  Look at interaction with SVG-AAM
+* CSS Transforms: Look at interaction with SVG-AAM and whether this has any relationship to the order issue.
 
-CSS Painting API Level 1 Is there a mechanism for text alternatives?
+* CSS Painting API Level 1: Is there a mechanism for text alternatives?
 
-CSS Properties and Values API Level 1 Extensibility mechanism for CSS. How will this impact AAPI construction? Will there be a way to reflect these new things in AAPI?
+* CSS Properties and Values API Level 1: Extensibility mechanism for CSS. How will this impact AAPI construction? Will there be a way to reflect these new things in AAPI?
 
-Worklets Level 1 Will this impact AAPI construction?
+* Worklets Level 1: Will this impact AAPI construction?
