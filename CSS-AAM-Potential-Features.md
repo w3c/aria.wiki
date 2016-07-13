@@ -87,3 +87,7 @@ APA has been interested in ways that CSS can be used for accessibility-optimized
 * [CSS Painting API Level 1](http://www.w3.org/TR/css-paint-api-1/): Is there a mechanism for text alternatives?
 * [CSS Properties and Values API Level 1](http://www.w3.org/TR/2016/WD-css-properties-values-api-1-20160607/): Extensibility mechanism for CSS. How will this impact AAPI construction? Will there be a way to reflect these new things in AAPI?
 * [Worklets Level 1](http://www.w3.org/TR/2016/WD-worklets-1-20160607/): Will this impact AAPI construction?
+
+##Out of Scope
+These are CSS specs that, on first review, don't seem to have accessibility impact.
+@@ fill in
