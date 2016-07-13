@@ -72,7 +72,8 @@ These specs have features that could be leveraged in WCAG techniques, particular
 * [CSS Shapes Level 1](http://www.w3.org/TR/css-shapes-1/)
 
 ##Do further review
-* [CSS Level 1](http://www.w3.org/TR/CSS1) (largely covered by existing WCAG techniques), [CSS Level 2 Revision 1](http://www.w3.org/TR/CSS2/), [CSS Level 2 Revision 2](http://www.w3.org/TR/CSS22/): Look for areas that are not covered by reviews of later modules
+* [CSS Level 1](http://www.w3.org/TR/CSS22/) (largely covered by existing WCAG techniques) 
+* [CSS Level 2](http://www.w3.org/TR/CSS22/): Look for areas that are not covered by reviews of later modules
 * [CSS Speech](http://www.w3.org/TR/css3-speech): Has much potential for accessibility enhancements
 * [Compositing and Blending Level 1](http://www.w3.org/TR/compositing-1/):  Look at interaction with SVG-AAM
 * [CSS Transforms](http://www.w3.org/TR/css3-transforms): Look at interaction with SVG-AAM and whether this has any relationship to the order issue.
