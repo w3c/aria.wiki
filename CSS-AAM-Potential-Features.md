@@ -91,5 +91,22 @@ APA has been interested in ways that CSS can be used for accessibility-optimized
 
 ##Out of Scope
 These are CSS specs that, on first review, don't seem to have accessibility impact.
-
-@@ fill in
+* [CSS Snapshot 2015](http://www.w3.org/TR/css-2015)
+* [CSS Snapshot 2010](http://www.w3.org/TR/css-2010)
+* [CSS Snapshot 2007](http://www.w3.org/TR/css-beijing)
+* [CSS Color Level 3](http://www.w3.org/TR/css3-color)
+* [CSS Namespaces](http://www.w3.org/TR/css3-namespace)
+* [Selectors Level 3](http://www.w3.org/TR/selectors)
+* [CSS Print Profile](http://www.w3.org/TR/css-print)
+* [CSS Style Attributes](http://www.w3.org/TR/css-style-attr)
+* [CSS Cascading and Inheritance Level 3](http://www.w3.org/TR/css3-cascade)
+* [CSS Syntax Level 3](http://www.w3.org/TR/css3-syntax)
+* [Geometry Interfaces Module Level 1 ](http://www.w3.org/TR/geometry-1)
+* [CSS Cascading and Inheritance Level 4](http://www.w3.org/TR/css-cascade-4)
+* [Cascading Variables](http://www.w3.org/TR/css-variables) 
+* [CSS Will Change Level 1](http://www.w3.org/TR/css-will-change-1/)
+* [Selectors Level 4](http://www.w3.org/TR/selectors4) 
+* [CSS Scroll Snap Points Module Level 1](http://www.w3.org/TR/css-snappoints-1)
+* [CSS Line Grid](http://www.w3.org/TR/css-line-grid-1/)
+* [CSS Font Loading](http://www.w3.org/TR/css-font-loading-3/)
+* [CSS Scoping Level 1](http://www.w3.org/TR/css-scoping-1/) 
