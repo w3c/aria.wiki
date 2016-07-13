@@ -64,6 +64,11 @@ The CSS WCAG techniques are very old, and don't cover many features of CSS that 
 * [Non-element Selectors](http://www.w3.org/TR/selectors-nonelement-1): WCAG technique for using role and aria-* attributes as selectors
 * [CSS Color Module Level 4](https://www.w3.org/tr/css-color-4/): Look into techniques and failures related to contrast
 
+### Older WCAG ideas for CSS techniques
+These are links to lists of ideas the WCAG working group had for CSS techniques a few years ago. They were last reviewed in 2015, so should not be taken as definitive.
+* [Techniques to do](https://www.w3.org/WAI/GL/wiki/Techniques/ToDo#CSS)
+* [Techniques/CSS](https://www.w3.org/WAI/GL/wiki/Techniques/CSS)
+
 ###Might be useful for other WCAG techniques
 These specs have features that could be leveraged in WCAG techniques, particularly WCAG techniques related to cognitive accessibility optimizations. Have the WCAG and COGA teams take a look at these for technique ideas.
 * [CSS Text Decoration Module Level 3](http://www.w3.org/TR/css-text-decor-3/)
