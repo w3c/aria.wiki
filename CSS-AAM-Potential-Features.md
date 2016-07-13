@@ -61,7 +61,7 @@ The CSS WCAG techniques are very old, and don't cover many features of CSS that 
 * [CSS Values and Units Level 3](http://www.w3.org/TR/css3-values):  There are known issues with resizing and re-layout when mixing different types of units.
 * [CSS Animations](http://www.w3.org/TR/css3-animations), [Web Animations 1.0](http://www.w3.org/TR/web-animations/), [CSS Transitions](http://www.w3.org/TR/css3-transitions): look into techniques for animations related to WCAG requirements for stopping/pausing motion, seizures, and improving understanding for user with cognitive disabilities.
 * [Non-element Selectors](http://www.w3.org/TR/selectors-nonelement-1): WCAG technique for using role and aria-* attributes as selectors
-* [CSS Color Module Level 4](https://www.w3.org/tr/css-color-4/) Look into techniques and failures related to contrast
+* [CSS Color Module Level 4](https://www.w3.org/tr/css-color-4/): Look into techniques and failures related to contrast
 
 ###Might be useful for other WCAG techniques
 These specs have features that could be leveraged in WCAG techniques, particularly WCAG techniques related to cognitive accessibility optimizations. Have the WCAG and COGA teams take a look at these for technique ideas.
