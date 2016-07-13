@@ -28,6 +28,7 @@ The list below is a *first attempt* at slotting the various CSS modules into the
 ###Document existing mappings and implementation consensus
 
 * [CSS Display Level 3](http://www.w3.org/TR/css-display-3/): Display:none changes the AAPI tree. Document that and any other features that do.
+* [CSS Generated Content Module Level 3](http://www.w3.org/TR/css-content-3/): Document how generated content should be exposed in AAPI 
 * [CSS Generated Content for Paged Media](http://www.w3.org/TR/css3-gcpm):  Document how generated content should be exposed in AAPI
 * [CSS Counter Styles Level 3](http://www.w3.org/TR/css-counter-styles-3/): Document how to expose generated list numbers and bullets in AAPI
 * [CSS Lists Level 3](http://www.w3.org/TR/css3-lists): Document how to expose lists in AAPI, including numbers and order
