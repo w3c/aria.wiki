@@ -46,13 +46,6 @@ Should masking and clipping impact what text is in AAPI? If so, when and how. Do
 * [Filter Effects](http://www.w3.org/TR/filter-effects/): Document interactions with high contrast, color inversion, etc.
 
 #Authoring Advice Needed
-##Using CSS to optimize for Accessibility
-
-APA has been interested in ways that CSS can be used for accessibility-optimized views. The CSS working group has a particular views on the intentions of these features and how they interact with accessibility. This is an area where a joint task force can be useful to understand the different viewpoints and seek common ground.
-* [Media Queries](http://www.w3.org/TR/css3-mediaqueries)
-* [Media Queries level 4](http://www.w3.org/TR/2016/WD-mediaqueries-4-20160706/) 
-* [CSS Conditional Rules Level 3](http://www.w3.org/TR/css3-conditional)
-* [CSS Device Adaptation](http://www.w3.org/TR/css3-conditional): Should accessibility views (e.g. magnification) be treated as devices?
 
 ##WCAG techniques/failures and CSS Best Practices for how to use feature
 
@@ -74,6 +67,16 @@ These specs have features that could be leveraged in WCAG techniques, particular
 * [CSS Text Decoration Module Level 3](http://www.w3.org/TR/css-text-decor-3/)
 * [CSS Text Level 3](http://www.w3.org/TR/css3-text) 
 * [CSS Shapes Level 1](http://www.w3.org/TR/css-shapes-1/)
+
+##Using CSS to optimize for Accessibility
+
+APA has been interested in ways that CSS can be used for accessibility-optimized views. The CSS working group has a particular view on the intentions of these features and how they interact with accessibility. This is an area where a joint task force can be useful to understand the different viewpoints and seek common ground. This work should start with examining design goals of these features and accessibility use cases. It might results in new CSS features, CSS-AAM mappings, authoring guidance or some combination, and has a fairly long time horizon.
+
+* [Media Queries](http://www.w3.org/TR/css3-mediaqueries)
+* [Media Queries level 4](http://www.w3.org/TR/2016/WD-mediaqueries-4-20160706/) 
+* [CSS Conditional Rules Level 3](http://www.w3.org/TR/css3-conditional)
+* [CSS Device Adaptation](http://www.w3.org/TR/css3-conditional): Should accessibility views (e.g. magnification, symbol replacement for users with cognitive disabilities) be treated as devices?
+
 
 ##Do further review
 * [CSS Level 1](http://www.w3.org/TR/CSS22/) (largely covered by existing WCAG techniques) 
