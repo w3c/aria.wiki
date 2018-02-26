@@ -1,20 +1,21 @@
-#CSS-AAM Potential Features and Potential CSS WCAG Techniques
+# CSS-AAM Potential Features and Potential CSS WCAG Techniques
 The goal of this document is to provide a *preliminary* list the CSS Modules under development that have impacts on accessibility. Some of these require documenting how the CSS features should be mapped to Accessibility APIs on various platforms. Some need authoring advice, in the form of WCAG Techniques and Failures and/or CSS Best Practices. Others are potentially useful for accessibility scenarios, and should be further explored. Some were too long or complex for a cursory read to determine their accessibility implications, and need additional review.  
 
 Finally, there are two broad categories of issues where there is no consensus on how to proceed. These are areas where we hope that frank and open discussion among experts from the CSS and APA working groups can yield deeper understanding and new approaches. These are: 
+
 1. Order and Flow for screen-readers and sequential navigation on pages where visual layout and DOM order are not in synch.
 2. Whether and how to use CSS and media queries to create experiences optimized for accessibility scenarios and users. 
 
 The list below is a *first attempt* at slotting the various CSS modules into these categories for further exploration and discussion. It is an early draft intended to stimulate further discussion among members of both APA and CSS.
 
-##CSS-AAM Candidates
-###Possibly related to reading/navigation order question
+## CSS-AAM Candidates
+### Possibly related to reading/navigation order question
 
 * [CSS Flexible Box Layout](https://drafts.csswg.org/css-flexbox-1/) 
 * [CSS Grid Layout Level 1](http://www.w3.org/TR/css-grid-1) 
 * [CSS Positioned Layout Level 3](http://www.w3.org/TR/css3-positioning/)
 
-####The specs below are less clearly related, but are worth a look while thinking about holistic solutions
+#### The specs below are less clearly related, but are worth a look while thinking about holistic solutions
 * [CSS Multi-column Layout](http://www.w3.org/TR/css3-multicol) 
 * [CSS Fragmentation Level 3](http://www.w3.org/TR/css3-break)
 * [CSS Box Alignment Module Level 3](http://www.w3.org/TR/2016/WD-css-align-3-20160614/)
@@ -26,7 +27,7 @@ The list below is a *first attempt* at slotting the various CSS modules into the
 * [CSS Round Display Level 1](http://www.w3.org/TR/css-round-display-1/)
 * [CSS Basic User Interface Module Level 4](http://www.w3.org/TR/css3-ui)  (resize section)
 
-###Document existing mappings and implementation consensus
+### Document existing mappings and implementation consensus
 
 * [CSS Display Level 3](http://www.w3.org/TR/css-display-3/): Display:none changes the AAPI tree. Document that and any other features that do.
 * [CSS Generated Content Module Level 3](http://www.w3.org/TR/css-content-3/): Document how generated content should be exposed in AAPI 
@@ -46,9 +47,9 @@ Should masking and clipping impact what text is in AAPI? If so, when and how. Do
 * [CSS Pseudo-Elements Module Level 4](http://www.w3.org/TR/css-pseudo-4): Should any pseudo-element styling be reflected in AAPI?
 * [Filter Effects](http://www.w3.org/TR/filter-effects/): Document interactions with high contrast, color inversion, etc.
 
-#Authoring Advice Needed
+# Authoring Advice Needed
 
-##WCAG techniques/failures and CSS Best Practices for how to use feature
+## WCAG techniques/failures and CSS Best Practices for how to use feature
 
 The CSS WCAG techniques are very old, and don't cover many features of CSS that have known accessibility utility and pitfalls. Some of these are covered in the CSS Best Practices. The following specs could benefit from coordination between CSS and WCAG to develop techniques and define the relationship between CSS Best Practices and WCAG techniques. 
 
@@ -63,13 +64,13 @@ These are links to lists of ideas the WCAG working group had for CSS techniques 
 * [Techniques to do](https://www.w3.org/WAI/GL/wiki/Techniques/ToDo#CSS)
 * [Techniques/CSS](https://www.w3.org/WAI/GL/wiki/Techniques/CSS)
 
-###Might be useful for other WCAG techniques
+### Might be useful for other WCAG techniques
 These specs have features that could be leveraged in WCAG techniques, particularly WCAG techniques related to cognitive accessibility optimizations. Have the WCAG and COGA teams take a look at these for technique ideas.
 * [CSS Text Decoration Module Level 3](http://www.w3.org/TR/css-text-decor-3/)
 * [CSS Text Level 3](http://www.w3.org/TR/css3-text) 
 * [CSS Shapes Level 1](http://www.w3.org/TR/css-shapes-1/)
 
-##Using CSS to optimize for Accessibility
+## Using CSS to optimize for Accessibility
 
 APA has been interested in ways that CSS can be used for accessibility-optimized views. The CSS working group has a particular view on the intentions of these features and how they interact with accessibility. This is an area where a joint task force can be useful to understand the different viewpoints and seek common ground. This work should start with examining design goals of these features and accessibility use cases. It might results in new CSS features, CSS-AAM mappings, authoring guidance or some combination, and has a fairly long time horizon.
 
@@ -79,7 +80,7 @@ APA has been interested in ways that CSS can be used for accessibility-optimized
 * [CSS Device Adaptation](http://www.w3.org/TR/css3-conditional): Should accessibility views (e.g. magnification, symbol replacement for users with cognitive disabilities) be treated as devices?
 
 
-##Do further review
+## Do further review
 * [CSS Level 1](http://www.w3.org/TR/CSS22/) (largely covered by existing WCAG techniques) 
 * [CSS Level 2](http://www.w3.org/TR/CSS22/): Look for areas that are not covered by reviews of later modules
 * [CSS Speech](http://www.w3.org/TR/css3-speech): Has much potential for accessibility enhancements
@@ -89,7 +90,7 @@ APA has been interested in ways that CSS can be used for accessibility-optimized
 * [CSS Properties and Values API Level 1](http://www.w3.org/TR/2016/WD-css-properties-values-api-1-20160607/): Extensibility mechanism for CSS. How will this impact AAPI construction? Will there be a way to reflect these new things in AAPI?
 * [Worklets Level 1](http://www.w3.org/TR/2016/WD-worklets-1-20160607/): Will this impact AAPI construction?
 
-##Out of Scope
+## Out of Scope
 These are CSS specs that, on first review, don't seem to have accessibility impact.
 * [CSS Snapshot 2015](http://www.w3.org/TR/css-2015)
 * [CSS Snapshot 2010](http://www.w3.org/TR/css-2010)
