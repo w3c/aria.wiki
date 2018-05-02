@@ -94,29 +94,32 @@
 * wbr - tentatively not mapped, check with HTML-AAM and Apple about why it's mapped
 
 ## Things which require a new role
+
 ### Generic role
-* a (no href) - generic inline
-* abbr - generic inline with TBD attribute
-* b - generic inline with TBD attribute (when exposed)
-* bdi - generic inline with TBD attribute (when exposed)
-* bdo - generic inline with TBD attribute (when exposed)
-* dfn - generic inline with TBD attribute (currently it is mapped to term)
-* div - generic block
-* em - generic inline with TBD attribute (when exposed)
+Two new "generic" roles will be created: block and inline. Once they are created, the following elements will be mapped to them:
+
+* a (no href) - inline
+* abbr - inline with TBD attribute
+* b - inline with TBD attribute (when exposed)
+* bdi - inline with TBD attribute (when exposed)
+* bdo - inline with TBD attribute (when exposed)
+* dfn - inline with TBD attribute (currently it is mapped to term)
+* div - block
+* em - inline with TBD attribute (when exposed)
 * form (without accessible name) - generic block
-* i - generic inline with TBD attribute (when exposed)
-* kbd generic inline with TBD attribute (when exposed)
-* mark - generic inline with TBD attribute
-* pre - generic block with TBD attribute
-* q - generic inline with TBD attribute
-* s - generic inline with TBD attribute (when exposed)
-* samp - generic inline with TBD attribute (when exposed)
-* section (without accessible name) - generic block
-* small - generic inline with TBD attribute (when exposed)
-* span - generic inline (when exposed)
-* strong generic inline with TBD attribute (when exposed)
-* u - generic inline with TBD attribute (when exposed)
-* var - generic inline with TBD attribute (when exposed)
+* i - inline with TBD attribute (when exposed)
+* kbd - inline with TBD attribute (when exposed)
+* mark - inline with TBD attribute
+* pre - block with TBD attribute
+* q - inline with TBD attribute
+* s - inline with TBD attribute (when exposed)
+* samp - inline with TBD attribute (when exposed)
+* section (without accessible name) - block
+* small - inline with TBD attribute (when exposed)
+* span - inline (when exposed)
+* strong - inline with TBD attribute (when exposed)
+* u - inline with TBD attribute (when exposed)
+* var - inline with TBD attribute (when exposed)
 
 ### Specific role
 * address
