@@ -106,6 +106,8 @@ Two new "generic" roles will be created: block and inline. Once they are created
 * dfn - inline with TBD attribute (currently it is mapped to term)
 * div - block
 * em - inline with TBD attribute (when exposed)
+* footer not scoped to body element - generic block
+* header not scoped to body element - generic block
 * form (without accessible name) - generic block
 * i - inline with TBD attribute (when exposed)
 * kbd - inline with TBD attribute (when exposed)
@@ -124,16 +126,14 @@ Two new "generic" roles will be created: block and inline. Once they are created
 ### Specific role
 * address
 * audio
-* blockquote (PR #718)
-* caption (PR #718)
+* blockquote
+* caption
 * cite
 * code
 * del
 * dl
 * fieldset
-* figcaption (PR #718)
-* footer (PR #718)
-* header not scoped to body element (PR #718)
+* figcaption
 * iframe
 * ins
 * label
