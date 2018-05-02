@@ -92,3 +92,53 @@
 * map (when not used as an image map) - not mapped, file bug against HTML-AAM
 * select (no multiple attribute, size <= 1): combobox - change HTML-AAM mapping to listbox with aria-expanded set to false (needs to be added to listbox) and add aria-valuetext as a supported property of listbox
 * wbr - tentatively not mapped, check with HTML-AAM and Apple about why it's mapped
+
+## Things which require a new role
+### Generic role
+* a (no href) - generic inline
+* abbr - generic inline with TBD attribute
+* b - generic inline with TBD attribute (when exposed)
+* bdi - generic inline with TBD attribute (when exposed)
+* bdo - generic inline with TBD attribute (when exposed)
+* dfn - generic inline with TBD attribute (currently it is mapped to term)
+* div - generic block
+* em - generic inline with TBD attribute (when exposed)
+* form (without accessible name) - generic block
+* i - generic inline with TBD attribute (when exposed)
+* kbd generic inline with TBD attribute (when exposed)
+* mark - generic inline with TBD attribute
+* pre - generic block with TBD attribute
+* q - generic inline with TBD attribute
+* s - generic inline with TBD attribute (when exposed)
+* samp - generic inline with TBD attribute (when exposed)
+* section (without accessible name) - generic block
+* small - generic inline with TBD attribute (when exposed)
+* span - generic inline (when exposed)
+* strong generic inline with TBD attribute (when exposed)
+* u - generic inline with TBD attribute (when exposed)
+* var - generic inline with TBD attribute (when exposed)
+
+### Specific role
+* address
+* audio
+* blockquote (PR #718)
+* caption (PR #718)
+* cite
+* code
+* del
+* dl
+* fieldset
+* figcaption (PR #718)
+* footer (PR #718)
+* header not scoped to body element (PR #718)
+* iframe
+* ins
+* label
+* legend (caption role will be expanded when fieldset is added to ARIA)
+* meter
+* p (PR #718)
+* sub (remember/consider discussion about attribute -> role at API level)
+* sup (remember/consider discussion about attribute -> role at API level)
+* time
+* video
+
