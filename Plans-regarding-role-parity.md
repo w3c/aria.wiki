@@ -142,3 +142,21 @@
 * time
 * video
 
+## Things for which we do not yet have consensus
+
+* canvas
+* details
+* embed
+* input (type=color)
+* input (type=date)
+* input (type=datetime-local)
+* input (type=file)
+* input (type=month)
+* input (type=password)
+* input (type=time)
+* input (type=week)
+* object
+* rp (also check with i18n)
+* rt (also check with i18n)
+* ruby (also check with i18n)
+* summary
