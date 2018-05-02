@@ -139,7 +139,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
 * label
 * legend (caption role will be expanded when fieldset is added to ARIA)
 * meter
-* p (PR #718)
+* p
 * sub (remember/consider discussion about attribute -> role at API level)
 * sup (remember/consider discussion about attribute -> role at API level)
 * time
