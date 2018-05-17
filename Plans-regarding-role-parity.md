@@ -126,8 +126,8 @@ Two new "generic" roles will be created: block and inline. Once they are created
 ### Specific role
 * address
 * audio
-* blockquote
-* caption
+* blockquote https://github.com/w3c/aria/pull/761
+* caption https://github.com/w3c/aria/pull/761
 * cite
 * code
 * del
@@ -139,7 +139,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
 * label
 * legend (caption role will be expanded when fieldset is added to ARIA)
 * meter
-* p
+* p https://github.com/w3c/aria/pull/761
 * sub (remember/consider discussion about attribute -> role at API level)
 * sup (remember/consider discussion about attribute -> role at API level)
 * time
