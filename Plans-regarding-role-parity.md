@@ -124,22 +124,41 @@ Two new "generic" roles will be created: block and inline. Once they are created
 * var - inline with TBD attribute (when exposed)
 
 ### Specific role
+
+#### In Progress
+* blockquote:
+  * ARIA: https://github.com/w3c/aria/commit/907b62d
+  * Core AAM: https://github.com/w3c/core-aam/commit/66af571
+  * Authoring Practices: https://github.com/w3c/aria-practices/issues/700
+  * WPT: TODO
+  * Results: TODO
+* caption + figcaption
+  * ARIA: https://github.com/w3c/aria/commit/907b62d
+  * Core AAM: https://github.com/w3c/core-aam/commit/66af571
+  * Authoring Practices: https://github.com/w3c/aria-practices/issues/700
+  * WPT: TODO
+  * Results: TODO
+* p
+  * ARIA: https://github.com/w3c/aria/commit/907b62d
+  * Core AAM: https://github.com/w3c/core-aam/commit/66af571
+  * Authoring Practices: https://github.com/w3c/aria-practices/issues/700
+  * WPT: TODO
+  * Results: TODO
+
+#### TODO
+
 * address
 * audio
-* blockquote https://github.com/w3c/aria/pull/761
-* caption https://github.com/w3c/aria/pull/761
 * cite
 * code
 * del
 * dl
 * fieldset
-* figcaption
 * iframe
 * ins
 * label
 * legend (caption role will be expanded when fieldset is added to ARIA)
 * meter
-* p https://github.com/w3c/aria/pull/761
 * sub (remember/consider discussion about attribute -> role at API level)
 * sup (remember/consider discussion about attribute -> role at API level)
 * time
