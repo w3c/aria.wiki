@@ -134,7 +134,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
   * Implementations:
     * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822
-    * Blink: TODO
+    * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
     * Edge: TODO
   * Results: TODO
 * caption + figcaption
@@ -145,7 +145,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
   * Implementations:
     * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822
-    * Blink: TODO
+    * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
     * Edge: TODO
   * Results: TODO
 * p
@@ -156,7 +156,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
   * Implementations:
     * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822
-    * Blink: TODO
+    * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
     * Edge: TODO
   * Results: TODO
 
