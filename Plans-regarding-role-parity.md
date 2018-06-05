@@ -135,7 +135,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
     * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822
     * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
-    * Edge: TODO
+    * Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
   * Results: TODO
 * caption + figcaption
   * ARIA: https://github.com/w3c/aria/commit/907b62d
@@ -146,7 +146,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
     * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822
     * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
-    * Edge: TODO
+    * Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
   * Results: TODO
 * p
   * ARIA: https://github.com/w3c/aria/commit/907b62d
@@ -157,7 +157,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
     * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822
     * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
-    * Edge: TODO
+    * Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
   * Results: TODO
 
 #### TODO
