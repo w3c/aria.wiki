@@ -131,18 +131,33 @@ Two new "generic" roles will be created: block and inline. Once they are created
   * Core AAM: https://github.com/w3c/core-aam/commit/66af571
   * Authoring Practices: TODO (https://github.com/w3c/aria-practices/issues/700)
   * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
+  * Implementations:
+    * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
+    * Gecko: TODO
+    * Blink: TODO
+    * Edge: TODO
   * Results: TODO
 * caption + figcaption
   * ARIA: https://github.com/w3c/aria/commit/907b62d
   * Core AAM: https://github.com/w3c/core-aam/commit/66af571
   * Authoring Practices: TODO (https://github.com/w3c/aria-practices/issues/700)
   * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
+  * Implementations:
+    * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
+    * Gecko: TODO
+    * Blink: TODO
+    * Edge: TODO
   * Results: TODO
 * p
   * ARIA: https://github.com/w3c/aria/commit/907b62d
   * Core AAM: https://github.com/w3c/core-aam/commit/66af571
   * Authoring Practices: TODO (https://github.com/w3c/aria-practices/issues/700)
   * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
+  * Implementations:
+    * WebKit: https://bugs.webkit.org/show_bug.cgi?id=186274 (has patch)
+    * Gecko: TODO
+    * Blink: TODO
+    * Edge: TODO
   * Results: TODO
 
 #### TODO
