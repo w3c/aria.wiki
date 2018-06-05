@@ -136,7 +136,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822 (has patch)
     * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
     * Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
-  * Results: TODO
+  * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 * caption + figcaption
   * ARIA: https://github.com/w3c/aria/commit/907b62d
   * Core AAM: https://github.com/w3c/core-aam/commit/66af571
@@ -147,7 +147,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822 (has patch)
     * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
     * Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
-  * Results: TODO
+  * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 * p
   * ARIA: https://github.com/w3c/aria/commit/907b62d
   * Core AAM: https://github.com/w3c/core-aam/commit/66af571
@@ -158,7 +158,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
     * Gecko: https://bugzilla.mozilla.org/show_bug.cgi?id=1466822 (has patch)
     * Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
     * Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
-  * Results: TODO
+  * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### TODO
 
