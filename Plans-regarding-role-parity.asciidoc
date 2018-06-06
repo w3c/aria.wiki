@@ -184,7 +184,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
 * thead: rowgroup
 * tfoot: rowgroup
 
-### Other
+### Other Action Required
 
 * area (no href) - map to img and update HTML-AAM
 * body  - no parity will be attempted (don't see a value in creating a root-type role)
@@ -194,7 +194,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
 * select (no multiple attribute, size <= 1): combobox - change HTML-AAM mapping to listbox with aria-expanded set to false (needs to be added to listbox) and add aria-valuetext as a supported property of listbox
 * wbr - tentatively not mapped, check with HTML-AAM and Apple about why it's mapped
 
-## No Consensus Yet
+### No Consensus Yet
 
 * canvas
 * details
