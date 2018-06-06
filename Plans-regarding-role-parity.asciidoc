@@ -94,8 +94,8 @@ toc::[]
 * Implementations:
 ** WebKit: https://trac.webkit.org/changeset/232508
 ** Gecko: https://hg.mozilla.org/mozilla-central/rev/5a34a56825e8
-** Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
-** Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
+** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=849650 - status: assigned)
+** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/ - status: assigned)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ### caption + figcaption - `caption` role (which covers both) implemented in WebKit and Gecko
@@ -106,8 +106,8 @@ toc::[]
 * Implementations:
 ** WebKit: https://trac.webkit.org/changeset/232508
 ** Gecko: https://hg.mozilla.org/mozilla-central/rev/5a34a56825e8
-** Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
-** Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
+** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=849650 - status: assigned)
+** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/ - status: assigned)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ### p - `paragraph` role implemented in WebKit and Gecko
@@ -118,8 +118,8 @@ toc::[]
 * Implementations:
 ** WebKit: https://trac.webkit.org/changeset/232508
 ** Gecko: https://hg.mozilla.org/mozilla-central/rev/5a34a56825e8
-** Blink: https://bugs.chromium.org/p/chromium/issues/detail?id=849650
-** Edge: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/
+** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=849650 - status: assigned)
+** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/ - status: assigned)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ## TODO
