@@ -193,6 +193,7 @@ Two new "generic" roles will be created: block and inline. Once they are created
 * map (when not used as an image map) - not mapped, file bug against HTML-AAM
 * select (no multiple attribute, size <= 1): combobox - change HTML-AAM mapping to listbox with aria-expanded set to false (needs to be added to listbox) and add aria-valuetext as a supported property of listbox
 * wbr - tentatively not mapped, check with HTML-AAM and Apple about why it's mapped
+
 ## No Consensus Yet
 
 * canvas
