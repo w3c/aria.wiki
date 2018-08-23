@@ -7,7 +7,7 @@ combobox | aria-expanded | false
 heading | aria-level | 2
 menuitemcheckbox | aria-checked | false
 menuitemradio | aria-checked | false
-option | aria-selected | false
+option | aria-selected | false - Resolved by PR #799
 radio | aria-checked | false
 scrollbar | aria-orientation | vertical
 scrollbar | aria-valuemin | 0
