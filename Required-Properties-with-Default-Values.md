@@ -1,6 +1,6 @@
 For issue #787 this is a list of all required properties that have default values defined
 
-Meta comment: Joanie questions if we want to maintain the fallback/error-correction information in the Core AAM. The Core AAM (Accessibility API Mappings) tells implementors how to expose roles, states, and properties for each accessibility API. If an author makes the error of failing to provide a value for a required property, the corrective measures taken by the user agent (e.g. exposing "2" as the level of a heading without an aria-level) are independent of the Accessibility API. Things that have nothing to do with Accessibility API mappings do not belong, in her opinion, in an Accessibility API Mappings spec. An alternative solution would be to add a new section to the ARIA spec stating what user agents should do to correct for missing values of required properties.
+Moved meta comment back into https://github.com/w3c/aria/issues/787 so that discussion can take place.
 
 Role | State/Property | Current Default Value | Notes
 --- | --- | --- | ---
