@@ -122,7 +122,7 @@ toc::[]
 
 ### Generic Role
 
-Two new "generic" roles will be created: block and inline. Once they are created, the following elements will be mapped to them:
+One or two new "generic" roles will be created to address block and inline elements. Once they are created, the following elements will be mapped to them:
 
 * a (no href) - inline
 * abbr - inline with TBD attribute
