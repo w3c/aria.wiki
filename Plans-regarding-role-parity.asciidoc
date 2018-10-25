@@ -82,45 +82,41 @@ toc::[]
 
 ### Parity Achieved in ARIA 1.2
 
-* (Nothing yet, but see In Progress items below)
-
-## In Progress
-
 ### blockquote - `blockquote` role implemented in WebKit and Gecko
 * ARIA: https://github.com/w3c/aria/commit/907b62d
 * Core AAM: https://github.com/w3c/core-aam/commit/66af571
-* Authoring Practices: TODO (https://github.com/w3c/aria-practices/issues/700)
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
-** WebKit: https://trac.webkit.org/changeset/232508
-** Gecko: https://hg.mozilla.org/mozilla-central/rev/5a34a56825e8
-** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=849650 - status: assigned)
-** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/ - status: assigned)
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+** WebKit: DONE
+** Gecko: DONE
+** Blink: DONE
+** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/)
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
 ### caption + figcaption - `caption` role (which covers both) implemented in WebKit and Gecko
 * ARIA: https://github.com/w3c/aria/commit/907b62d
 * Core AAM: https://github.com/w3c/core-aam/commit/66af571
-* Authoring Practices: TODO (https://github.com/w3c/aria-practices/issues/700)
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
-** WebKit: https://trac.webkit.org/changeset/232508
-** Gecko: https://hg.mozilla.org/mozilla-central/rev/5a34a56825e8
-** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=849650 - status: assigned)
-** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/ - status: assigned)
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+** WebKit: DONE
+** Gecko: DONE
+** Blink: DONE
+** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/)
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
 ### p - `paragraph` role implemented in WebKit and Gecko
 * ARIA: https://github.com/w3c/aria/commit/907b62d
 * Core AAM: https://github.com/w3c/core-aam/commit/66af571
-* Authoring Practices: TODO (https://github.com/w3c/aria-practices/issues/700)
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
-** WebKit: https://trac.webkit.org/changeset/232508
-** Gecko: https://hg.mozilla.org/mozilla-central/rev/5a34a56825e8
-** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=849650 - status: assigned)
-** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/ - status: assigned)
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+** WebKit: DONE
+** Gecko: DONE
+** Blink: DONE
+** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/)
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
 ## TODO
 
