@@ -36,7 +36,7 @@
     *   Example: `<div aria-annotation="comment" role="group"> `or \
 `<div role="annotation-comment" role="group">`
     *   Multiple types are supported: if more than one type is provided then only the first may be mapped through accessibility APIs. For example, `<div aria-annotation="suggestion comment">` would indicate that there is a suggestion with comments, but some APIs may only expose it as a "suggestion".
-*   **<ins>**/**<del>** (required for the "revision" and "suggestion" annotation types)
+*   **`<ins>`**/**`<del>`** (required for the "revision" and "suggestion" annotation types)
     *   Provided as children of the annotated content, and define a past change or proposed future change to the document. TBD: Alternatively, when ARIA provides roles for insertion and deletion, the role attribute could be used instead.
     *   Example: `<p>Everyone is encouraged to bring a <span aria-details="suggestion-info-1"><del>side dish</del><ins>beverage</ins></span> to share.</p>.`
     *   Ordering: the ARIA spec should define whether the order is important for these 1-2 children. I suggest the AT should handle all permutations in the ordering.
