@@ -27,7 +27,7 @@
     *   Example: `<span aria-details="comments">This is commented text</span>`
 *   **role** (optional, NMTOKENS)
     *   Goes on the annotation, describing the type of annotation. See below for a list of roles and more details.
-    *   Example: `<div role="annotation-comment">
+    *   Example: `<div role="annotation-comment">`
     *   As is always the case, multiple roles are supported: if more than one role is provided then the first recognized role may be mapped through accessibility APIs. The most important or specific role should always go first. For example, `<div role="aria-suggestion aria-comment group">` would indicate that there is a suggestion with comments, but some APIs may only expose it as a "suggestion".
 *   **`<ins>`**/**`<del>`** (required for the "revision" and "suggestion" annotation types)
     *   Provided as children of the annotated content, and define a past change or proposed future change to the document. TBD: Alternatively, when ARIA provides roles for insertion and deletion, the role attribute could be used instead.
