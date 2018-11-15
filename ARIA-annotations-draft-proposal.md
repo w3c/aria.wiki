@@ -55,8 +55,8 @@ These go on the annotation, not the annotated content.
 
 
 
-*   **attribution **— authoring information for the annotated content. TBD: Note from @mck, we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it.
-*   **comment **— one or more comments, or a comment thread
+*   **attribution**— authoring information for the annotated content. TBD: Note from @mck, we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it.
+*   **comment**— one or more comments, or a comment thread
 *   **description**  — generic description. This is also the default if not annotation type is specified.
 *   **revision** — this is a historical change that has already been accepted. The source annotated content will contain 1-2 children for the insertion and/or deletion.
 *   **suggestion** — proposed edit. The source annotation will contain 1-2 children for the proposed insertion and/or deletion.
@@ -74,7 +74,7 @@ Use the singular form: for consistency, all of the annotation types are in the s
 *   **error** — in code in code editor: use the already supported aria-invalid="true" + aria-errormessage=id
 *   **warning **— in code editor: may want to add aria-invalid="warning" as possible value (and like error, can use aria-errormessage=id)
 *   **bookmark** — would need more info on this use case in order to support it
-*   **breakpoint **— does not always come with additional visible information, so it would be difficult to shoehorn into this use case. For this one, perhaps a role="mark" or a new role="breakpoint" could be used, along with aria-describedby. Or, a visible button could be used on the line with the breakpoint, that is labelled as a breakpoint button.
+*   **breakpoint**— does not always come with additional visible information, so it would be difficult to shoehorn into this use case. For this one, perhaps a role="mark" or a new role="breakpoint" could be used, along with aria-describedby. Or, a visible button could be used on the line with the breakpoint, that is labelled as a breakpoint button.
 
 
 ## Platform Accessibility mappings
