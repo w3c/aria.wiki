@@ -55,7 +55,7 @@ All annotation- prefixed roles would inherit from an abstract role of "annotatio
 *   **annotation-revision** — this is a historical change that has already been accepted. The source annotated content will contain 1-2 children for the insertion and/or deletion.
 *   **annotation-suggestion** — proposed edit. The source annotation will contain 1-2 children for the proposed insertion and/or deletion.
 *   **annotation-presence** — similar to attribution, but relates to editing that is happening right now. For example, "Mr. Smith is editing nearby".
-*   **doc-footnote**, **doc-endnote**, **doc-biblioentry**, or **annotation-reference** for footnotes and endnotes, or other generalized references. In the case of footnotes and endnotes, the annotated content will be the referencing number and should also receive a role of **doc-noteref**, **doc-glossref**, **doc-biblioref**, etc.
+*   **doc-footnote**, **doc-endnote**, **doc-biblioentry**, or **annotation-reference** for footnotes, endnotes, bibliography entries, or generalized references. When using DPUB roles, the annotated content will be the referencing number and should also receive a role of **doc-noteref**, **doc-glossref**, **doc-biblioref**, etc. TBD: there is no doc-glossentry to match doc-glossref, should there be? There is doc-glossary as a container but no role for the individual glossary entries.
 
 Use the singular form: for consistency, all of the annotation types are in the singular form of the word, even though in some cases the plural could have made sense, as in "comment" where there may be multiple comments.
 
