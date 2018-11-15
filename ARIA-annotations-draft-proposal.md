@@ -72,7 +72,7 @@ Use the singular form: for consistency, all of the annotation types are in the s
 
 *   **highlight**  — this does not fit the proposed definition of an annotation in that it does not point to additional info. Therefore, ARIA WG should consider adding something like role=mark (would need to be added)  or em/strong for role parity
 *   **error** — in code in code editor: use the already supported aria-invalid="true" + aria-errormessage=id
-*   **warning **— in code editor: may want to add aria-invalid="warning" as possible value (and like error, can use aria-errormessage=id)
+*   **warning**— in code editor: may want to add aria-invalid="warning" as possible value (and like error, can use aria-errormessage=id)
 *   **bookmark** — would need more info on this use case in order to support it
 *   **breakpoint**— does not always come with additional visible information, so it would be difficult to shoehorn into this use case. For this one, perhaps a role="mark" or a new role="breakpoint" could be used, along with aria-describedby. Or, a visible button could be used on the line with the breakpoint, that is labelled as a breakpoint button.
 
