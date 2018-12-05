@@ -1,11 +1,11 @@
 # ARIA Annotation use cases, markup and more
 
 
-## What is an annotation in ARIA?
+## Definitions
 
+Annotations as they relate to ARIA:
 
-
-*   In ARIA, an _annotation_ is visible information within a page, that is pointed via a relationship by the content that is related to it.
+*   An _annotation_ is visible information within a page, that is pointed via a relationship by the content that is related to it.
 *   The _annotated content_ is the range of text or other object that points to the _annotation_. 
 *   The _annotation purpose_ is the general role that the annotation plays in the current data set, e.g. a comment vs. a footnote.
 
