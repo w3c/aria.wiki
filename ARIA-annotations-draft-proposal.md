@@ -122,7 +122,6 @@ This example is useful for the "identifying" motivation.
 ```<p>A <a href="https://en.wikipedia.org/wiki/Cat">cat</a> is one of our favorite quirky pets.</p>```
 
 ### Proposed Mapping Table
-
 <table>
   <tbody>
     <tr>
@@ -144,10 +143,10 @@ This example is useful for the "identifying" motivation.
         <p>Assessing motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-comment&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to assess the target resource in some way, rather than simply make a comment about it. For example to write a review or assessment of a book, assess the quality of a dataset, or provide an assessment of a student's work.</p>
@@ -161,7 +160,7 @@ This example is useful for the "identifying" motivation.
         <p>none</p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to create a bookmark to the Target or part thereof. For example an Annotation that bookmarks the point in a text where the reader finished reading.</p>
@@ -172,10 +171,10 @@ This example is useful for the "identifying" motivation.
         <p>Classifying motivation</p>
       </td>
       <td>
-        <p>None, although aria-roledescription or aria-label could be used to provide further details about the object</p>
+        <p><code>role=&rdquo;annotation-description&rdquo;</code></p>
       </td>
       <td>
-        <p>none</p>
+        <p><code>aria-details=[id]</code> (if classifications visible in page)</p>
       </td>
       <td>
         <p>The motivation for when the user intends to classify the Target as something. For example to classify an image as a portrait.</p>
@@ -186,10 +185,10 @@ This example is useful for the "identifying" motivation.
         <p>Commenting motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-comment&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to comment about the Target. For example to provide a commentary about a particular PDF document.</p>
@@ -200,10 +199,10 @@ This example is useful for the "identifying" motivation.
         <p>Describing motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-description&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-description&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to describe the Target, as opposed to (for example) a comment about it. For example describing the above PDF's contents, rather than commenting on their accuracy.</p>
@@ -214,10 +213,10 @@ This example is useful for the "identifying" motivation.
         <p>Editing motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-suggestion&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-suggestion&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
         <p>Must also have &lt;ins&gt;, &lt;del&gt; child or both </p>
       </td>
       <td>
@@ -232,7 +231,7 @@ This example is useful for the "identifying" motivation.
         <p>none</p>
       </td>
       <td>
-        <p>Use ```&lt;mark&gt;``` or appropriate ARIA role from role parity work once available</p>
+        <p>Use <code>&lt;mark&gt;</code> or appropriate ARIA role from role parity work once available</p>
       </td>
       <td>
         <p>The motivation for when the user intends to highlight the Target resource or segment of it. For example to draw attention to the selected text that the annotator disagrees with.</p>
@@ -246,7 +245,7 @@ This example is useful for the "identifying" motivation.
         <p>none</p>
       </td>
       <td>
-        <p>```&lt;a href=[IRI]&gt;external link&lt;/a&gt;```</p>
+        <p><code>&lt;a href=[IRI]&gt;external link&lt;/a&gt;</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to assign an identity to the Target. For example to associate the IRI that identifies a city with a mention of the city in a web page.</p>
@@ -260,7 +259,7 @@ This example is useful for the "identifying" motivation.
         <p>none</p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to link to a resource related to the Target.</p>
@@ -271,10 +270,10 @@ This example is useful for the "identifying" motivation.
         <p>Moderating motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-comment&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to assign some value or quality to the Target. For example annotating an Annotation to moderate it up in a trust network or threaded discussion.</p>
@@ -285,10 +284,10 @@ This example is useful for the "identifying" motivation.
         <p>Questioning motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-comment&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to ask a question about the Target. For example, to ask for assistance with a particular section of text, or question its veracity.</p>
@@ -299,10 +298,10 @@ This example is useful for the "identifying" motivation.
         <p>Replying motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-comment&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p>The motivation for when the user intends to reply to a previous statement, either an Annotation or another resource. For example providing the assistance requested in the above.</p>
@@ -313,10 +312,10 @@ This example is useful for the "identifying" motivation.
         <p>Tagging motivation</p>
       </td>
       <td>
-        <p>```role=&rdquo;note&rdquo;, e.g. &lt;div role=&rdquo;note&rdquo;&gt;Tags: cats, pets&lt;/div&gt;```</p>
+        <p><code>role=&rdquo;note&rdquo;, e.g. &lt;div role=&rdquo;note&rdquo;&gt;Tags: cats, pets&lt;/div&gt;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]``` (if tags are visible in content)</p>
+        <p><code>aria-details=[id]</code> (if tags are visible in content)</p>
       </td>
       <td>
         <p>The motivation for when the user intends to associate a tag with the Target.</p>
@@ -327,10 +326,10 @@ This example is useful for the "identifying" motivation.
         <p>Attribution from provenance chunk</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-attribution&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-attribution&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]``` (if attribution is visible in content)</p>
+        <p><code>aria-details=[id]</code> (if attribution is visible in content)</p>
       </td>
       <td>
         <p>Authoring information for the annotated content</p>
@@ -341,11 +340,11 @@ This example is useful for the "identifying" motivation.
         <p>Does not currently exist in Web Annotations Data Model</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-revision&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-revision&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
-        <p>Must also have ```&lt;ins&gt;```, ```&lt;del&gt```; child or both </p>
+        <p><code>aria-details=[id]</code></p>
+        <p>Must also have <code>&lt;ins&gt;</code>, <code>&lt;del&gt</code>; child or both </p>
       </td>
       <td>
         <p>This is a historical change that has already been accepted. The source annotated content will contain 1-2 children for the insertion and/or deletion</p>
@@ -356,10 +355,10 @@ This example is useful for the "identifying" motivation.
         <p>Does not currently exist in Web Annotations Data Model</p>
       </td>
       <td>
-        <p>```role=&rdquo;annotation-presence&rdquo;```</p>
+        <p><code>role=&rdquo;annotation-presence&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details=[id]```</p>
+        <p><code>aria-details=[id]</code></p>
       </td>
       <td>
         <p</p>
@@ -370,10 +369,10 @@ This example is useful for the "identifying" motivation.
         <p>Does not currently exist in Web Annotations Data Model</p>
       </td>
       <td>
-        <p>```role=&rdquo;doc-footnote&rdquo; | &ldquo;doc-endnote&rdquo; | &ldquo;doc-biblioentry&rdquo;```</p>
+        <p><code>role=&rdquo;doc-footnote&rdquo; | &ldquo;doc-endnote&rdquo; | &ldquo;doc-biblioentry&rdquo;</code></p>
       </td>
       <td>
-        <p>```aria-details```</p>
+        <p><code>aria-details</code></p>
       </td>
       <td>
         <p>In-page links for footnotes, endnotes, bibliographical information in a document</p>
