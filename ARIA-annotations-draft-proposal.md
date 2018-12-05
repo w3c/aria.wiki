@@ -18,7 +18,7 @@ ARIA annotations are more limited than what can be expressed in the Web Annotati
 
 In addition, ARIA annotations do not contain as much information. It only contains what is necessary for the identified use cases.
 
-For more information, please see the Addendum on mapping Web Annotations Data Model to ARIA annotations.
+For more information, please see the [Addendum on mapping Web Annotations Data Model to HTML/ARIA](#addendum-mapping-from-the-web-annotations-data-model).
 
 ## Web content use cases
 
