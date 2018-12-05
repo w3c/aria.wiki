@@ -14,7 +14,7 @@ Annotations as they relate to ARIA:
 
 ARIA annotations are more limited than from annotations in other systems, which can point to information external to the web page, or may not point to any other information at all (e.g. a highlight). In addition, ARIA annotations do not contain as much information. It only contains what is necessary for the identified use cases.
 
-## High level use cases
+## Web content use cases
 
 
 
