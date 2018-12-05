@@ -12,7 +12,13 @@ Annotations as they relate to ARIA:
 
 ## How do ARIA annotations relate to the Web Annotations Data Model?
 
-ARIA annotations are more limited than from annotations in other systems, which can point to information external to the web page, or may not point to any other information at all (e.g. a highlight). In addition, ARIA annotations do not contain as much information. It only contains what is necessary for the identified use cases.
+ARIA annotations are more limited than what can be expressed in the Web Annotations Data Model.
+* They cannot point to information external to the web page
+* They must point to additional information in the page (e.g. a simple "highlight" does not do this).
+
+In addition, ARIA annotations do not contain as much information. It only contains what is necessary for the identified use cases.
+
+For more information, please see the Addendum on mapping Web Annotations Data Model to ARIA annotations.
 
 ## Web content use cases
 
