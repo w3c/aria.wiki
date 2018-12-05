@@ -1,13 +1,17 @@
-# Annotation use cases and markup
+# ARIA Annotation use cases, markup and more
 
 
-## What is an annotation?
+## What is an annotation in ARIA?
 
 
 
-*   An _annotation_ is visible information within a page, that is pointed via a relationship by the content that is related to it.
+*   In ARIA, an _annotation_ is visible information within a page, that is pointed via a relationship by the content that is related to it.
 *   The _annotated content_ is the range of text or other object that points to the _annotation_. 
 
+
+## How do ARIA annotations relate to the Web Annotations Data Model?
+
+ARIA annotations are more limited than from annotations in other systems, which can point to information external to the web page, or may not point to any other information at all (e.g. a highlight). In addition, ARIA annotations do not contain as much information. It only contains what is necessary for the identified use cases.
 
 ## High level use cases
 
@@ -18,8 +22,16 @@
 *   Published content
 
 
-### Proposed Markup
+## Assistive technology use cases
 
+* AT user issues command to navigate to previous/next annotated content (e.g. next commented text)
+* AT user issues command to navigate to previous/next annotation (e.g. next comment)
+* AT user issues one of the above commands, but filtered by annotation purpose (e.g. footnotes only)
+* AT user issues command to navigate from annotation to annotated content, or vice-versa
+* Screen reader provides viewing options for reading annotations inline, where the annotation purpose is abbreviated, e.g. "comment" becomes "*ct"
+
+
+### Proposed Markup
 
 
 *   **aria-details** (required, IDREF)
