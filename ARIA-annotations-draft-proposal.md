@@ -79,8 +79,9 @@ All annotation- prefixed roles would inherit from an abstract role of "annotatio
 Use the singular form: for consistency, all of the annotation purposes are in the singular form of the word, even though in some cases the plural could have made sense, as in "comment" where there may be multiple comments.
 
 
-## Rejected aria-annotation values
+## Rejected annotation purposes
 
+For now, the following annotation purposes have not been assigned new roles:
 
 
 *   **highlight**  — this does not fit the proposed definition of an annotation in that it does not point to additional info. Therefore, ARIA WG should consider adding something like role=mark (would need to be added)  or em/strong for role parity
