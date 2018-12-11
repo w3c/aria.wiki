@@ -61,9 +61,9 @@ In addition, the following markup may be helpful but is not really part of the a
     *   If this is found on the annotation body, it could provides a useful label or description for the annotation, that could be presented by a screen reader in a mode where the user wanted to understand more about the annotation bodies in context but the annotation bodies themselves would be too long.
 
 
-## Roles for annotations
+## Roles for annotation purposes
 
-These go on the annotation, not the annotated content.
+These go on the annotation body, not the annotated content.
 
 All annotation- prefixed roles would inherit from an abstract role of "annotation", which would inherit from "structure". If the role is not provided, then the annotation is simply treated as a description, as it would already be via aria-details usage.
 
