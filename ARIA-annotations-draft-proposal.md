@@ -5,16 +5,17 @@
 
 Annotations as they relate to ARIA:
 
-*   An _annotation_ is visible information within a page, that is pointed via a relationship by the content that is related to it.
-*   The _annotated content_ is the range of text or other object that points to the _annotation_. 
-*   The _annotation purpose_ is the general role that the annotation plays in the current data set, e.g. a comment vs. a footnote.
+*   An _annotation_ is the combination of annotated content and it's related annotation body.
+*   The _annotated content_ is the range of text or other object which the _annotation body_ is "about". [In the Web Annotations Data Model](https://www.w3.org/TR/annotation-model/#motivation-and-purpose), this is known as the _annotation target_. However, because the term "target" has a specific meaning in accessibility APIs as the end (and not beginning) of a relation, the alternate term annotated content is used here, in order to avoid confusion with the actual use of aria-details for annotations.
+*   The _annotation body_ is visible information within a page which is connected to annotated content for a related purpose.
+*   The _annotation purpose_ is the role the _annotation body_ plays in relation to the _annotation target_, e.g. commentary vs. a footnote.
 
 
 ## How do ARIA annotations relate to the Web Annotations Data Model?
 
 ARIA annotations are more limited than what can be expressed in the Web Annotations Data Model.
 * They cannot point to information external to the web page
-* They must point to additional information in the page (e.g. a simple "highlight" does not do this).
+* They must point to additional information within that web the page (e.g. a simple "highlight" does not do this).
 
 In addition, ARIA annotations do not contain as much information. It only contains what is necessary for the identified use cases.
 
@@ -32,22 +33,21 @@ For more information, please see the [Addendum on mapping Web Annotations Data M
 ## Assistive technology use cases
 
 * AT user issues command to navigate to previous/next annotated content (e.g. next commented text)
-* AT user issues command to navigate to previous/next annotation (e.g. next comment)
-* AT user issues one of the above commands, but filtered by annotation purpose (e.g. footnotes only)
-* AT user issues command to navigate from annotation to annotated content, or vice-versa
-* Screen reader provides viewing options for reading annotations inline, where the annotation purpose is abbreviated, e.g. "comment" becomes "*ct"
-
+* AT user issues command to navigate to previous/next annotation body (e.g. next comment)
+* AT user issues one of the above commands, but filtered by annotation purpose (e.g. commentary only)
+* AT user issues command to navigate from annotation body to the annotated content, or vice-versa
+* Screen reader provides viewing options for reading annotation purposes, where the purpose is shortened, e.g. "commentary" becomes "*ct"
 
 ### Proposed Markup
 
 
 *   **aria-details** (required, IDREF)
-    *   Goes on the annotated content, and points to the in-page annotation.
+    *   Goes on the annotated content, and points to the in-page annotation body.
     *   Example: `<span aria-details="comments">This is commented text</span>`
 *   **role** (optional, NMTOKENS)
-    *   Goes on the annotation, describing the annotation purpose. See below for a list of roles and more details.
-    *   Example: `<div role="annotation-comment">`
-    *   As is always the case, multiple roles are supported: if more than one role is provided then the first recognized role may be mapped through accessibility APIs. The most important or specific role should always go first. For example, `<div role="aria-suggestion aria-comment group">` would indicate that there is a suggestion with comments, but some APIs may only expose it as a "suggestion".
+    *   Goes on the annotation body, describing the annotation purpose. See below for a list of roles and more details.
+    *   Example: `<div role="annotation-commentary">`
+    *   As is always the case, multiple roles are supported: if more than one role is provided then the first recognized role may be mapped through accessibility APIs. The most important or specific role should always go first. For example, `<div role="annotation-suggestion annotation-commentary group">` would indicate that there is a suggestion with comments, but some APIs may only expose it as a "suggestion".
 *   **`<ins>`**/**`<del>`** (required for the "revision" and "suggestion" annotation purposes)
     *   Provided as children of the annotated content, and define a past change or proposed future change to the document. TBD: Alternatively, when ARIA provides roles for insertion and deletion, the role attribute could be used instead.
     *   Example: `<p>Everyone is encouraged to bring a <span aria-details="suggestion-info-1"><del>side dish</del><ins>beverage</ins></span> to share.</p>.`
@@ -58,7 +58,7 @@ In addition, the following markup may be helpful but is not really part of the a
 
 
 *   **aria-label**/**aria-labelledby/aria-describedby** (optional)
-    *   If this is found on the annotation, it could provides a useful label or description for the annotation, that could be presented by a screen reader in a mode where the user wanted to understand more about the annotations in context but the annotations themselves would be too long.
+    *   If this is found on the annotation body, it could provides a useful label or description for the annotation, that could be presented by a screen reader in a mode where the user wanted to understand more about the annotation bodies in context but the annotation bodies themselves would be too long.
 
 
 ## Roles for annotations
@@ -69,14 +69,14 @@ All annotation- prefixed roles would inherit from an abstract role of "annotatio
 
 
 *   **annotation-attribution**— authoring information for the annotated content. TBD: Note from @mck, we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it.
-*   **annotation-comment**— one or more comments, or a comment thread
+*   **annotation-commentary**— one or more comments, or a comment thread
 *   **annotation-description**  — generic description. This is also the default if the annotation purpose is unspecified.
 *   **annotation-revision** — this is a historical change that has already been accepted. The source annotated content will contain 1-2 children for the insertion and/or deletion.
 *   **annotation-suggestion** — proposed edit. The source annotation will contain 1-2 children for the proposed insertion and/or deletion.
 *   **annotation-presence** — similar to attribution, but relates to editing that is happening right now. For example, "Mr. Smith is editing nearby".
 *   **doc-footnote**, **doc-endnote**, **doc-biblioentry**, or **annotation-reference** for footnotes, endnotes, bibliography entries, or generalized references. When using DPUB roles, the annotated content will be the referencing number and should also receive a role of **doc-noteref**, **doc-glossref**, **doc-biblioref**, etc. TBD: there is no doc-glossentry to match doc-glossref, should there be? There is doc-glossary as a container but no role for the individual glossary entries.
 
-Use the singular form: for consistency, all of the annotation purposes are in the singular form of the word, even though in some cases the plural could have made sense, as in "comment" where there may be multiple comments.
+Use the singular form: for consistency, all of the annotation purposes are in the singular form of the word, even though in some cases the plural could have made sense, as in "suggestion" where there may be multiple suggestions.
 
 
 ## Rejected annotation purposes
@@ -84,10 +84,10 @@ Use the singular form: for consistency, all of the annotation purposes are in th
 For now, the following annotation purposes have not been assigned new roles:
 
 
-*   **highlight**  — this does not fit the proposed definition of an annotation in that it does not point to additional info. Therefore, ARIA WG should consider adding something like role=mark (would need to be added)  or em/strong for role parity
+*   **highlight**  — this does not fit the proposed definition of an annotation in that it does not point to additional info. Therefore, ARIA WG should consider adding something like role=mark (would need to be added for role parity), or the author can use HTML via <mark>/<em>/<strong>
 *   **error** — in code in code editor: use the already supported aria-invalid="true" + aria-errormessage=id
 *   **warning**— in code editor: may want to add aria-invalid="warning" as possible value (and like error, can use aria-errormessage=id)
-*   **bookmark** — would need more info on this use case in order to support it
+*   **bookmark** — similar to "annotation-presnence"; would need more info on this use case in order to support it
 *   **breakpoint**— does not always come with additional visible information, so it would be difficult to shoehorn into this use case. For this one, perhaps a role="mark" or a new role="breakpoint" could be used, along with aria-describedby. Or, a visible button could be used on the line with the breakpoint, that is labelled as a breakpoint button.
 
 
@@ -103,14 +103,14 @@ For now, the following annotation purposes have not been assigned new roles:
 
 ## Addendum: Mapping from the Web Annotations Data Model
 
-An important use case is to convert annotation data from the Web Annotations Data Model (in JSON format) into accessible content, with the goal of enabling AT support. The following are non-normative suggestions for accomplishing this.
+An important use case is to convert annotation data from the Web Annotations Data Model (typically in JSON format) into accessible content, with the goal of enabling AT support. The following are non-normative suggestions for accomplishing this.
 
 ### Example 1: Describing a relationship to in-page visible content
 
 Translating a “commenting” motivation in the data model to the appropriate ARIA and HTML markup:
 
 ```<p>The following cats have been deemed <span aria-details=”comment-thread-1”>uncooperative</span>.</p>
-<div id=”comment-thread-1” role=”annotation-comment”>
+<div id=”comment-thread-1” role=”annotation-commentary”>
 <h1>Comment by Ruff Finkledog</h1>
 <p>Wouldn’t it be simpler to list the cooperative cats?</p>
 </div>
@@ -150,7 +150,7 @@ This example is useful for the "identifying" motivation.
         <p>Assessing motivation</p>
       </td>
       <td>
-        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
+        <p><code>role=&rdquo;annotation-commentary&rdquo;</code></p>
       </td>
       <td>
         <p><code>aria-details=[id]</code></p>
@@ -192,7 +192,7 @@ This example is useful for the "identifying" motivation.
         <p>Commenting motivation</p>
       </td>
       <td>
-        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
+        <p><code>role=&rdquo;annotation-commentary&rdquo;</code></p>
       </td>
       <td>
         <p><code>aria-details=[id]</code></p>
@@ -277,7 +277,7 @@ This example is useful for the "identifying" motivation.
         <p>Moderating motivation</p>
       </td>
       <td>
-        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
+        <p><code>role=&rdquo;annotation-commentary&rdquo;</code></p>
       </td>
       <td>
         <p><code>aria-details=[id]</code></p>
@@ -291,7 +291,7 @@ This example is useful for the "identifying" motivation.
         <p>Questioning motivation</p>
       </td>
       <td>
-        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
+        <p><code>role=&rdquo;annotation-commentary&rdquo;</code></p>
       </td>
       <td>
         <p><code>aria-details=[id]</code></p>
@@ -305,7 +305,7 @@ This example is useful for the "identifying" motivation.
         <p>Replying motivation</p>
       </td>
       <td>
-        <p><code>role=&rdquo;annotation-comment&rdquo;</code></p>
+        <p><code>role=&rdquo;annotation-commentary&rdquo;</code></p>
       </td>
       <td>
         <p><code>aria-details=[id]</code></p>
