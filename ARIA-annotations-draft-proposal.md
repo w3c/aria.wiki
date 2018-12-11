@@ -68,7 +68,7 @@ These go on the annotation body, not the annotated content.
 All annotation- prefixed roles would inherit from an abstract role of "annotation", which would inherit from "structure". If the role is not provided, then the annotation is simply treated as a description, as it would already be via aria-details usage.
 
 
-*   **annotation-attribution**— authoring information for the annotated content. TBD: Note from @mck, we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it.
+*   **annotation-attribution**— authoring information for the annotated content. TBD: Note from @mck, we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it. Also, determine whether this in reality can be considered redundant with annotation-attribution.
 *   **annotation-commentary**— one or more comments, or a comment thread
 *   **annotation-description**  — generic description. This is also the default if the annotation purpose is unspecified.
 *   **annotation-revision** — this is a historical change that has already been accepted. The source annotated content will contain 1-2 children for the insertion and/or deletion.
