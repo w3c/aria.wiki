@@ -70,7 +70,7 @@ All annotation- prefixed roles would inherit from an abstract role of "annotatio
 
 *   **annotation-attribution**— authoring information for the annotated content. TBD: Note from @mck, we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it. Also, determine whether this in reality can be considered redundant with annotation-attribution.
 *   **annotation-commentary**— one or more comments, or a comment thread
-*   **annotation-description**  — generic description. This is also the default if the annotation purpose is unspecified.
+*   **annotation-description**  — generic description. This is also the default if the annotation purpose is unspecified. TBD: rather than add an extra role here, I suggest that for a description that aria-details just not use any of the other annotation roles.
 *   **annotation-revision** — this is a historical change that has already been accepted. The source annotated content will contain 1-2 children for the insertion and/or deletion.
 *   **annotation-suggestion** — proposed edit. The source annotation will contain 1-2 children for the proposed insertion and/or deletion.
 *   **annotation-presence** — similar to attribution, but relates to editing that is happening right now. For example, "Mr. Smith is editing nearby".
