@@ -109,7 +109,8 @@ An important use case is to convert annotation data from the Web Annotations Dat
 
 Translating a “commenting” motivation in the data model to the appropriate ARIA and HTML markup:
 
-```<p>The following cats have been deemed <span aria-details=”comment-thread-1”>uncooperative</span>.</p>
+```html
+<p>The following cats have been deemed <span aria-details=”comment-thread-1”>uncooperative</span>.</p>
 <div id=”comment-thread-1” role=”annotation-commentary”>
 <h1>Comment by Ruff Finkledog</h1>
 <p>Wouldn’t it be simpler to list the cooperative cats?</p>
@@ -120,13 +121,17 @@ Translating a “commenting” motivation in the data model to the appropriate A
 
 This example is useful for the "highlighting" motivation.
 
-```<p>The word <mark>cat</mark> is highlighted</p>```
+```html
+<p>The word <mark>cat</mark> is highlighted</p>
+```
 
 ### Example 3: Describing a Web Annotation that is related to external content only
 
 This example is useful for the "identifying" motivation.
 
-```<p>A <a href="https://en.wikipedia.org/wiki/Cat">cat</a> is one of our favorite quirky pets.</p>```
+```html
+<p>A <a href="https://en.wikipedia.org/wiki/Cat">cat</a> is one of our favorite quirky pets.</p>
+```
 
 ### Proposed Mapping Table
 <table>
