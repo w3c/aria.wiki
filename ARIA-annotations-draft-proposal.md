@@ -6,7 +6,7 @@
 Annotations as they relate to ARIA:
 
 *   An _annotation_ is the combination of annotated content and it's related annotation body.
-*   The _annotated content_ is the range of text or other object which the _annotation body_ is "about". [In the Web Annotations Data Model](https://www.w3.org/TR/annotation-model/#motivation-and-purpose), this is known as the _annotation target_. However, because the term "target" has a specific meaning in accessibility APIs as the end (and not beginning) of a relation, the alternate term annotated content is used here, in order to avoid confusion with the actual use of aria-details for annotations.
+*   The _annotated content_ is the range of text or other object which the _annotation body_ is "about". Note: [In the Web Annotations Data Model](https://www.w3.org/TR/annotation-model/#motivation-and-purpose), this is known as the _annotation target_. However, because the term "target" has a specific meaning in accessibility APIs as the end (and not beginning) of a relation, the term annotated content is preferred here, in order to avoid confusion with the actual directionality of aria-details in ARIA annotation markup.
 *   The _annotation body_ is visible information within a page which is connected to annotated content for a related purpose.
 *   The _annotation purpose_ is the role the _annotation body_ plays in relation to the _annotation target_, e.g. commentary vs. a footnote.
 
