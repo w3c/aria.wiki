@@ -43,13 +43,14 @@ For more information, please see the [Addendum on mapping Web Annotations Data M
 
 *   **aria-details** (required, IDREF)
     *   Goes on the annotated content, and points to the in-page annotation body.
-    *   Example: `<span aria-details="comments">This is commented text</span>`
-*   **role** (optional, NMTOKENS)
+    *   Example: `<mark aria-details="comments">This is commented text</mark>`
+    *   No specific tag or role is required. However, it may be desirable to prefer `<mark>` over a generic element such as `<span>` when there is a visible highlight
+*   **role** (optional, NMTOKENS) on the annotation body
     *   Goes on the annotation body, describing the annotation purpose. See below for a list of roles and more details.
     *   Example: `<div role="annotation-commentary">`
     *   As is always the case, multiple roles are supported: if more than one role is provided then the first recognized role may be mapped through accessibility APIs. The most important or specific role should always go first. For example, `<div role="annotation-suggestion annotation-commentary group">` would indicate that there is a suggestion with comments, but some APIs may only expose it as a "suggestion".
 *   **`<ins>`**/**`<del>`** (required for the "revision" and "suggestion" annotation purposes)
-    *   Provided as children of the annotated content, and define a past change or proposed future change to the document. TBD: Alternatively, when ARIA provides roles for insertion and deletion, the role attribute could be used instead.
+    *   Provided as children of the annotated content, and define a past change or proposed future change to the document. [TBD] @aleventhal: Alternatively, if/when ARIA provides roles for insertion and deletion, the role attribute could be used instead.
     *   Example: `<p>Everyone is encouraged to bring a <span aria-details="suggestion-info-1"><del>side dish</del><ins>beverage</ins></span> to share.</p>.`
     *   Ordering: the ARIA spec should define whether the order is important for these 1-2 children. I suggest the AT should handle all permutations in the ordering.
 
@@ -68,13 +69,13 @@ These go on the annotation body, not the annotated content.
 All annotation- prefixed roles would inherit from an abstract role of "annotation", which would inherit from "structure". If the role is not provided, then the annotation is simply treated as a description, as it would already be via aria-details usage.
 
 
-*   **annotation-attribution**— authoring information for the annotated content. TBD: Note from @mck, we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it. Also, determine whether this in reality can be considered redundant with annotation-attribution.
+*   **annotation-attribution**— authoring information for the annotated content. [TBD] @mck we may want to choose a better name as this name may ultimately just be used by screen readers and most users might not know what to make of it. [TBD#2] @aleventhal: recommend we make this redundant with annotation-revision, and remove this one.
 *   **annotation-commentary**— one or more comments, or a comment thread
-*   **annotation-description**  — generic description. This is also the default if the annotation purpose is unspecified. TBD: rather than add an extra role here, I suggest that for a description that aria-details just not use any of the other annotation roles.
+*   **annotation-description**  — generic description. This is also the default if the annotation purpose is unspecified. [TBD] @aleventhal: rather than add an extra role here, how about the author simply not use any of the other annotation roles.
 *   **annotation-revision** — this is a historical change that has already been accepted. The source annotated content will contain 1-2 children for the insertion and/or deletion.
 *   **annotation-suggestion** — proposed edit. The source annotation will contain 1-2 children for the proposed insertion and/or deletion.
 *   **annotation-presence** — similar to attribution, but relates to editing that is happening right now. For example, "Mr. Smith is editing nearby".
-*   **doc-footnote**, **doc-endnote**, **doc-biblioentry**, or **annotation-reference** for footnotes, endnotes, bibliography entries, or generalized references. When using DPUB roles, the annotated content will be the referencing number and should also receive a role of **doc-noteref**, **doc-glossref**, **doc-biblioref**, etc. TBD: there is no doc-glossentry to match doc-glossref, should there be? There is doc-glossary as a container but no role for the individual glossary entries. TBD#2 - for footnotes and endnotes, it would seem that using doc-noteref and doc-backlink are redundant with just using aria-details and doc-footnote/doc-endnote, so it's unclear if they should be required.
+*   **doc-footnote**, **doc-endnote**, **doc-biblioentry**, or **annotation-reference** for footnotes, endnotes, bibliography entries, or generalized references. When using DPUB roles, the annotated content will be the referencing number and should also receive a role of **doc-noteref**, **doc-glossref**, **doc-biblioref**, etc. [TBD] @aleventhal: there is no doc-glossentry to match doc-glossref, should there be? There is doc-glossary as a container but no role for the individual glossary entries. [TBD#2] @aleventhal - for footnotes and endnotes, it would seem that using doc-noteref and doc-backlink are redundant with just using aria-details and doc-footnote/doc-endnote, so it's unclear if they should be required.
 
 Use the singular form: for consistency, all of the annotation purposes are in the singular form of the word, even though in some cases the plural could have made sense, as in "suggestion" where there may be multiple suggestions.
 
@@ -87,8 +88,8 @@ For now, the following annotation purposes have not been assigned new roles:
 *   **highlight**  — this does not fit the proposed definition of an annotation in that it does not point to additional info. Therefore, ARIA WG should consider adding something like role=mark (would need to be added for role parity), or the author can use HTML via <mark>/<em>/<strong>
 *   **error** — in code in code editor: use the already supported aria-invalid="true" + aria-errormessage=id
 *   **warning**— in code editor: may want to add aria-invalid="warning" as possible value (and like error, can use aria-errormessage=id)
-*   **bookmark** — similar to "annotation-presnence"; would need more info on this use case in order to support it
-*   **breakpoint**— does not always come with additional visible information, so it would be difficult to shoehorn into this use case. For this one, perhaps a role="mark" or a new role="breakpoint" could be used, along with aria-describedby. Or, a visible button could be used on the line with the breakpoint, that is labelled as a breakpoint button.
+*   **bookmark** — similar to "annotation-presence"; would need more info on this use case in order to support it. [TBD] @aleventhal: Suggest that the author can use `<mark aria-label="Bookmark name">` for a good experience.
+*   **breakpoint**— does not always come with additional visible information, so it would be difficult to shoehorn into this use case. [TBD] @aleventhal: For this one, perhaps a `<mark>` or role="mark" or a new role="breakpoint" could be used, along with aria-label. Or, a visible button could be used on the line with the breakpoint, that is labelled as a breakpoint button.
 
 
 ## Platform Accessibility mappings
