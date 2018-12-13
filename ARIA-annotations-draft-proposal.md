@@ -47,7 +47,7 @@ For more information, please see the [Addendum on mapping Web Annotations Data M
     *   No specific tag or role is required. However, it may be desirable to prefer `<mark>` over a generic element such as `<span>` when there is a visible highlight
 *   **role** (optional, NMTOKENS) on the annotation body
     *   Goes on the annotation body, describing the annotation purpose. See below for a list of roles and more details.
-    *   Example: `<div role="annotation-commentary">`
+    *   Example: `<div role="annotation-commentary">`. [TBD] @mck: Would prefer that the roles do not have "annotation-" hyphenated prefix, whereas @aleventhal prefers it as he thinks it will help the a11y community understand and adopt this, similar to how DPUB roles have the doc- prefix which helps conceptually group them ... imagine if all the zillion new DPUB roles were just mixed in!
     *   As is always the case, multiple roles are supported: if more than one role is provided then the first recognized role may be mapped through accessibility APIs. The most important or specific role should always go first. For example, `<div role="annotation-suggestion annotation-commentary group">` would indicate that there is a suggestion with comments, but some APIs may only expose it as a "suggestion".
 *   **`<ins>`**/**`<del>`** (required for the "revision" and "suggestion" annotation purposes)
     *   Provided as children of the annotated content, and define a past change or proposed future change to the document. [TBD] @aleventhal: Alternatively, if/when ARIA provides roles for insertion and deletion, the role attribute could be used instead.
