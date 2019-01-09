@@ -151,22 +151,22 @@ One or two new "generic" roles will be created to address block and inline eleme
 
 ### Specific Role
 
-* address
-* audio
-* cite
-* code
-* del
+* address (#872)
+* audio (#517)
+* cite (#873)
+* code (#874)
+* del (#526)
 * dl
-* fieldset
+* fieldset (#875)
 * iframe
-* ins
+* ins (#526)
 * label
 * legend (caption role will be expanded when fieldset is added to ARIA)
 * meter
 * sub (remember/consider discussion about attribute -> role at API level)
 * sup (remember/consider discussion about attribute -> role at API level)
 * time
-* video
+* video (#517)
 
 ### Partial Parity (Semantics Exposed via TBD Attribute)
 
