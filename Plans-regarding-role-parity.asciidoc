@@ -130,6 +130,24 @@ toc::[]
 ** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
+### Parity In Progress
+
+#### `meter` - `meter` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/b3aef2c
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
+** Edge: TODO
+* Results: TODO
+
 ## TODO
 
 ### Generic Role
@@ -222,7 +240,7 @@ One or two new "generic" roles will be created to address block and inline eleme
 * ruby (also check with i18n)
 * summary
 
-## Template for adding new items:
+## Template for Adding New Items
 
 The following template should be used for all items whose role parity is being achieved by an addition to ARIA:
 
@@ -237,9 +255,9 @@ The following template should be used for all items whose role parity is being a
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
-** WebKit: TODO
-** Gecko: TODO
-** Blink: TODO
-** Edge: TODO
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+** Edge: TODO (Link to issue until implemented)
 * Results: TODO
 ```
