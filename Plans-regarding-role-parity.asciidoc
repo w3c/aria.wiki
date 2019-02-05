@@ -83,8 +83,12 @@ toc::[]
 ### Parity Achieved in ARIA 1.2
 
 ### blockquote - `blockquote` role implemented in WebKit and Gecko
-* ARIA: https://github.com/w3c/aria/commit/907b62d
-* Core AAM: https://github.com/w3c/core-aam/commit/66af571
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/907b62d
+** Working Draft: https://github.com/w3c/aria/commit/efe72181
+* Core AAM:
+** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
+** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
@@ -95,8 +99,12 @@ toc::[]
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
 ### caption + figcaption - `caption` role (which covers both) implemented in WebKit and Gecko
-* ARIA: https://github.com/w3c/aria/commit/907b62d
-* Core AAM: https://github.com/w3c/core-aam/commit/66af571
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/907b62d
+** Working Draft: https://github.com/w3c/aria/commit/efe72181
+* Core AAM:
+** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
+** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
@@ -107,8 +115,12 @@ toc::[]
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
 ### p - `paragraph` role implemented in WebKit and Gecko
-* ARIA: https://github.com/w3c/aria/commit/907b62d
-* Core AAM: https://github.com/w3c/core-aam/commit/66af571
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/907b62d
+** Working Draft: https://github.com/w3c/aria/commit/efe72181
+* Core AAM:
+** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
+** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
