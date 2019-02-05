@@ -130,7 +130,7 @@ toc::[]
 ** Edge: TODO (https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/17770207/)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
-### Parity In Progress
+## Parity In Progress
 
 #### `meter` - `meter` role
 * ARIA:
