@@ -1,5 +1,3 @@
-## *-braille properties for exposing custom Braille descriptions
-
 Initial ideas for Braille-specific descriptions.
 
 ### `aria-label-braille` property
