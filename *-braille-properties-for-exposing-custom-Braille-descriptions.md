@@ -6,14 +6,17 @@ Defines a string value that labels the current element in Braille.
 
 The purpose of `aria-label-braille` is similar to that of `aria-label`. It provides the user with a recognizable name of the object in Braille. **TODO** The most common [accessibility API](#) mapping for a label is the ??? property.**END TODO**
 
-There may be instances where the Braille version of the name of an element cannot be determined programmatically from the content of the element, and there are cases where using the value of aria-label for Braille is not the desired user experience. In this case, authors _MAY_ set the accessible name of the element using `aria-label-braille`. **TODO**As required by the ???, user agents give precedence to `aria-labelledby-braille` over `aria-label-braille` when computing the accessible name property.**END TODO**
+There may be instances where the Braille version of the name of an element cannot be determined programmatically from the content of the element, and there are cases where using the value of aria-label for Braille is not the desired user experience. In this case, authors _MAY_ set the accessible name of the element using `aria-label-braille`. **TODO** As required by the ???, user agents give precedence to `aria-labelledby-braille` over `aria-label-braille` when computing the accessible name property.**END TODO**
 
 Characteristics:
 
 Characteristic /  Value 
+
 Related Concepts:  `aria-label`
+
 Used in Roles: All elements of the base markup
-Value: string **TODO**cf. questions**END TODO**
+
+Value: string **TODO** cf. questions**END TODO**
 
 ### `aria-roledescription-braille` property
 
@@ -49,7 +52,7 @@ Characteristic / Value
 
 Used in Roles: All elements of the base markup
 
-Value: string **TODO**cf. questions **END TODO**
+Value: string **TODO** cf. questions **END TODO**
 
 
 ### questions
