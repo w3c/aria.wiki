@@ -175,23 +175,23 @@ One or two new "generic" roles will be created to address block and inline eleme
 
 ### Specific Role
 
-* address (#872)
-* audio (#517)
-* cite (#873)
-* code (#874)
-* del (#526)
-* dl (#504)
-* em
-* fieldset (#875)
-* iframe (#879)
-* ins (#526)
-* label (#876)
+* address (https://github.com/w3c/aria/issues/872[#872])
+* audio (https://github.com/w3c/aria/issues/517[#517])
+* cite (https://github.com/w3c/aria/issues/873[#873])
+* code (https://github.com/w3c/aria/issues/874[#874])
+* del (https://github.com/w3c/aria/issues/526[#526])
+* dl (https://github.com/w3c/aria/issues/504[#504])
+* em (https://github.com/w3c/aria/issues/905[#905])
+* fieldset (https://github.com/w3c/aria/issues/875[#875])
+* iframe (https://github.com/w3c/aria/issues/879[#879])
+* ins (https://github.com/w3c/aria/issues/526[#526])
+* label (https://github.com/w3c/aria/issues/876[#876])
 * legend (caption role will be expanded when fieldset is added to ARIA)
-* strong
-* sub (#877)
-* sup (#877)
-* time (#878)
-* video (#517)
+* strong (https://github.com/w3c/aria/issues/905[#905])
+* sub (https://github.com/w3c/aria/issues/877[#877])
+* sup (https://github.com/w3c/aria/issues/877[#877])
+* time (https://github.com/w3c/aria/issues/878[#878])
+* video (https://github.com/w3c/aria/issues/517[#517])
 
 ### Partial Parity (Semantics Exposed via TBD Attribute)
 
