@@ -187,7 +187,6 @@ One or two new "generic" roles will be created to address block and inline eleme
 * ins (#526)
 * label (#876)
 * legend (caption role will be expanded when fieldset is added to ARIA)
-* meter (#451)
 * strong
 * sub (#877)
 * sup (#877)
