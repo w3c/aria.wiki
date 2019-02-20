@@ -127,7 +127,7 @@ toc::[]
 ** Blink: DONE
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
-## Parity In Progress
+## Parity In Progress (Roles that are now in the ARIA Editor's Draft)
 
 #### `meter` - `meter` role
 * ARIA:
@@ -157,7 +157,6 @@ One or two new "generic" roles will be created to address block and inline eleme
 * bdo - inline with TBD attribute (when exposed)
 * dfn - inline with TBD attribute (currently it is mapped to term)
 * div - block
-* em - inline with TBD attribute (when exposed)
 * footer not scoped to body element - generic block
 * header not scoped to body element - generic block
 * form (without accessible name) - generic block
@@ -171,7 +170,6 @@ One or two new "generic" roles will be created to address block and inline eleme
 * section (without accessible name) - block
 * small - inline with TBD attribute (when exposed)
 * span - inline (when exposed)
-* strong - inline with TBD attribute (when exposed)
 * u - inline with TBD attribute (when exposed)
 * var - inline with TBD attribute (when exposed)
 
@@ -183,14 +181,16 @@ One or two new "generic" roles will be created to address block and inline eleme
 * code (#874)
 * del (#526)
 * dl (#504)
+* em
 * fieldset (#875)
 * iframe (#879)
 * ins (#526)
 * label (#876)
 * legend (caption role will be expanded when fieldset is added to ARIA)
 * meter (#451)
-* sub (remember/consider discussion about attribute -> role at API level) (#877)
-* sup (remember/consider discussion about attribute -> role at API level) (#877)
+* strong
+* sub (#877)
+* sup (#877)
 * time (#878)
 * video (#517)
 
