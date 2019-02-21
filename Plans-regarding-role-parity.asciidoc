@@ -158,7 +158,6 @@ toc::[]
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
-```
 
 ## TODO
 
