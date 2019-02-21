@@ -144,6 +144,22 @@ toc::[]
 ** Blink: TODO
 * Results: TODO
 
+#### `sub` + `sup` - `subscript` role + `superscript` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/pull/904/commits/0218c0a
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Results: TODO
+```
+
 ## TODO
 
 ### Generic Role
@@ -188,8 +204,6 @@ One or two new "generic" roles will be created to address block and inline eleme
 * label (https://github.com/w3c/aria/issues/876[#876])
 * legend (caption role will be expanded when fieldset is added to ARIA)
 * strong (https://github.com/w3c/aria/issues/905[#905])
-* sub (https://github.com/w3c/aria/issues/877[#877])
-* sup (https://github.com/w3c/aria/issues/877[#877])
 * time (https://github.com/w3c/aria/issues/878[#878])
 * video (https://github.com/w3c/aria/issues/517[#517])
 
