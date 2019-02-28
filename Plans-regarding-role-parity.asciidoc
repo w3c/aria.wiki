@@ -167,11 +167,12 @@ One or two new "generic" roles will be created to address block and inline eleme
 
 * a (no href) - inline
 * abbr - inline with TBD attribute
+* address - generic block
 * b - inline with TBD attribute (when exposed)
 * bdi - inline with TBD attribute (when exposed)
 * bdo - inline with TBD attribute (when exposed)
 * dfn - inline with TBD attribute (currently it is mapped to term)
-* div - block
+* div - generic block
 * footer not scoped to body element - generic block
 * header not scoped to body element - generic block
 * form (without accessible name) - generic block
@@ -190,7 +191,6 @@ One or two new "generic" roles will be created to address block and inline eleme
 
 ### Specific Role
 
-* address (https://github.com/w3c/aria/issues/872[#872])
 * audio (https://github.com/w3c/aria/issues/517[#517])
 * cite (https://github.com/w3c/aria/issues/873[#873])
 * code (https://github.com/w3c/aria/issues/874[#874])
