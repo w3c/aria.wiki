@@ -171,6 +171,7 @@ One or two new "generic" roles will be created to address block and inline eleme
 * b - inline with TBD attribute (when exposed)
 * bdi - inline with TBD attribute (when exposed)
 * bdo - inline with TBD attribute (when exposed)
+* cite - inline
 * dfn - inline with TBD attribute (currently it is mapped to term)
 * div - generic block
 * footer not scoped to body element - generic block
@@ -192,7 +193,6 @@ One or two new "generic" roles will be created to address block and inline eleme
 ### Specific Role
 
 * audio (https://github.com/w3c/aria/issues/517[#517])
-* cite (https://github.com/w3c/aria/issues/873[#873])
 * code (https://github.com/w3c/aria/issues/874[#874])
 * del (https://github.com/w3c/aria/issues/526[#526])
 * dl (https://github.com/w3c/aria/issues/504[#504])
