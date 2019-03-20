@@ -139,7 +139,7 @@ toc::[]
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
-** WebKit: TODO
+** WebKit: DONE
 ** Gecko: TODO
 ** Blink: TODO
 * Results: TODO
