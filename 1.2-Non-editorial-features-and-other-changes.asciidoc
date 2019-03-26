@@ -4,8 +4,11 @@
 
 toc::[]
 
-## Done
+Note: We have a dedicated page for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 
+## In Progress
+
+## Done
 
 ## Template for Adding New Items
 
