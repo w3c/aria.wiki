@@ -254,9 +254,9 @@ One or two new "generic" roles will be created to address block and inline eleme
 * input (type=file) (https://github.com/w3c/aria/issues/933[#933])
 * input (type=month) (https://github.com/w3c/aria/issues/934[#934])
 * input (type=password) (https://github.com/w3c/aria/issues/935[#935])
-* input (type=time)
-* input (type=week)
-* object
+* input (type=time) (https://github.com/w3c/aria/issues/936[#936])
+* input (type=week) (https://github.com/w3c/aria/issues/937[#937])
+* object (https://github.com/w3c/aria/issues/938[#938])
 * rp (also check with i18n)
 * rt (also check with i18n)
 * ruby (also check with i18n)
