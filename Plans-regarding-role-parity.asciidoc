@@ -245,9 +245,9 @@ One or two new "generic" roles will be created to address block and inline eleme
 
 ### No Consensus Yet
 
-* canvas
-* details
-* embed
+* canvas (https://github.com/w3c/aria/issues/927[#927])
+* details (https://github.com/w3c/aria/issues/928[#928])
+* embed (https://github.com/w3c/aria/issues/929[#929])
 * input (type=color)
 * input (type=date)
 * input (type=datetime-local)
