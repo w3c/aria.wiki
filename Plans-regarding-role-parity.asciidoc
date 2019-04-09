@@ -257,10 +257,10 @@ One or two new "generic" roles will be created to address block and inline eleme
 * input (type=time) (https://github.com/w3c/aria/issues/936[#936])
 * input (type=week) (https://github.com/w3c/aria/issues/937[#937])
 * object (https://github.com/w3c/aria/issues/938[#938])
-* rp (also check with i18n)
-* rt (also check with i18n)
-* ruby (also check with i18n)
-* summary
+* rp (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
+* rt (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
+* ruby (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
+* summary (https://github.com/w3c/aria/issues/939[#939])
 
 ## Template for Adding New Items
 
