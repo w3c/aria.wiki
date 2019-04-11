@@ -204,6 +204,20 @@ toc::[]
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
+#### `fieldset`, `legend` - `legend` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/71d5024803ef0b402e57396ce1d7a20a593e6304
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Results: TODO
 
 ## TODO
 
