@@ -256,9 +256,7 @@ One or two new "generic" roles will be created to address block and inline eleme
 * code (https://github.com/w3c/aria/issues/874[#874])
 * dl (https://github.com/w3c/aria/issues/504[#504])
 * em (https://github.com/w3c/aria/issues/905[#905])
-* fieldset (https://github.com/w3c/aria/issues/875[#875])
 * iframe (https://github.com/w3c/aria/issues/879[#879])
-* legend (caption role will be expanded when fieldset is added to ARIA)
 * strong (https://github.com/w3c/aria/issues/905[#905])
 * video (https://github.com/w3c/aria/issues/517[#517])
 
