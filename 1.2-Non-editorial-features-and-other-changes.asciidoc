@@ -8,6 +8,21 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ## In Progress
 
+### Remove children-presentational=true from `math` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/f0c830e
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* Authoring Practices: n/a
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: done (it's their existing implementation)
+** Blink: done (it's their existing implementation)
+* Test Results: TODO
+
 ## Done
 
 ## Template for Adding New Items
