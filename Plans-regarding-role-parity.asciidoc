@@ -142,7 +142,7 @@ Also commit https://github.com/w3c/aria/commit/22dbadf8e2ef55a133b3d32d0933b79c9
 * Implementations:
 ** WebKit: DONE
 ** Gecko: TODO
-** Blink: TODO
+** Blink: DONE
 * Results: TODO
 
 #### `sub` + `sup` - `subscript` role + `superscript` role
