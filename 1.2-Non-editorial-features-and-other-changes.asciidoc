@@ -26,7 +26,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ### Use element reflection for IDREF/IDREF list
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/e182895322ecc52962a50a36856777b3b41fb6c3
+** Editor's Draft: https://github.com/w3c/aria/commit/e182895
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: n/a
