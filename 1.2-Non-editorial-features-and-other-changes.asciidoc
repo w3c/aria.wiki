@@ -23,6 +23,23 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: done (it's their existing implementation)
 * Test Results: TODO
 
+
+### Use element reflection for IDREF/IDREF list
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/e182895322ecc52962a50a36856777b3b41fb6c3
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* Authoring Practices: n/a
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: done (it's their existing implementation)
+** Blink: done (it's their existing implementation)
+* Test Results: TODO
+
+
 ## Done
 
 ## Template for Adding New Items
