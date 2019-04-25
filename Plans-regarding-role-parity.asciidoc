@@ -221,7 +221,7 @@ toc::[]
 
 ## TODO
 
-### Generic Role
+### Generic Role (But may need an attribute for full parity)
 
 A "generic" role will be created for the following elements. Some additional properties will be discussed for achieving more complete parity.
 
@@ -275,15 +275,29 @@ These elements may not need any additional properties to achieve full role-parit
 * strong (https://github.com/w3c/aria/issues/905[#905])
 * video (https://github.com/w3c/aria/issues/517[#517])
 
-### Partial Parity (Semantics Exposed via TBD Attribute)
+### Partial Parity (May need an attribute for full parity)
+
+#### Input Types
+
+The specific type of input may be of interest to users and/or ATs. (See (https://github.com/w3c/aria/issues/962[#962])
 
 * input (type=email, no suggestions source element): textbox
 * input (type=email,search,telephone,text,url, suggestion source element): combobox
 * input (type=telephone, no suggestions source element): textbox
 * input (type=text, no suggestions source element): textbox
 * input (type=url, no suggestions source element): textbox
+
+#### List Types
+
+The specific type of list may be of interest to users and/or ATs. (See (https://github.com/w3c/aria/issues/962[#962])
+
 * ol: list
 * ul: list
+
+#### Section Types
+
+The specific type of list may be of interest to users and/or ATs. (See (https://github.com/w3c/aria/issues/963[#963])
+
 * thead: rowgroup
 * tfoot: rowgroup
 
