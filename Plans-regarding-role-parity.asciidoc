@@ -150,7 +150,7 @@ Also commit https://github.com/w3c/aria/commit/22dbadf8e2ef55a133b3d32d0933b79c9
 ** Editor's Draft: https://github.com/w3c/aria/pull/904/commits/0218c0a
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: TODO
+** Editor's Draft: https://github.com/w3c/core-aam/commit/2dea9af
 ** Working Draft: TODO
 * Authoring Practices: TODO
 * WPT: TODO
