@@ -131,8 +131,7 @@ toc::[]
 
 #### `meter` - `meter` role
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/b3aef2c
-Also commit https://github.com/w3c/aria/commit/22dbadf8e2ef55a133b3d32d0933b79c9cd0e3be to fix a typo
+** Editor's Draft: https://github.com/w3c/aria/commit/b3aef2c (plus a https://github.com/w3c/aria/commit/22dbadf[typo fix])
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/fe0e29d
@@ -147,7 +146,7 @@ Also commit https://github.com/w3c/aria/commit/22dbadf8e2ef55a133b3d32d0933b79c9
 
 #### `sub` + `sup` - `subscript` role + `superscript` role
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/pull/904/commits/0218c0a
+** Editor's Draft: https://github.com/w3c/aria/commit/0218c0a
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/2dea9af
@@ -177,7 +176,7 @@ Also commit https://github.com/w3c/aria/commit/22dbadf8e2ef55a133b3d32d0933b79c9
 
 #### `time` - `time` role
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/4278c8aa17c676761001cd20957ba45b1ad04b90
+** Editor's Draft: https://github.com/w3c/aria/commit/4278c8a
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: TODO
@@ -192,7 +191,7 @@ Also commit https://github.com/w3c/aria/commit/22dbadf8e2ef55a133b3d32d0933b79c9
 
 #### `label` - `label` role
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/78b9178e2e5e367729de4d4b9758897166f3b6eb
+** Editor's Draft: https://github.com/w3c/aria/commit/78b9178
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: TODO
@@ -207,7 +206,7 @@ Also commit https://github.com/w3c/aria/commit/22dbadf8e2ef55a133b3d32d0933b79c9
 
 #### `fieldset`, `legend` - `legend` role
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/71d5024803ef0b402e57396ce1d7a20a593e6304
+** Editor's Draft: https://github.com/w3c/aria/commit/71d5024
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: TODO
