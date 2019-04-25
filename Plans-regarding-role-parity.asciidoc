@@ -223,31 +223,46 @@ toc::[]
 
 ### Generic Role
 
-One or two new "generic" roles will be created to address block and inline elements. Once they are created, the following elements will be mapped to them:
+A "generic" role will be created for the following elements. Some additional properties will be discussed for achieving more complete parity.
 
-* a (no href) - inline
-* abbr - inline with TBD attribute
-* address - generic block
-* b - inline with TBD attribute (when exposed)
-* bdi - inline with TBD attribute (when exposed)
-* bdo - inline with TBD attribute (when exposed)
-* dfn - inline with TBD attribute (currently it is mapped to term)
-* div - generic block
-* footer not scoped to body element - generic block
-* header not scoped to body element - generic block
-* form (without accessible name) - generic block
-* i - inline with TBD attribute (when exposed)
-* kbd - inline with TBD attribute (when exposed)
-* mark - inline with TBD attribute
-* pre - block with TBD attribute
-* q - inline with TBD attribute
-* s - inline with TBD attribute (when exposed)
-* samp - inline with TBD attribute (when exposed)
-* section (without accessible name) - block
-* small - inline with TBD attribute (when exposed)
-* span - inline (when exposed)
-* u - inline with TBD attribute (when exposed)
-* var - inline with TBD attribute (when exposed)
+#### Truly Generic
+
+* div
+* section (without accessible name)
+* span
+
+#### Text-Attribute Related
+
+These elements have text attributes which might be of interest to users and/or ATs. (See (https://github.com/w3c/aria/issues/960[#960])
+
+* abbr
+* address
+* b
+* i
+* kbd
+* mark
+* pre
+* q
+* s
+* samp
+* small
+* u
+* var
+
+#### Possibly Truly Generic; Possibly Not
+
+These elements may not need any additional properties to achieve full role-parity. Then again, maybe users and/or ATs care about the type of grouping/sectioning taking place. (See (https://github.com/w3c/aria/issues/963[#963])
+
+* footer not scoped to body element
+* header not scoped to body element
+* form (without accessible name)
+
+#### Triage Needed
+
+* a (no href)
+* bdi
+* bdo
+* dfn (currently it is mapped to term)
 
 ### Specific Role
 
