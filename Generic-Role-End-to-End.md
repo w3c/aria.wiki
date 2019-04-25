@@ -57,86 +57,55 @@
 
 ## Proposed Generic Role
 
-<div class="role" id="generic">
-			<rdef>generic</rdef>
-			<div class="role-description">
-				<p>A nameless container <a>element</a> that has no semantic meaning on its own, but can provide accessible states and properties for its descendants.</p>
-				<p>Contrast with <rref>group</rref>, which semantically groups its descendants in a named container.</p>
-				<p>The <pref>aria-textseparation</pref> <a>attribute</a> of a <rref>generic</rref> indicates how its text content is separated from adjacent text content of adjacent <code>generic</code> elements.</p>
-			</div>
-			<table class="role-features">
-				<caption>Characteristics:</caption>
-				<thead>
-					<tr>
-						<th scope="col">Characteristic</th>
-						<th scope="col">Value</th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr>
-						<th class="role-abstract-head" scope="row">Is Abstract:</th>
-						<td class="role-abstract"> </td>
-					</tr>
-					<tr>
-						<th class="role-parent-head" scope="row">Superclass Role:</th>
-						<td class="role-parent"><rref>structure</rref></td>
-					</tr>
-					<tr>
-						<th class="role-children-head" scope="row">Subclass Roles:</th>
-						<td class="role-children">Placeholder</td>
-					</tr>
-					<tr>
-						<th class="role-base-head" scope="row">Base Concept:</th>
-						<td class="role-base"> </td>
-					</tr>
-					<tr>
-						<th class="role-related-head" scope="row">Related Concepts:</th>
-						<td class="role-related"><a href="https://www.w3.org/TR/html/grouping-content.html#the-div-element"><abbr title="Hypertext Markup Language">HTML</abbr> <code>div</code></a>, <a href="https://www.w3.org/TR/html/textlevel-semantics.html#the-span-element"><abbr title="Hypertext Markup Language">HTML</abbr> <code>span</code></a></td>
-					</tr>
-					<tr>
-						<th class="role-scope-head" scope="row">Required Context Role:</th>
-						<td class="role-scope"> </td>
-					</tr>
-					<tr>
-						<th class="role-mustcontain-head" scope="row">Required Owned Elements:</th>
-						<td class="role-mustcontain"> </td>
-					</tr>
-					<tr>
-						<th class="role-required-properties-head">Required States and Properties:</th>
-						<td class="role-required-properties"> </td>
-					</tr>
-					<tr>
-						<th class="role-properties-head" scope="row">Supported States and Properties:</th>
-						<td class="role-properties">
-							<ul>
-								<li><pref>aria-textseparation</pref></li>
-							</ul>
-						</td>
-					</tr>
-					<tr>
-						<th class="role-inherited-head" scope="row">Inherited States and Properties:</th>
-						<td class="role-inherited">Placeholder</td>
-				</tr>
-					<tr>
-						<th class="role-namefrom-head" scope="row">Name From:</th>
-						<td class="role-namefrom">contents</td>
-					</tr>
-					<tr>
-						<th class="role-namerequired-head" scope="row">Accessible Name Required:</th>
-						<td class="role-namerequired"> </td>
-					</tr>
-					<tr>
-						<th class="role-namerequired-inherited-head" scope="row">Inherits Name Required:</th>
-						<td class="role-namerequired-inherited"> </td>
-					</tr>
-					<tr>
-						<th class="role-childpresentational-head" scope="row">Children Presentational:</th>
-						<td class="role-childpresentational"> </td>
-					</tr>
-					<tr>
-						<th class="role-presentational-inherited-head" scope="row">Inherits Presentational:</th>
-						<td class="role-presentational-inherited"> </td>
-					</tr>
-				</tbody>
-			</table>
-		</div>
+### generic (role)
+
+A nameless container element that has no special meaning on its own, but can provide accessible states and properties for its descendants.
+
+The aria-textseparation attribute of a generic indicates how its text content is separated from adjacent text content of adjacent generic elements.
+Characteristics: 
+Superclass Role: 	structure
+Related Concepts: 	HTML div, HTML span
+Supported States and Properties: 	aria-textseparation
+
+Inherited States and Properties: 	
+    aria-atomic
+    aria-busy (state)
+    aria-controls
+    aria-current (state)
+    aria-describedby
+    aria-details
+    aria-disabled (state)
+    aria-dropeffect
+    aria-errormessage
+    aria-flowto
+    aria-grabbed (state)
+    aria-haspopup
+    aria-hidden (state)
+    aria-invalid (state)
+    aria-keyshortcuts
+    aria-label
+    aria-labelledby
+    aria-live
+    aria-owns
+    aria-relevant
+    aria-roledescription
+
+Name From: 	contents
+
+### aria-textseparation (property)
+
+Defines how text content of a generic element is separated from text content of adjacent generic elements.
+
+The value of the aria-textseparation property is a token list of size 1 or 2. Any value not recognized in the list of allowed tokens SHOULD be treated by assistive technologies as if the value style had been provided. If the attribute is not present or its value is an empty string or undefined, the default value of "style style" applies.
+
+Related Concepts: 	String concatenation, CSS rendering
+
+Used in Roles: 	        generic
+
+Value: 	                token
+Values: Value 	Description
+style (default) 	Indicates that the element's text is separated from neighboring element text according to the element's display style.
+linebreak 	        Indicates that the element's text is separated from neighboring element text by a line break.
+none 	                Indicates that the element's text is not separated from neighboring element text; it is rendered as a continuous whole, without any delineation.
+paragraphbreak   	Indicates that the element's text is separated from neighboring element text by a paragraph break.
+space 	                Indicates that the element's text is separated from neighboring element text by a space.
