@@ -233,7 +233,7 @@ A "generic" role will be created for the following elements. Some additional pro
 
 #### Text-Attribute Related
 
-These elements have text attributes which might be of interest to users and/or ATs. See (https://github.com/w3c/aria/issues/960[#960])
+These elements have text attributes which might be of interest to users and/or ATs. (https://github.com/w3c/aria/issues/960[#960])
 
 * abbr
 * address
@@ -251,7 +251,7 @@ These elements have text attributes which might be of interest to users and/or A
 
 #### Possibly Truly Generic; Possibly Not
 
-These elements may not need any additional properties to achieve full role-parity. Then again, maybe users and/or ATs care about the type of grouping/sectioning taking place. See (https://github.com/w3c/aria/issues/963[#963])
+These elements may not need any additional properties to achieve full role-parity. Then again, maybe users and/or ATs care about the type of grouping/sectioning taking place.  (https://github.com/w3c/aria/issues/963[#963])
 
 * footer not scoped to body element
 * header not scoped to body element
@@ -279,7 +279,7 @@ These elements may not need any additional properties to achieve full role-parit
 
 #### Input Types
 
-The specific type of input may be of interest to users and/or ATs. See (https://github.com/w3c/aria/issues/962[#962])
+The specific type of input may be of interest to users and/or ATs.  (https://github.com/w3c/aria/issues/962[#962])
 
 * input (type=email, no suggestions source element): textbox
 * input (type=email,search,telephone,text,url, suggestion source element): combobox
@@ -289,14 +289,14 @@ The specific type of input may be of interest to users and/or ATs. See (https://
 
 #### List Types
 
-The specific type of list may be of interest to users and/or ATs. See (https://github.com/w3c/aria/issues/962[#962])
+The specific type of list may be of interest to users and/or ATs.  (https://github.com/w3c/aria/issues/962[#962])
 
 * ol: list
 * ul: list
 
 #### Section Types
 
-The specific type of list may be of interest to users and/or ATs. See (https://github.com/w3c/aria/issues/963[#963])
+The specific type of list may be of interest to users and/or ATs.  (https://github.com/w3c/aria/issues/963[#963])
 
 * thead: rowgroup
 * tfoot: rowgroup
