@@ -55,6 +55,16 @@
                     </div>
                 </td></tr><tr><th>Comments</th><td></td></tr></tbody></table>
 
+### Actual Mapping today
+The above is sometimes true but is dependent on the CSS applied to the DIV or SPAN
+inline -> acts like SPAN
+block -> acts like DIV
+
+Other CSS display styles to be evaluated.
+
+
+
+
 ## Proposed Generic Role
 
 ### generic (role)
@@ -116,3 +126,12 @@ none 	                Indicates that the element's text is not separated from ne
 paragraphbreak   	Indicates that the element's text is separated from neighboring element text by a paragraph break.
 
 space 	                Indicates that the element's text is separated from neighboring element text by a space.
+
+
+### Proposed mapping of generic
+
+Generic + style -> acts like Div & Span today - depends on CSS applied for mapping
+Generic + linebreak -> like DIV
+generic + none -> like SPAN
+generic + paragraphbreak -> like DIV (do we need this?)
+generic + space - > like SPAN but add a space in the ACCNAME calculation 
