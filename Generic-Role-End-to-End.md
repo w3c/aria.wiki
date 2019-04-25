@@ -131,7 +131,11 @@ space 	                Indicates that the element's text is separated from neigh
 ### Proposed mapping of generic
 
 Generic + style -> acts like Div & Span today - depends on CSS applied for mapping
+
 Generic + linebreak -> like DIV
+
 generic + none -> like SPAN
+
 generic + paragraphbreak -> like DIV (do we need this?)
+
 generic + space - > like SPAN but add a space in the ACCNAME calculation 
