@@ -57,7 +57,7 @@
 
 ## Proposed Generic Role
 
-	<div class="role" id="generic">
+<div class="role" id="generic">
 			<rdef>generic</rdef>
 			<div class="role-description">
 				<p>A nameless container <a>element</a> that has no semantic meaning on its own, but can provide accessible states and properties for its descendants.</p>
