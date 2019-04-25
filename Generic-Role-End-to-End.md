@@ -62,9 +62,12 @@
 A nameless container element that has no special meaning on its own, but can provide accessible states and properties for its descendants.
 
 The aria-textseparation attribute of a generic indicates how its text content is separated from adjacent text content of adjacent generic elements.
+
 Characteristics: 
 Superclass Role: 	structure
+
 Related Concepts: 	HTML div, HTML span
+
 Supported States and Properties: 	aria-textseparation
 
 Inherited States and Properties: 	
@@ -103,9 +106,13 @@ Related Concepts: 	String concatenation, CSS rendering
 Used in Roles: 	        generic
 
 Value: 	                token
-Values: Value 	Description
+
 style (default) 	Indicates that the element's text is separated from neighboring element text according to the element's display style.
+
 linebreak 	        Indicates that the element's text is separated from neighboring element text by a line break.
+
 none 	                Indicates that the element's text is not separated from neighboring element text; it is rendered as a continuous whole, without any delineation.
+
 paragraphbreak   	Indicates that the element's text is separated from neighboring element text by a paragraph break.
+
 space 	                Indicates that the element's text is separated from neighboring element text by a space.
