@@ -147,12 +147,12 @@ https://github.com/w3c/aria/issues/833
 Proposal - remove aria-label,labelledby from global states and properties.
 Add to widget, window, application, landmark, document, list, figure, group, img, range, table, tabpanel
 
-Following no longer labelable
+Following no longer labelable - note we can add some of these if we decide to.
 * alert
 * blockquote
 * caption
 * cell
-* definition
+* definition (** This needs to be added - should we allow ONLY aria-labelledby?)
 * deletion
 * heading
 * insertion
@@ -181,3 +181,13 @@ Prior to this change
 ```
 Would be exposed as a list. After this change it would NOT be exposed as a list. 
 We need to check browser implementations of this.
+
+Other Questions
+is aria-describedby the same or should that be left as global?
+
+Heading states the following:
+> Often, heading elements will be referenced with the aria-labelledby attribute of the section for which they serve as a heading. If headings are organized into a logical outline, the aria-level attribute is used to indicate the nesting level.
+
+This implies that sections should be labelled and should be changed 
+
+
