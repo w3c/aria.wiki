@@ -139,3 +139,45 @@ generic + none -> like SPAN
 generic + paragraphbreak -> like DIV (do we need this?)
 
 generic + space - > like SPAN but add a space in the ACCNAME calculation 
+
+### Naming DIV/SPAN/generic
+
+https://github.com/w3c/aria/issues/833
+
+Proposal - remove aria-label,labelledby from global states and properties.
+Add to widget, window, application, landmark, document, list, figure, group, img, range, table, tabpanel
+
+Following no longer labelable
+* alert
+* blockquote
+* caption
+* cell
+* definition
+* deletion
+* heading
+* insertion
+* label
+* legend
+* listitem
+* log
+* marquee
+* math??
+* none
+* paragraph
+* presentation
+* rowgroup
+* status
+* subscript
+* superscript
+* term
+
+
+Note - this change has a **major** impact to role presentation conflict resolution section. 
+Prior to this change 
+```
+<ul role=presentation aria-label="list">
+...
+</ul>
+```
+Would be exposed as a list. After this change it would NOT be exposed as a list. 
+We need to check browser implementations of this.
