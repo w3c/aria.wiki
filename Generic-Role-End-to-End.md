@@ -147,7 +147,7 @@ https://github.com/w3c/aria/issues/833
 Proposal - remove aria-label,labelledby from global states and properties.
 Add to widget, window, application, landmark, document, list, figure, group, img, range, table, tabpanel
 
-Following no longer labelable - note we can add some of these if we decide to.
+Following non-abstract roles are no longer labelable - note we can add some of these if we decide to.
 * alert
 * blockquote
 * caption
@@ -163,6 +163,7 @@ Following no longer labelable - note we can add some of these if we decide to.
 * marquee
 * math??
 * none
+* note
 * paragraph
 * presentation
 * rowgroup
@@ -170,6 +171,9 @@ Following no longer labelable - note we can add some of these if we decide to.
 * subscript
 * superscript
 * term
+* time
+* timer
+* tooltip
 
 
 Note - this change has a **major** impact to role presentation conflict resolution section. 
