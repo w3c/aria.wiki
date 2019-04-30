@@ -69,7 +69,9 @@ Other CSS display styles to be evaluated.
 
 ### generic (role)
 
-A nameless container element that has no special meaning on its own, but can provide accessible states and properties for its descendants.
+A nameless container element that has no semantic meaning on its own, but can provide accessible states and properties for its descendants.
+
+Contrast with group, which semantically groups its descendants in a named container.
 
 The aria-textseparation attribute of a generic indicates how its text content is separated from adjacent text content of adjacent generic elements.
 
@@ -109,13 +111,22 @@ Name From: 	contents
 
 Defines how text content of a generic element is separated from text content of adjacent generic elements.
 
-The value of the aria-textseparation property is a token list of size 1 or 2. Any value not recognized in the list of allowed tokens SHOULD be treated by assistive technologies as if the value style had been provided. If the attribute is not present or its value is an empty string or undefined, the default value of "style style" applies.
+The value of the aria-textseparation property is a token list of size 1 or 2. The first value represents the type of text separation before the element, and the second value represents the type of text separation after the element. If a single value is given, it represents the type of text separation before and after the element. Any value not recognized in the list of allowed tokens SHOULD be treated by assistive technologies as if the default value style had been provided. If the attribute is not present or its value is an empty string or undefined, the default value of style applies.
 
-Related Concepts: 	String concatenation, CSS rendering
+For example, if the badge class in the following markup renders a circle around the "12" so that it is visually separated from the word "Notifications", then aria-textseparation="style space" ensures that AT render a space between the spans.
+
+EXAMPLE
+```
+<a href="http://foo.com/badge.html">
+    <span aria-textseparation="style space">Notifications</span><span class="badge">12</span>
+</a>
+```
+
+Related Concepts: 	String concatenation, text content, CSS rendering
 
 Used in Roles: 	        generic
 
-Value: 	                token
+Value: 	                token list
 
 style (default) 	Indicates that the element's text is separated from neighboring element text according to the element's display style.
 
