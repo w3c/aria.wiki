@@ -122,6 +122,13 @@ EXAMPLE
 </a>
 ```
 
+NOTE
+If adjacent generics have space separation, spaces will be collapsed to a single space.
+
+NOTE
+In the event of conflicting text separation between adjacent generics, paragraphbreak has precedence over linebreak, which has precedence over space, which has precedence over none, which has precedence over style.
+
+Characteristics:
 Related Concepts: 	String concatenation, text content, CSS rendering
 
 Used in Roles: 	        generic
