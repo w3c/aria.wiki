@@ -219,6 +219,21 @@ toc::[]
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
+#### `code` - `code` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Results: TODO
+
 ## TODO
 
 ### Generic Role (But may need an attribute for full parity)
