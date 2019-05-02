@@ -8,6 +8,21 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ## In Progress
 
+### Add support for `aria-expanded` for `application` and `checkbox`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/6aed776
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
+
 ### Remove children-presentational=true from `math` role
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/f0c830e
