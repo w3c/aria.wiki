@@ -280,7 +280,6 @@ These elements have text attributes which might be of interest to users and/or A
 
 * audio (https://github.com/w3c/aria/issues/517[#517])
 * cite (https://github.com/w3c/aria/issues/873[#873])
-* code (https://github.com/w3c/aria/issues/874[#874])
 * dl (https://github.com/w3c/aria/issues/504[#504])
 * em (https://github.com/w3c/aria/issues/905[#905])
 * iframe (https://github.com/w3c/aria/issues/879[#879])
