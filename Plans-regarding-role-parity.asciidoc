@@ -234,6 +234,21 @@ toc::[]
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
+#### `strong` and `em` - `strong` and `emphasis` roles
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Results: TODO
+
 ## TODO
 
 ### Generic Role (But may need an attribute for full parity)
@@ -281,9 +296,7 @@ These elements have text attributes which might be of interest to users and/or A
 * audio (https://github.com/w3c/aria/issues/517[#517])
 * cite (https://github.com/w3c/aria/issues/873[#873])
 * dl (https://github.com/w3c/aria/issues/504[#504])
-* em (https://github.com/w3c/aria/issues/905[#905])
 * iframe (https://github.com/w3c/aria/issues/879[#879])
-* strong (https://github.com/w3c/aria/issues/905[#905])
 * video (https://github.com/w3c/aria/issues/517[#517])
 
 ### Partial Parity (May need an attribute for full parity)
