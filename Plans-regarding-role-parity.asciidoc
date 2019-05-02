@@ -243,8 +243,13 @@ A "generic" role will be created for the following elements. Some additional pro
 #### Truly Generic
 
 * div
+* form (without accessible name)
+* footer (not scoped to body element)
+* header (not scoped to body element)
 * section (without accessible name)
 * span
+* thead
+* tfoot
 
 #### Text-Attribute Related
 
@@ -263,14 +268,6 @@ These elements have text attributes which might be of interest to users and/or A
 * small
 * u
 * var
-
-#### Possibly Truly Generic; Possibly Not
-
-These elements may not need any additional properties to achieve full role-parity. Then again, maybe users and/or ATs care about the type of grouping/sectioning taking place.  (https://github.com/w3c/aria/issues/963[#963])
-
-* footer not scoped to body element
-* header not scoped to body element
-* form (without accessible name)
 
 #### Triage Needed
 
@@ -308,13 +305,6 @@ The specific type of list may be of interest to users and/or ATs.  (https://gith
 
 * ol: list
 * ul: list
-
-#### Section Types
-
-The specific type of list may be of interest to users and/or ATs.  (https://github.com/w3c/aria/issues/963[#963])
-
-* thead: rowgroup
-* tfoot: rowgroup
 
 ### Other Action Required
 
