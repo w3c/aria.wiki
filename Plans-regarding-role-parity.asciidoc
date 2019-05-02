@@ -327,10 +327,6 @@ The specific type of list may be of interest to users and/or ATs.  (https://gith
 * select (no multiple attribute, size <= 1): combobox - change HTML-AAM mapping to listbox with aria-expanded set to false (needs to be added to listbox) and add aria-valuetext as a supported property of listbox
 * wbr - tentatively not mapped, check with HTML-AAM and Apple about why it's mapped
 
-### WONTFIX
-* audio (https://github.com/w3c/aria/issues/517[#517])
-* video (https://github.com/w3c/aria/issues/517[#517])
-
 ### No Consensus Yet
 
 * canvas (https://github.com/w3c/aria/issues/927[#927])
@@ -349,6 +345,10 @@ The specific type of list may be of interest to users and/or ATs.  (https://gith
 * rt (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
 * ruby (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
 * summary (https://github.com/w3c/aria/issues/939[#939])
+
+## WONTFIX
+* audio (https://github.com/w3c/aria/issues/517[#517])
+* video (https://github.com/w3c/aria/issues/517[#517])
 
 ## Template for Adding New Items
 
