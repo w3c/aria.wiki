@@ -223,8 +223,8 @@ toc::[]
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: TODO
+* Core AAM: 
+** Editor's Draft: TODO - https://github.com/w3c/core-aam/issues/46
 ** Working Draft: TODO
 * Authoring Practices: TODO
 * WPT: TODO
@@ -239,7 +239,7 @@ toc::[]
 ** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: TODO
+** Editor's Draft: TODO - https://github.com/w3c/core-aam/issues/46
 ** Working Draft: TODO
 * Authoring Practices: TODO
 * WPT: TODO
