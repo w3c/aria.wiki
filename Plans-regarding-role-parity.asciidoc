@@ -194,7 +194,7 @@ toc::[]
 ** Editor's Draft: https://github.com/w3c/aria/commit/78b9178
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: TODO
+** Editor's Draft: https://github.com/w3c/core-aam/commit/8691f89
 ** Working Draft: TODO
 * Authoring Practices: TODO
 * WPT: TODO
