@@ -12,6 +12,9 @@
                     <code>IAccessibleText2</code>; <code>IAccessibleHypertext2</code>;
                   </div>
                 </td></tr><tr><th><a href="https://msdn.microsoft.com/en-us/library/ms726297%28v=VS.85%29.aspx"><abbr title="User Interface Automation">UIA<!---0.198688%--></abbr></a></th><td>
+                  <div class="general">
+                    May not have an accessible object if has no semantic meaning. Otherwise,
+                  </div>
                   <div class="ctrltype"><span class="type">Control Type: </span><code>Group</code></div>
                 </td></tr><tr><th><a href="https://developer.gnome.org/atk/stable/">ATK</a></th><td>
                   <div class="general">
