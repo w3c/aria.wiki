@@ -76,7 +76,7 @@ A nameless container element that has no semantic meaning on its own, but can pr
 
 Contrast with group, which semantically groups its descendants in a named container.
 
-The aria-textseparation attribute of a generic indicates how its text content is separated from adjacent text content of adjacent generic elements.
+<strike>The aria-textseparation attribute of a generic indicates how its text content is separated from adjacent text content of adjacent generic elements.</strike>
 
 Characteristics: 
 
@@ -84,7 +84,7 @@ Superclass Role: 	structure
 
 Related Concepts: 	HTML div, HTML span
 
-Supported States and Properties: 	aria-textseparation
+<strike>Supported States and Properties: 	aria-textseparation</strike>
 
 Inherited States and Properties: 	
     aria-atomic
@@ -102,20 +102,24 @@ Inherited States and Properties:
     aria-hidden (state)
     aria-invalid (state)
     aria-keyshortcuts
-    aria-label
-    aria-labelledby
+    <strike>aria-label?</strike>
+    <strike>aria-labelledby?</strike>
     aria-live
     aria-owns
     aria-relevant
     aria-roledescription
 
-Name From: 	contents
+Name From: 	<strike>contents</strike> none? undefined?
+
+
+***
+
 
 ### aria-textseparation (property)
 
-Defines how text content of a generic element is separated from text content of adjacent generic elements.
+<u>Defines how text content of a generic element is separated from text content of adjacent generic elements.</u>
 
-Specifically, aria-textseparation only applies to text nodes at the boundaries of a generic; it has no effect on separation between text nodes inside the generic, or on other types of elements.
+<u>Specifically, aria-textseparation only applies to text nodes at the boundaries of a generic; it has no effect on separation between text nodes inside the generic, or on other types of elements.</u>
 
 The value of the aria-textseparation property is a token list of size 1 or 2. The first value represents the type of text separation before the element, and the second value represents the type of text separation after the element. If a single value is given, it represents the type of text separation before and after the element. Any value not recognized in the list of allowed tokens SHOULD be treated by assistive technologies as if the default value style had been provided. If the attribute is not present or its value is an empty string or undefined, the default value of style applies.
 
