@@ -109,7 +109,7 @@ Inherited States and Properties:
     aria-relevant
     aria-roledescription
 
-Name From: 	<strike>contents</strike> none? undefined? prohibited? N/A?
+Name From: 	<strike>contents</strike> none? undefined? prohibited? N/A (i.e. not in table)?
 
 
 ***
