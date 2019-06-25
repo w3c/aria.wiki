@@ -8,6 +8,22 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ## In Progress
 
+### Add `aria-rowindextext` and `aria-colindextext`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/55a66bc
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
+
+
 ### Add support for `aria-required` `checkbox`
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
