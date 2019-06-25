@@ -24,7 +24,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 * Test Results: TODO
 
 
-### Add support for `aria-required` `checkbox`
+### Add support for `aria-required` to `checkbox`
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
 ** Working Draft: TODO
