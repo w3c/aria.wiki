@@ -69,7 +69,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: done (it's their existing implementation)
 * Test Results: TODO
 
-
 ### Use element reflection for IDREF/IDREF list
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/e182895
@@ -85,6 +84,20 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: done (it's their existing implementation)
 * Test Results: TODO
 
+### Name from contents is no longer supported on `rowgroup`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/bc4aa34
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* Authoring Practices: n/a
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
 
 ## Done
 
