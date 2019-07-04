@@ -50,7 +50,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 * WPT: TODO
 * Implementations:
 ** WebKit: Done (prior to our change)
-** Gecko: TODO (Link to issue until implemented)
+** Gecko: Done (prior to our change)
 ** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
 * Test Results: TODO
 
