@@ -78,7 +78,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 * Authoring Practices: n/a
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
+** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
 ** Gecko: done (it's their existing implementation)
 ** Blink: done (it's their existing implementation)
 * Test Results: TODO
