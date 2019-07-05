@@ -23,7 +23,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Add support for `aria-required` to `checkbox`
+### Add support for `aria-required` to `checkbox` and `switch`
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
 ** Working Draft: TODO
@@ -31,7 +31,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: TODO
-* WPT: TODO
+* WPT: Tests written; merge request will follow
 * Implementations:
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
@@ -46,7 +46,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: TODO
-* WPT: TODO
+* WPT: Tests written; merge request will follow
 * Implementations:
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
@@ -76,7 +76,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: n/a
-* WPT: TODO
+* WPT: Tests written; merge request will follow
 * Implementations:
 ** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
 ** Gecko: done (it's their existing implementation)
