@@ -23,7 +23,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-
 ### Add support for `aria-required` to `checkbox`
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
@@ -52,6 +51,21 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
 ** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
+* Test Results: TODO
+
+### Add support for aria-posinset and aria-setsize on row
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/7480350
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
 ### Remove children-presentational=true from `math` role
