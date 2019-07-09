@@ -31,7 +31,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: TODO
-* WPT: Tests written; merge request will follow
+* WPT: Merge request made
 * Implementations:
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
@@ -46,7 +46,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: TODO
-* WPT: Tests written; merge request will follow
+* WPT: Merge request made
 * Implementations:
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
@@ -61,7 +61,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: TODO
-* WPT: Tests written; merge request will follow
+* WPT: Merge request made
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
@@ -76,7 +76,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: n/a
-* WPT: Tests written; merge request will follow
+* WPT: Merge request made
 * Implementations:
 ** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
 ** Gecko: done (it's their existing implementation)
@@ -136,7 +136,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: TODO
-* WPT: Tests written; merge request will follow
+* WPT: Merge request made
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
@@ -151,7 +151,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * Authoring Practices: TODO
-* WPT: Tests written; merge request will follow
+* WPT: Merge request made
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
