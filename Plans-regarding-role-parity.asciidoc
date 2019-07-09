@@ -90,6 +90,7 @@ toc::[]
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
 ** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
+* AccName: n/a
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
 ** WebKit: DONE
@@ -104,6 +105,7 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
 ** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
+* AccName: n/a
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
@@ -119,6 +121,7 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
 ** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
+* AccName: n/a
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
 * WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
 * Implementations:
@@ -136,8 +139,9 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/fe0e29d
 ** Working Draft: TODO
+* AccName: n/a
 * Authoring Practices: TODO
-* WPT: TODO
+* WPT: Merge request made
 * Implementations:
 ** WebKit: DONE
 ** Gecko: TODO
@@ -151,8 +155,9 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/2dea9af
 ** Working Draft: TODO
+* AccName: n/a
 * Authoring Practices: TODO
-* WPT: TODO
+* WPT: Merge request made
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
@@ -166,8 +171,9 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/dd7d9d0 and https://github.com/w3c/core-aam/commit/6c4bb82
 ** Working Draft: TODO
+* AccName: n/a
 * Authoring Practices: TODO
-* WPT: TODO
+* WPT: Merge request made
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
@@ -181,8 +187,9 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/3922fc0 (plus a https://github.com/w3c/core-aam/commit/88580c4[typo fix])
 ** Working Draft: TODO
+* AccName: n/a
 * Authoring Practices: TODO
-* WPT: TODO
+* WPT: Merge request made
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
@@ -196,6 +203,7 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/8691f89
 ** Working Draft: TODO
+* AccName: https://github.com/w3c/accname/issues/54
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
@@ -211,6 +219,7 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/a5f1673
 ** Working Draft: TODO
+* AccName: https://github.com/w3c/accname/issues/54
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
@@ -226,6 +235,7 @@ toc::[]
 * Core AAM: 
 ** Editor's Draft: TODO - https://github.com/w3c/core-aam/issues/46
 ** Working Draft: TODO
+* AccName: n/a
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
@@ -241,6 +251,7 @@ toc::[]
 * Core AAM:
 ** Editor's Draft: TODO - https://github.com/w3c/core-aam/issues/46
 ** Working Draft: TODO
+* AccName: n/a
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
@@ -362,6 +373,7 @@ The following template should be used for all items whose role parity is being a
 * Core AAM:
 ** Editor's Draft: TODO
 ** Working Draft: TODO
+* AccName: TODO
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
