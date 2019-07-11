@@ -141,7 +141,7 @@ toc::[]
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: TODO
-* WPT: Merge request made
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: DONE
 ** Gecko: TODO
@@ -157,9 +157,9 @@ toc::[]
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: TODO
-* WPT: Merge request made
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
+** WebKit: Done
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
@@ -173,9 +173,9 @@ toc::[]
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: TODO
-* WPT: Merge request made
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
+** WebKit: Done
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
@@ -189,9 +189,9 @@ toc::[]
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: TODO
-* WPT: Merge request made
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
+** WebKit: Done
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
