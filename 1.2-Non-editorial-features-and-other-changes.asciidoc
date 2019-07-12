@@ -48,7 +48,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/252
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/254
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done (prior to our change)
