@@ -16,7 +16,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: TODO
 ** Working Draft: TODO
 * AccName: n/a
-* Authoring Practices: Issue 1075[https://github.com/w3c/aria-practices/issues/1075]
+* Authoring Practices: [Issue 1075]https://github.com/w3c/aria-practices/issues/1075
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
