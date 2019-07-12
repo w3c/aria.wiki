@@ -140,7 +140,7 @@ toc::[]
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/fe0e29d
 ** Working Draft: TODO
 * AccName: n/a
-* Authoring Practices: TODO
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/979
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: DONE
