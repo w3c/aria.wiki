@@ -64,7 +64,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * AccName: n/a
-* Authoring Practices: TODO
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/257
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
@@ -80,7 +80,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * AccName: n/a
-* Authoring Practices: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/1076
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
