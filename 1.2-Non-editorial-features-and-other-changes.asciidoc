@@ -112,7 +112,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * AccName: n/a
-* Authoring Practices: n/a
+* Authoring Practices: DONE(https://w3c.github.io/aria-practices/#naming_role_guidance - see rowgroup in the table)
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
