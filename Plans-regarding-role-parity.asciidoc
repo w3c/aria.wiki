@@ -36,6 +36,7 @@ toc::[]
 * button: button
 * datalist (represents pre-defined options for input element): listbox
 * dd: definition
+* dfn: term
 * dialog: dialog
 * figure: figure
 * form (with accessible name): form
@@ -316,7 +317,6 @@ These elements have text attributes which might be of interest to users and/or A
 * a (no href)
 * bdi
 * bdo
-* dfn (currently it is mapped to term)
 
 ### Specific Role
 
