@@ -190,7 +190,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/3922fc0 (plus a https://github.com/w3c/core-aam/commit/88580c4[typo fix])
 ** Working Draft: TODO
 * AccName: n/a
-* Authoring Practices: TODO
+* Authoring Practices: Authoring Practices: https://github.com/w3c/aria-practices/issues/1106
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done
