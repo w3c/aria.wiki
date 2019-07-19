@@ -206,7 +206,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/8691f89
 ** Working Draft: TODO
 * AccName: https://github.com/w3c/accname/issues/54
-* Authoring Practices: TODO
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/1108
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
@@ -222,7 +222,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/a5f1673
 ** Working Draft: TODO
 * AccName: https://github.com/w3c/accname/issues/54
-* Authoring Practices: TODO
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/1108
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
