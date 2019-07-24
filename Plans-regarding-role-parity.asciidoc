@@ -279,8 +279,8 @@ https://github.com/w3c/aria-practices/issues/979
 * Results: TODO
 
 #### `div`,`span` - `generic` role
-* ARIA: https://github.com/w3c/aria/commit/1fa5c62
-** Editor's Draft: TODO
+* ARIA: 
+** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: TODO
