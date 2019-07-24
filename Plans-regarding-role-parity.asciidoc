@@ -278,6 +278,23 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
+#### `div`,`span` - `generic` role
+* ARIA: https://github.com/w3c/aria/commit/1fa5c62
+** Editor's Draft: TODO
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* AccName: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Results: TODO
+
+
 ## TODO
 
 ### Generic Role (But may need an attribute for full parity)
