@@ -174,10 +174,8 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/6a9948af
 ** Working Draft: TODO
+
 Dependent on many other features being merged. Merge into stable as late as we can...
-
-
-
 
 ## Done
 
