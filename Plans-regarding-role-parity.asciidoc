@@ -148,7 +148,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** WebKit: DONE
 ** Gecko: TODO
 ** Blink: DONE
-* Results: TODO
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `sub` + `sup` - `subscript` role + `superscript` role
 * ARIA:
@@ -164,7 +164,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** WebKit: Done
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
-* Results: TODO
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `del` + `ins` - `deletion` role + `insertion` role
 * ARIA:
@@ -180,7 +180,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** WebKit: Done
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
-* Results: TODO
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `time` - `time` role
 * ARIA:
@@ -193,10 +193,10 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: Authoring Practices: https://github.com/w3c/aria-practices/issues/1106
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
-** WebKit: Done
+** WebKit: Done (but not passing for WebKitGtk)
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
-* Results: TODO
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `label` - `label` role
 * ARIA:
