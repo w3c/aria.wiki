@@ -54,7 +54,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
 ** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
-* Test Results: TODO
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ### Add support for aria-posinset and aria-setsize on row
 * ARIA:
@@ -70,7 +70,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ### Remove children-presentational=true from `math` role
 * ARIA:
@@ -86,7 +86,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
 ** Gecko: done (it's their existing implementation)
 ** Blink: done (it's their existing implementation)
-* Test Results: TODO
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ### Use element reflection for IDREF/IDREF list
 * ARIA:
@@ -150,7 +150,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ### Allow menuitemcheckbox as child of group
 * ARIA:
@@ -166,7 +166,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ## Editorial Change dependent on other merges
 
