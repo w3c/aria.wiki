@@ -1,12 +1,110 @@
 :toc: macro
 :toc-title:
-:toclevels: 2
+:toclevels: 3
 
 toc::[]
 
 Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[dedicated page] for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 
 ## In Progress
+
+### Missing only Authoring Practices
+
+#### Add support for `aria-required` to `checkbox` and `switch`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/252
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+#### Add support for `aria-expanded` for `application` and `checkbox`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/6aed776
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/254
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+#### Add support for aria-posinset and aria-setsize on row
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/7480350
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/257
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change, though not passing for macOS)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+#### Remove children-presentational=true from `math` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/f0c830e
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/1076
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+#### Allow group as child of listbox
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/71cc98e
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/765
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change; not passing for macOS due to roledescription)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+#### Allow menuitemcheckbox as child of group
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/d02bba9
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/765
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ### Add `aria-rowindextext` and `aria-colindextext`
 * ARIA:
@@ -24,71 +122,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Add support for `aria-required` to `checkbox` and `switch`
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/252
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### Add support for `aria-expanded` for `application` and `checkbox`
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/6aed776
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/254
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### Add support for aria-posinset and aria-setsize on row
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/7480350
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/257
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### Remove children-presentational=true from `math` role
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/f0c830e
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1076
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
-** Gecko: done (it's their existing implementation)
-** Blink: done (it's their existing implementation)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### Use element reflection for IDREF/IDREF list
+### AOM: Use element reflection for IDREF/IDREF list
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/e182895
 ** Working Draft: TODO
@@ -135,38 +169,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
-
-### Allow group as child of listbox
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/71cc98e
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/765
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### Allow menuitemcheckbox as child of group
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/d02bba9
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/765
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ## Editorial Change dependent on other merges
 
