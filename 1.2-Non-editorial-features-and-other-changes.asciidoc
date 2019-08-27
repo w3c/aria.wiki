@@ -25,8 +25,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-### Missing only Authoring Practices
-
 #### Add support for `aria-required` to `checkbox` and `switch`
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
@@ -35,7 +33,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/252
+* Authoring Practices: No Changes needed (https://github.com/w3c/aria-practices/issues/1142)
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done (prior to our change)
@@ -51,13 +49,15 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/254
+* Authoring Practices: No Changes needed (https://github.com/w3c/aria-practices/issues/1143)
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
 ** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+### Missing only Authoring Practices
 
 #### Add support for aria-posinset and aria-setsize on row
 * ARIA:
