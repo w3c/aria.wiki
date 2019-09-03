@@ -286,7 +286,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Editor's Draft: TODO
 ** Working Draft: TODO
 * AccName: TODO
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1145
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1145)
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
