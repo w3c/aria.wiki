@@ -9,22 +9,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ### Ready for Merge
 
-#### Remove children-presentational=true from `math` role
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/f0c830e
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1076)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
 #### Add support for `aria-required` to `checkbox` and `switch`
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
@@ -181,6 +165,23 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 Dependent on many other features being merged. Merge into stable as late as we can...
 
 ## Done
+
+### Remove children-presentational=true from `math` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/f0c830e
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1076)
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
 
 ## Template for Adding New Items
 
