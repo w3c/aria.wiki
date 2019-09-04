@@ -25,22 +25,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### Add support for aria-posinset and aria-setsize on row
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/7480350
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/790)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change, though not passing for macOS)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
 ### Missing only Authoring Practices
 
 #### Allow group as child of listbox
@@ -180,6 +164,22 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
 ** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+### Add support for aria-posinset and aria-setsize on row
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/7480350
+** Working Draft: https://github.com/w3c/aria/commit/804f820
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/790)
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change, though not passing for macOS)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ## Template for Adding New Items
