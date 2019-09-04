@@ -9,22 +9,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ### Ready for Merge
 
-#### Add support for `aria-required` to `checkbox` and `switch`
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: No Changes needed (https://github.com/w3c/aria-practices/issues/1142)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
 ### Missing only Authoring Practices
 
 #### Allow group as child of listbox
@@ -180,6 +164,22 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** WebKit: Done (prior to our change)
 ** Gecko: Done (prior to our change)
 ** Blink: Done (prior to our change, though not passing for macOS)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+### Add support for `aria-required` to `checkbox` and `switch`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
+** Working Draft: https://github.com/w3c/aria/commit/95a6273
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: No Changes needed (https://github.com/w3c/aria-practices/issues/1142)
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 ## Template for Adding New Items
