@@ -96,9 +96,9 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: TODO
+** Editor's Draft: n/a
 ** Working Draft: TODO
-* AccName: n/a
+* AccName: n/a (SANITY CHECK - HOW DO WE TEST)
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1077
 * WPT: TODO
 * Implementations:
