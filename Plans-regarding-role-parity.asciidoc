@@ -283,7 +283,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: TODO
+** Editor's Draft: https://github.com/w3c/core-aam/commit/3d7477d
 ** Working Draft: TODO
 * AccName: TODO
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1145)
