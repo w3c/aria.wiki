@@ -133,7 +133,7 @@ toc::[]
 
 ## Parity In Progress (Roles that are now in the ARIA Editor's Draft)
 
-#### `meter` - `meter` role
+#### `meter` - `meter` role (Needs: APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/b3aef2c (plus a https://github.com/w3c/aria/commit/22dbadf[typo fix])
 ** Working Draft: TODO
@@ -150,7 +150,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: DONE
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `sub` + `sup` - `subscript` role + `superscript` role
+#### `sub` + `sup` - `subscript` role + `superscript` role (Needs: 1 more implementation)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0218c0a
 ** Working Draft: TODO
@@ -166,7 +166,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `del` + `ins` - `deletion` role + `insertion` role
+#### `del` + `ins` - `deletion` role + `insertion` role (Needs: APG, 1 more implementation)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/f2caee; https://github.com/w3c/aria/commit/4413737
 ** Working Draft: TODO
@@ -182,7 +182,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `time` - `time` role
+#### `time` - `time` role (Needs: 1 implementation, 1 bug fix)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/4278c8a
 ** Working Draft: TODO
@@ -198,7 +198,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `label` - `label` role
+#### `label` - `label` role (Needs: APG, AccName, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/78b9178
 ** Working Draft: TODO
@@ -214,7 +214,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `fieldset`, `legend` - `legend` role
+#### `fieldset`, `legend` - `legend` role (Needs: APG, AccName, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/71d5024 (plus a https://github.com/w3c/aria/commit/8194d29[typo fix])
 ** Working Draft: TODO
@@ -230,7 +230,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `code` - `code` role
+#### `code` - `code` role (Needs: Core-AAM, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
@@ -246,7 +246,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `strong` and `em` - `strong` and `emphasis` roles
+#### `strong` and `em` - `strong` and `emphasis` roles (Needs: Core-AAM, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
 ** Working Draft: TODO
@@ -262,7 +262,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `dl`, `dt`, `dd` - `associationlist`, `associationlistitemkey`, `associationlistitemvalue` roles
+#### `dl`, `dt`, `dd` - `associationlist`, `associationlistitemkey`, `associationlistitemvalue` roles (Needs: Core-AAM, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/b371203c
 ** Working Draft: TODO
@@ -278,7 +278,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `div`,`span` - `generic` role
+#### `div`,`span` - `generic` role (Needs: 2 implementations)
 * ARIA: 
 ** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
 ** Working Draft: TODO
