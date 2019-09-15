@@ -297,7 +297,7 @@ https://github.com/w3c/aria-practices/issues/979
 
 ## TODO
 
-### Generic Role (But may need an attribute for full parity)
+### Generic Role (But may need an attribute for full parity) - Need to decide 1.2 or 1.3 (for those with attribute)
 
 A "generic" role will be created for the following elements. Some additional properties will be discussed for achieving more complete parity.
 
