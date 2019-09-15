@@ -166,7 +166,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `del` + `ins` - `deletion` role + `insertion` role (Needs: APG, 1 more implementation)
+#### `del` + `ins` - `deletion` role + `insertion` role (Needs: 1 more implementation)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/f2caee; https://github.com/w3c/aria/commit/4413737
 ** Working Draft: TODO
@@ -174,7 +174,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/dd7d9d0 and https://github.com/w3c/core-aam/commit/6c4bb82
 ** Working Draft: TODO
 * AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1107
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1107)
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done
