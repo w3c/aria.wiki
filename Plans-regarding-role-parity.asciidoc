@@ -155,7 +155,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Editor's Draft: https://github.com/w3c/aria/commit/0218c0a
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/2dea9af
+** Editor's Draft: https://github.com/w3c/core-aam/commit/2dea9af and https://github.com/w3c/core-aam/commit/4edf6ca
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
