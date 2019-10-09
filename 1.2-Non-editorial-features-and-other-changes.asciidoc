@@ -182,7 +182,7 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-### Feature/Change Summary
+### remove accessible name required from log and timer
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/c0f88242d59bf3fea4007dc4b384ffe594964477
 ** Working Draft: TODO
