@@ -182,6 +182,22 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
+### Feature/Change Summary
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/c0f88242d59bf3fea4007dc4b384ffe594964477
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/1201
+* WPT: n/a
+* Implementations:
+** WebKit: n/a (Link to issue until implemented)
+** Gecko: n/a (Link to issue until implemented)
+** Blink: n/a (Link to issue until implemented)
+* Test Results: TODO
+
 ## Template for Adding New Items
 
 The following template should be used for all non-editorial changes which are subject to the ARIA Working Group's https://www.w3.org/WAI/ARIA/workflow[work flow] for inclusion into Working Drafts.
