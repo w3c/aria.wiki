@@ -198,6 +198,22 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** Blink: n/a (Link to issue until implemented)
 * Test Results: TODO
 
+### Adds missing implicit values for progressbar
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/43a80b42331351a72992d539ef8a1d8f2a828352
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: N/A
+** Working Draft: N/A
+* AccName: N/A
+* Authoring Practices: TODO?
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
+
 ## Template for Adding New Items
 
 The following template should be used for all non-editorial changes which are subject to the ARIA Working Group's https://www.w3.org/WAI/ARIA/workflow[work flow] for inclusion into Working Drafts.
