@@ -43,6 +43,54 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
+### remove accessible name required from log and timer
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/c0f88242d59bf3fea4007dc4b384ffe594964477
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/1201
+* WPT: n/a
+* Implementations:
+** WebKit: n/a (Link to issue until implemented)
+** Gecko: n/a (Link to issue until implemented)
+** Blink: n/a (Link to issue until implemented)
+* Test Results: TODO
+
+### Adds missing implicit values for progressbar
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/43a80b42331351a72992d539ef8a1d8f2a828352
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: N/A
+** Working Draft: N/A
+* AccName: N/A
+* Authoring Practices: TODO?
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
+
+### aria-brailleroledescription
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/2048cb523cba955e0161fbbe3fbf90f550805fef
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* AccName: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
+
 ### Add `aria-rowindextext` and `aria-colindextext`
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/55a66bc
@@ -182,37 +230,7 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-### remove accessible name required from log and timer
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/c0f88242d59bf3fea4007dc4b384ffe594964477
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1201
-* WPT: n/a
-* Implementations:
-** WebKit: n/a (Link to issue until implemented)
-** Gecko: n/a (Link to issue until implemented)
-** Blink: n/a (Link to issue until implemented)
-* Test Results: TODO
 
-### Adds missing implicit values for progressbar
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/43a80b42331351a72992d539ef8a1d8f2a828352
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: N/A
-** Working Draft: N/A
-* AccName: N/A
-* Authoring Practices: TODO?
-* WPT: TODO
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
 
 ## Template for Adding New Items
 
