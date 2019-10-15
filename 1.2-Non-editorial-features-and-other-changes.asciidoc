@@ -230,6 +230,21 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
+### Default value of aria-valuenow on spinbutton is now "there is no current value"
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/d6a99dec
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: n/a
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
 
 
 ## Template for Adding New Items
