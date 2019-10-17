@@ -26,6 +26,8 @@ Combobox example from ARIA 1.1:
 </ul>
 ```
 
+You can view an [example of an ARIA 1.1 combobox here](http://w3c.github.io/aria-practices/examples/combobox/aria1.1pattern/listbox-combo.html).
+
 ## ARIA 1.0 Combobox Problem
 
 To understand the ARIA 1.1 combobox issues, it is helpful to first understand what problems we experienced with the ARIA 1.0 combobox.
@@ -41,6 +43,8 @@ ARIA 1.0 specifies two parts for the combobox -- the input and the popup. ARIA 1
   <li role="option" id="selected_option">Zoom</li>
 </ul>
 ```
+
+You can view an [example of the ARIA 1.0 combobox here](http://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-list.html).
 
 Because the input-popup relationship is specified with `aria-owns` in an ARIA 1.0 combobox, in accessibility trees, the popup is a child of the input. In other words, The accessibility tree for an ARIA 1.0 combobox has a textbox with a listbox inside of it. While the role of the textbox is `combobox`, it still functions as a textbox where users can edit text. In a sense, an ARIA 1.0 combobox input is also a container.
 
@@ -64,7 +68,7 @@ More detail is provided about each of the following problems in sections below. 
 4. Lack of `select` support: There is a type of combobox that does not include a textbox. HTML:select@size=1 is one example of this. This type of control cannot be created using the ARIA 1.1 combobox definition.
 5. Author confusion: Because the container does not correspond to anything displayed on screen, it is difficult for authors to understand which ARIA attributes belong on the container and which belong on the input. As a result, author errors that cause problems for screen reader developers are a significant problem.
 
-## ARIA 1.2 Proposal
+## ARIA 1.2 Proposal to eliminate container
 
 One way to fix all these problems is to eliminate the container and make the combobox more like a menubutton. This is essentially returning to the 1.0 pattern with one small modification -- use `aria-controls` to specify the input-popup relationship instead of `aria-owns`.
 
