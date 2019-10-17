@@ -11,7 +11,8 @@ The ARIA 1.1 combobox has 3 primary parts:
 2. Popup: This is a single-select widget that presents a collection of values the user may choose for the input. The popup is displayed when the combobox is expanded and hidden when the combobox is collapsed. ARIA 1.1 allows the popup to be a listbox, grid, tree, or dialog. 
 3. Container: a wrapper `div` that has role `combobox` and contains or owns the input and the popup.
 
-Many comboboxes also have a down arrow icon or button that serves as a control for display of the popup for mouse and touch users. That button is not part of the definition of the combobox. If it is inside the container, it is not supposed to be keyboard focusable.
+Many comboboxes also have a down arrow icon or button that serves as a control for display of the popup for mouse and touch users. That button is not part of the definition of the combobox. If it is inside the container, the authoring practices advise excluding it from the page tab sequence.
+
 
 Combobox example from ARIA 1.1:
 
@@ -77,6 +78,9 @@ One way to fix all these problems is to eliminate the container and make the com
 </ul>
 ```
 
+You can view an [example implementation of the proposed ARIA 1.2 combobox here](https://raw.githack.com/w3c/aria-practices/aria1.2-combobox-proposal/examples/combobox/combobox-autocomplete-list.html).
+The proposed specification changes are in [ARIA pull request 1051](https://github.com/w3c/aria/pull/1051).
+
 In this proposal, the combobox has only one part -- the input. The popup is a related widget but is not technically part of the combobox. This is analogous to a menu button. The button controls the menu, and the menu itself is not part of the button.
 
 Semantically, this matches what is on the screen. There is an input element that displays a value. In some cases, that input is an edit field where users can type a value and typing may or may not open a popup that suggests possible values for the input. In other cases, the input is not an edit field; users must open the popup to change its value.
@@ -89,9 +93,10 @@ How does this proposal fix the problems?
 4. No `select` support: The `input` in the above code can be replaced with a `div` or `span` whose content displays the current value. This exactly replicates the functionality of combobox widgets that do not have a textbox.
 5. Author confusion: There is only one place to put all attributes. There is no room for confusion about where to put required states and properties.
 
-The best part of this proposal is that it is already functional using any screen reader on any desktop platform. There is no need for modification to current screen reader or browser implementations. It even enables access to popup elements that are grids, trees, and dialogs.
+The best part of this proposal to eliminate the container is that it is already functional using any screen reader on any desktop platform. There is no need for modification to current screen reader or browser implementations. It even enables access to popup elements that are grids, trees, and dialogs without additional work by screen reader developers.
 
-The ARIA 1.1 pattern is not yet fully functional with any screen reader on any platform. Making it reliably functional would require making changes described in the following sections. However, none of these changes would eliminate the author confusion that stems from the unnecessary complexity in the ARIA 1.1 pattern.
+The ARIA 1.1 pattern is not yet fully functional with any screen reader on any platform.
+If this proposal to eliminate the container is not adopted in ARIA 1.2, other changes would need to be made to the ARIA specification to resolve the problems with the ARIA 1.1 pattern before screen reader developers can make comboboxes reliably functional.
 
 ## Alternative resolution paths
 
@@ -117,10 +122,8 @@ Currently the spec requires a name on the container. ARIA 1.1 does not clearly s
 ARIA 1.1 does not require browsers to calculate a name for the input from the container.
 
 An alternative approach to resolving naming problems is to:
-1. Add a requirement to combobox that browsers calculate a name for the input using the name on the container, overriding any name specified on the input.
-2. Remove the requirement that textbox have a name if it is a child of a combobox.
-
-With these changes, it would not matter if authors provide multiple names, users will end up with only one name. The biggest downside is that authors who specify 2 names will not realize one is being discarded until they test. This risk could be mitigated by checkers.
+1. Prohibit naming of the combobox container.
+2. Require authors to name the input; this is already required if the input is a textbox.
 
 ### Resolving problems with Screen reader presentation of ARIA 1.1 combobox containers
 
@@ -131,9 +134,9 @@ Arguably, exposing the container to screen reader users detracts from the screen
 A collapsed combobox is a single input element; it does not need any type of grouping.
 An expanded combobox renders only two elements that are intrinsically related by context, and potentially by name.
 This is similar to other ARIA widgets that conditionally display a secondary element, such as disclosures and menu buttons.
-None of those patterns superimpose a semantic grouping container; doing so would add authoring complexity without improving the experience for end users.
+Those patterns do not superimpose a semantic grouping container; doing so would add authoring complexity without improving the experience for end users.
 
-If ARIA 1.2 does not eliminate the container from the combobox specification, then it could help resolve this problem by adding a normative statement that says assistive technologies SHOULD NOT expose the container to users.
+If ARIA 1.2 does not eliminate the container from the combobox specification, then it could help resolve this problem by adding a normative statement that says assistive technologies SHOULD NOT expose the container to users. This would align with prohibitting accessible names on the container.
 
 ### Resolving problems with Screen reader presentation of ARIA 1.1 combobox input
 
@@ -185,11 +188,11 @@ Short of eliminating the container, there is no clear way to mitigate this other
 
 * Option 1: Remove the container and change combobox from composite to input -- [See pull request 1051](https://github.com/w3c/aria/pull/1051).
 * Option 2: 
-  * Add a requirement to combobox that browsers calculate a name for the input using the name on the container, overriding any name specified on the input.
-  * Remove the requirement that textbox have a name if it is a child of a combobox.
-  * Add a normative statement that says assistive technologies SHOULD NOT expose the container to users.
   *Add a role for the input, e.g., comboboxinput.
+  * Require a name on elements with role comboboxinput.
   * Advise screen readers to present elements with role `comboboxinput` as `combobox`.
+  * Prohibit naming the container.
+  * Add a normative statement that says assistive technologies SHOULD NOT expose the container to users.
   * Advise user agents to align the accessibility tree with the combobox pattern when authors misplace required or supported attributes.
 
 ## Responses to other objections to removing the container
