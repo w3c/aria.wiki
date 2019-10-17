@@ -57,11 +57,11 @@ As described above, ARIA 1.1 specifies the combobox structure to be a combobox c
 
 More detail is provided about each of the following problems in sections below. Each of these problems has spawned multiple issues against the ARIA spec.
 
-1. Naming: In code, there are 3 parts that can be named -- the combobox, the input, and the popup. On the screen, there is only one thing rendered that really needs to have an accessible named -- the input. The spec says to name only the container. But, the spec does not require the browser to compute a name for the input from the container, which leads to an unlabeled input fieled, violating WCAG. Thus, authors tend to name all three parts, which creates verbosity problems that are difficult for screen reader developers to mitigate.
-2. Screen reader presentation of the container: The container is being partially rendered by screen readers, often as a group. This is adding elements to the screen reader experience that do not exist on screen and do not add any value. In fact, it can be really confusing for long time screen reader users because in the last 25 years, we have not ever previously had these extra group elements presented along side comboboxes.
+1. Naming: In code, there are 3 parts that can be named -- the combobox, the input, and the popup. On the screen, there is only one thing rendered that needs an accessible name -- the input. The spec says to name only the container. But, the spec does not require the browser to compute a name for the input from the container, which leads to an unlabeled input fieled, violating WCAG. Thus, authors tend to name all three parts, which creates verbosity problems that are difficult for screen reader developers to mitigate.
+2. Screen reader presentation of the container: The container is sometimes being partially rendered by screen readers as a group. This adds elements to the screen reader experience that do not exist on screen and do not add value. In fact, it can be confusing for screen reader users because these extra grouping elements have never previously been part of how screen readers present comboboxes.
 3. Screen reader presentation of the input: The ARIA spec says the wrapper has the `combobox` role but does not state what the role of the input should be. This is critical because the input is what gets focused. The spec needs to tell screen readers how the input should be conveyed to users.
 4. Lack of `select` support: There is a type of combobox that does not include a textbox. HTML:select@size=1 is one example of this. This type of control cannot be created using the ARIA 1.1 combobox definition.
-5. Author confusion: Because the container does not correspond to anything displayed on screen, it is very difficult for authors to understand which ARIA attributes belong on the container and which belong on the input. As a result, author errors that cause problems for screen reader developers are a very significant problem.
+5. Author confusion: Because the container does not correspond to anything displayed on screen, it is difficult for authors to understand which ARIA attributes belong on the container and which belong on the input. As a result, author errors that cause problems for screen reader developers are a significant problem.
 
 ## ARIA 1.2 Proposal
 
@@ -96,7 +96,7 @@ The ARIA 1.1 pattern is not yet fully functional with any screen reader on any p
 ## Alternative resolution paths
 
 The following sections explore alternative approaches to resolving the 5 issues with the ARIA 1.1 combobox.
-That is, if ARIA 1.2 keeps the combobox container, how could the above 5 problems be resolved?
+That is, if ARIA 1.2 keeps the combobox container, these sections attempt to answer the question of how ARIA 1.2 might otherwise resolve the above 5 problems.
 
 ### Resolving issues with naming an ARIA 1.1 combobox
 
