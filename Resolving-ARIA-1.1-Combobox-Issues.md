@@ -104,7 +104,7 @@ There are two critical questions:
 1. Should authors be required to name the container or the input?
 2. Should authors be allowed to name both the container and the input?
 
-From the perspective of screen reader users, the second question is easy to answer. Only one name is necessary. Multiple names for a single widget do not add clarity for assistive technologies users.
+From the perspective of screen reader users, the second question is easy to answer. Only one name is necessary. Multiple names for a single widget do not add clarity for assistive technology users.
 
 There is only one name on the screen. That is the name that needs to be conveyed to assistive technology users. 
 
