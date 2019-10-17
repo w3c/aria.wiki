@@ -191,8 +191,8 @@ Short of eliminating the container, there is no clear way to mitigate this other
 ## Summary of resolution options
 
 * Option 1: Remove the container and change combobox from composite to input -- [See pull request 1051](https://github.com/w3c/aria/pull/1051).
-* Option 2: 
-  *Add a role for the input, e.g., comboboxinput.
+* Option 2:
+  * Add a role for the input, e.g., comboboxinput.
   * Require a name on elements with role comboboxinput.
   * Advise screen readers to present elements with role `comboboxinput` as `combobox`.
   * Prohibit naming the container.
