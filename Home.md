@@ -17,3 +17,6 @@ https://www.w3.org/2017/08/telecon-info_apg
 ### 2020
 * Tentative: End April/Beginning May - Western Europe potentially Ireland
 * Oct 26-30 (2 days) TPAC in Vancouver, Canada
+### 2021
+* Tentative: February - ??Australia??
+* Tentative: Fall @TPAC (likely in Europe)
