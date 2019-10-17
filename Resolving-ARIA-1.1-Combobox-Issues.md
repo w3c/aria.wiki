@@ -201,6 +201,10 @@ Short of eliminating the container, there is no clear way to mitigate this other
 
 ## Responses to other objections to removing the container
 
+One objection to making yet another change is that it will create churn for authors.
+In practice, we have seen very little use of the ARIA 1.1 pattern because it does not work well with assistive technologies.
+In addition, converting the 1.1 pattern to match the 1.2 proposal is very simple: move the combobox role, `aria-expanded`, and the accessible name from the container to the input.
+
 ## Related GitHub issues
 
 ### aria-controls vs aria-owns
