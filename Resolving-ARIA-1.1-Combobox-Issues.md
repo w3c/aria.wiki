@@ -195,3 +195,20 @@ Short of eliminating the container, there is no clear way to mitigate this other
 ## Responses to other objections to removing the container
 
 ## Related GitHub issues
+
+### aria-controls vs aria-owns
+* [998: Combobox 1.0 pattern incorrectly includes aria-owns instead of aria-controls](https://github.com/w3c/aria/issues/998)
+* [776: aria-controls a required property for Combobox?](https://github.com/w3c/aria/issues/776)
+* [716: aria-controls or owns should be on input, not on combobox element](https://github.com/w3c/aria/issues/716)
+### Naming
+* [893: 1.1 Combobox pattern endorses unlabelled form fields](https://github.com/w3c/aria/issues/893)
+* [909: Clarify combobox label placement](https://github.com/w3c/aria/issues/909)
+* [1046: Does combobox require an accessible name?](https://github.com/w3c/aria/issues/1046)
+### Other inconsistencies
+* 853: Combobox has aria-expanded required, but there is a default value
+* 742: combobox incorrect regarding searchbox?
+### HTML select
+* 817: Update combobox spec as per html spec
+* w3c/html-aam#46: select should map to listbox regardless of presentation
+* 721: Add aria-valuetext to listbox 
+* 722: Add aria-expanded to listbox
