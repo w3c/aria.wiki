@@ -112,7 +112,7 @@ Because a collapsed combobox is a single element, and expanding a combobox revea
 
 Regardless of where authors specify the name, they do not need to specify names for both the container and the input. If they do, one should take precedence over the other.
 
-Currently the spec requires a name on the container. ARIA 1.1 does not clearly specify whether a name is required on the input. The textbox role requires a name. However, when a textbox is inside of a combobox, it is not clear whether or not it is still a textbox.
+Currently the spec requires a name on the container. ARIA 1.1 does not clearly specify whether a name is required on the input. The textbox role requires a name. However, when a textbox is inside of a combobox, it is not clear whether or not it is still a textbox; it should probably be considered a combo edit box.
 
 ARIA 1.1 does not require browsers to calculate a name for the input from the container.
 
@@ -182,6 +182,15 @@ At least one screen reader developer is identifying such errors as a significant
 Short of eliminating the container, there is no clear way to mitigate this other than to encourage browsers to correct author errors when populating the accessibility tree. Of course, checkers can help prevent the errors from getting out in the wild. But, that will not remove the necessaty of robust error correction.
 
 ## Summary of resolution options
+
+* Option 1: Remove the container and change combobox from composite to input -- [See pull request 1051](https://github.com/w3c/aria/pull/1051).
+* Option 2: 
+  * Add a requirement to combobox that browsers calculate a name for the input using the name on the container, overriding any name specified on the input.
+  * Remove the requirement that textbox have a name if it is a child of a combobox.
+  * Add a normative statement that says assistive technologies SHOULD NOT expose the container to users.
+  *Add a role for the input, e.g., comboboxinput.
+  * Advise screen readers to present elements with role `comboboxinput` as `combobox`.
+  * Advise user agents to align the accessibility tree with the combobox pattern when authors misplace required or supported attributes.
 
 ## Responses to other objections to removing the container
 
