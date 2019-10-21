@@ -230,7 +230,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `code` - `code` role (Needs: Core-AAM, 2 implementations)
+#### `code` - `code` role (Needs: 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
