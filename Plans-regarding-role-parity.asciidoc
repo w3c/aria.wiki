@@ -230,7 +230,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `code` - `code` role (Needs: 2 implementations)
+#### `code` - `code` role (Needs: 2 implementations and macOS mappings)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
@@ -246,7 +246,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 2 implementations)
+#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 2 implementations and macOS mappings)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
 ** Working Draft: TODO
