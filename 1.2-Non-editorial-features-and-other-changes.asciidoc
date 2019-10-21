@@ -7,11 +7,7 @@ toc::[]
 Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[dedicated page] for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 ## In Progress
 
-### Ready for Merge
-
-### Missing only Authoring Practices
-
-#### Allow group as child of listbox
+### Allow group as child of listbox (Needs: APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/71cc98e
 ** Working Draft: TODO
@@ -27,7 +23,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: Done (prior to our change; not passing for macOS due to roledescription)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### Allow menuitemcheckbox as child of group
+### Allow menuitemcheckbox as child of group (Needs: APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/d02bba9
 ** Working Draft: TODO
@@ -43,7 +39,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: Done (prior to our change)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-### remove accessible name required from log and timer
+### remove accessible name required from log and timer (Needs: APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/c0f88242d59bf3fea4007dc4b384ffe594964477
 ** Working Draft: TODO
@@ -59,7 +55,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: n/a (Link to issue until implemented)
 * Test Results: TODO
 
-### Adds missing implicit values for progressbar
+### Adds missing implicit values for progressbar (Needs: APG, tests, implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/43a80b42331351a72992d539ef8a1d8f2a828352
 ** Working Draft: TODO
@@ -75,7 +71,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### aria-brailleroledescription
+### aria-brailleroledescription (Needs: APG, Core-AAM, tests, implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/2048cb523cba955e0161fbbe3fbf90f550805fef
 ** Working Draft: TODO
@@ -91,12 +87,12 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Add `aria-rowindextext` and `aria-colindextext`
+### Add `aria-rowindextext` and `aria-colindextext` (Needs: 2 implementations, macOS mappings, APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/55a66bc
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/issues/53[TODO]
+** Editor's Draft: https://github.com/w3c/core-aam/commit/f114110 (N.B. needs macOS)
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1075
@@ -107,7 +103,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### AOM: Use element reflection for IDREF/IDREF list
+### AOM: Use element reflection for IDREF/IDREF list (Needs: tests and implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/e182895
 ** Working Draft: TODO
@@ -123,7 +119,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Name from contents is no longer supported on `rowgroup`
+### Name from contents is no longer supported on `rowgroup` (Needs tests and implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/bc4aa34
 ** Working Draft: TODO
@@ -139,13 +135,13 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Prohibit label on certain roles
+### Prohibit label on certain roles (Needs: APG, AccName??, tests, and implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: n/a
-** Working Draft: TODO
+** Working Draft: n/a
 * AccName: n/a (SANITY CHECK - HOW DO WE TEST)
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1077
 * WPT: TODO
@@ -155,7 +151,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Default value of aria-valuenow on spinbutton is now "there is no current value"
+### Default value of aria-valuenow on spinbutton is now "there is no current value" (Needs: tests, implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/d6a99dec
 ** Working Draft: TODO
