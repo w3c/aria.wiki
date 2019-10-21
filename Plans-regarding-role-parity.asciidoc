@@ -234,8 +234,8 @@ https://github.com/w3c/aria-practices/issues/979
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
-* Core AAM: 
-** Editor's Draft: TODO - https://github.com/w3c/core-aam/issues/46
+* Core AAM:
+** Editor's Draft: https://github.com/w3c/core-aam/commit/95f138a (N.B. Still need macOS)
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
