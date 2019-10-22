@@ -137,7 +137,7 @@ toc::[]
 ** Working Draft: https://github.com/w3c/aria/commit/96b9e43
 * Core AAM:
 ** Editor's Draft: https://github.com/w3c/core-aam/commit/dd7d9d0 and https://github.com/w3c/core-aam/commit/6c4bb82
-** Working Draft: TODO
+** Working Draft: https://github.com/w3c/core-aam/commit/e9381d2
 * AccName: n/a
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1107)
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
