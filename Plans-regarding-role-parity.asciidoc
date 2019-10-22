@@ -131,6 +131,22 @@ toc::[]
 ** Blink: DONE
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
+#### `del` + `ins` - `deletion` role + `insertion` role
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/f2caee; https://github.com/w3c/aria/commit/4413737
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: https://github.com/w3c/core-aam/commit/dd7d9d0 and https://github.com/w3c/core-aam/commit/6c4bb82
+** Working Draft: TODO
+* AccName: n/a
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1107)
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done
+** Gecko: TODO
+** Blink: Done
+* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
+
 ## Parity In Progress (Roles that are now in the ARIA Editor's Draft)
 
 #### `meter` - `meter` role (Needs: APG)
@@ -164,22 +180,6 @@ https://github.com/w3c/aria-practices/issues/979
 ** WebKit: Done
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-#### `del` + `ins` - `deletion` role + `insertion` role (Needs: 1 more implementation)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/f2caee; https://github.com/w3c/aria/commit/4413737
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/dd7d9d0 and https://github.com/w3c/core-aam/commit/6c4bb82
-** Working Draft: TODO
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1107)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done
-** Gecko: TODO
-** Blink: Done
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `time` - `time` role (Needs: 1 implementation, 1 bug fix)
