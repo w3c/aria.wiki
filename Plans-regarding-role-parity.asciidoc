@@ -178,8 +178,8 @@ https://github.com/w3c/aria-practices/issues/979
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** Gecko: TODO
+** Blink: Done
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `time` - `time` role (Needs: 1 implementation, 1 bug fix)
