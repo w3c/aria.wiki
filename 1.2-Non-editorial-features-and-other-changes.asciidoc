@@ -137,7 +137,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ### Prohibit label on certain roles (Needs: APG, AccName??, tests, and implementations)
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba
+** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba, https://github.com/w3c/aria/commit/4413737
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: n/a
