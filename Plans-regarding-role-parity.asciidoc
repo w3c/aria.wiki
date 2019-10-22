@@ -182,7 +182,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `time` - `time` role (Needs: 1 implementation, 1 bug fix)
+#### `time` - `time` role (Needs: 1 implementation)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/4278c8a
 ** Working Draft: TODO
@@ -246,12 +246,12 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 2 implementations and macOS mappings)
+#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/7d33859 (N.B. Still need macOS)
+** Editor's Draft: https://github.com/w3c/core-aam/commit/7d33859, https://github.com/w3c/core-aam/commit/1484435
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
