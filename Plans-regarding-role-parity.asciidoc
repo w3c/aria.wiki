@@ -230,12 +230,12 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO (Link to issue until implemented)
 * Results: TODO
 
-#### `code` - `code` role (Needs: 2 implementations and macOS mappings)
+#### `code` - `code` role (Needs: 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
 * Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/95f138a (N.B. Still need macOS)
+** Editor's Draft: https://github.com/w3c/core-aam/commit/95f138a, https://github.com/w3c/core-aam/commit/9afa107
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
