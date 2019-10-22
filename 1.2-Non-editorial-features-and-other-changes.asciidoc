@@ -183,6 +183,23 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
+### Make aria-disabled, aria-errormessage, aria-invalid and aria-haspopup no longer global.
+Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make sure to also allow on subclasses during implementation.
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/5b971a1
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* AccName: n/a
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
+
 ## Editorial Change dependent on other merges
 
 ### Fix references
