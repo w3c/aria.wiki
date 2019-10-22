@@ -166,7 +166,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: DONE
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `sub` + `sup` - `subscript` role + `superscript` role (Needs: 1 more implementation)
+#### `sub` + `sup` - `subscript` role + `superscript` role (Needs: 1 implementation)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0218c0a
 ** Working Draft: TODO
