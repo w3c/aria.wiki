@@ -178,8 +178,8 @@ https://github.com/w3c/aria-practices/issues/979
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** Gecko: TODO
+** Blink: TODO
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `time` - `time` role (Needs: 1 implementation)
@@ -193,9 +193,9 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
-** WebKit: Done (but not passing for WebKitGtk)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: Done
+** Gecko: TODO
+** Blink: TODO
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
 #### `label` - `label` role (Needs: APG, AccName, 2 implementations)
@@ -209,9 +209,9 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1108
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
 * Results: TODO
 
 #### `fieldset`, `legend` - `legend` role (Needs: APG, AccName, 2 implementations)
@@ -225,12 +225,12 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1108
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
 * Results: TODO
 
-#### `code` - `code` role (Needs: 2 implementations)
+#### `code` - `code` role (Needs: 1 implementation)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
@@ -241,12 +241,12 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: Done
+** Gecko: TODO
+** Blink: TODO
 * Results: TODO
 
-#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 2 implementations)
+#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 1 implementation)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
 ** Working Draft: TODO
@@ -257,9 +257,9 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: DONE
+** Gecko: TODO
+** Blink: TODO
 * Results: TODO
 
 #### `dl`, `dt`, `dd` - `associationlist`, `associationlistitemkey`, `associationlistitemvalue` roles (Needs: Core-AAM, 2 implementations)
@@ -273,12 +273,12 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
 * Results: TODO
 
-#### `div`,`span` - `generic` role (Needs: 2 implementations)
+#### `div`,`span` - `generic` role (Needs: 1 implementation)
 * ARIA: 
 ** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
 ** Working Draft: TODO
@@ -289,9 +289,9 @@ https://github.com/w3c/aria-practices/issues/979
 * Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1145)
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: DONE
+** Gecko: TODO
+** Blink: TODO
 * Results: TODO
 
 
@@ -409,8 +409,8 @@ The following template should be used for all items whose role parity is being a
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
 * Results: TODO
 ```
