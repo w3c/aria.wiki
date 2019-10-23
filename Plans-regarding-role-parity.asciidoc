@@ -115,6 +115,22 @@ toc::[]
 ** Blink: DONE
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
+#### `div`,`span` - `generic` role
+* ARIA: 
+** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
+** Working Draft: https://github.com/w3c/aria/commit/e9b64d4
+* Core AAM:
+** Editor's Draft: https://github.com/w3c/core-aam/commit/3d7477d
+** Working Draft: https://github.com/w3c/core-aam/commit/5f0388e
+* AccName: TODO
+* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1145)
+* WPT: TODO
+* Implementations:
+** WebKit: DONE
+** Gecko: TODO
+** Blink: DONE
+* Results: TODO
+
 #### p - `paragraph` role
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/907b62d
@@ -277,23 +293,6 @@ https://github.com/w3c/aria-practices/issues/979
 ** Gecko: TODO
 ** Blink: TODO
 * Results: TODO
-
-#### `div`,`span` - `generic` role
-* ARIA: 
-** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/3d7477d
-** Working Draft: TODO
-* AccName: TODO
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1145)
-* WPT: TODO
-* Implementations:
-** WebKit: DONE
-** Gecko: TODO
-** Blink: DONE
-* Results: TODO
-
 
 ## TODO
 
