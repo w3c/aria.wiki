@@ -278,7 +278,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO
 * Results: TODO
 
-#### `div`,`span` - `generic` role (Needs: 1 implementation)
+#### `div`,`span` - `generic` role
 * ARIA: 
 ** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
 ** Working Draft: TODO
@@ -291,7 +291,7 @@ https://github.com/w3c/aria-practices/issues/979
 * Implementations:
 ** WebKit: DONE
 ** Gecko: TODO
-** Blink: TODO
+** Blink: DONE
 * Results: TODO
 
 
