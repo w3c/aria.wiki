@@ -23,22 +23,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: Done (prior to our change; not passing for macOS due to roledescription)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-### Allow menuitemcheckbox as child of group (Needs: APG)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/d02bba9
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: Done - https://github.com/w3c/aria-practices/issues/914
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
 ### remove accessible name required from log and timer (Needs: APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/c0f88242d59bf3fea4007dc4b384ffe594964477
@@ -270,6 +254,22 @@ Dependent on many other features being merged. Merge into stable as late as we c
 ** Working Draft: n/a
 * AccName: n/a
 * Authoring Practices: No Changes needed (https://github.com/w3c/aria-practices/issues/1142)
+* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+* Implementations:
+** WebKit: Done (prior to our change)
+** Gecko: Done (prior to our change)
+** Blink: Done (prior to our change)
+* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+
+### Allow menuitemcheckbox as child of group
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/d02bba9
+** Working Draft: https://github.com/w3c/aria/commit/639d70
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: Done - https://github.com/w3c/aria-practices/issues/914
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
 ** WebKit: Done (prior to our change)
