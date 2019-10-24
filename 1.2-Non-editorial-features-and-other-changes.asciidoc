@@ -7,7 +7,10 @@ toc::[]
 Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[dedicated page] for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 ## In Progress
 
-### Prohibit label on certain roles (MERGE Into ARIA Stable)
+### Prohibit label on certain roles (MERGE Into ARIA Stable - See note)
+
+The changes made to the ARIA Editor's Draft assume we have landed Name from encapsulation and Name from contents. We've not.
+
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba, https://github.com/w3c/aria/commit/4413737
 ** Working Draft: TODO
