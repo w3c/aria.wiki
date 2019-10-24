@@ -4,94 +4,74 @@
 
 toc::[]
 
-## Done
+## Parity not planned
 
-### No parity needed because not mapped
+These elements are not mapped and thus no parity is planned for them: `base`, `body`, `br`, `col`, `colgroup`, `data`, `head`, `html` `input` (`type=hidden`), `link`, `map` (when used as an imagemap), `meta`, `noscript`, `param`, `picture`, `script`, `source`, `style`, `template`, `title`, `track`, `wbr`.
 
-`base`, `br`, `col`, `data`, `head`, `html` `input` (`type=hidden`), `link`, `map` (when used as an imagemap), `meta`, `noscript`, `param`, `picture`, `script`, `source`, `style`, `template`, `title`, `track`.
+These elements are currently a WONTFIX due to an inability to achieve proper, accessible parity: `audio`, `video`.
 
-### Parity Achieved in ARIA &lt;= 1.1
+## Parity Achieved in ARIA &lt;= 1.2
 
-* a (represents a hyperlink): link
-* a (represents a hyperlink and parent is a menu): menuitem
-* area (represents a hyperlink): link
-* article: article
-* button: button
-* datalist (represents pre-defined options for input element): listbox
-* dd: definition
-* dfn: term
-* dialog: dialog
-* figure: figure
-* form (with accessible name): form
-* h1, h2, h3, h4, h5, h6: heading (level mapped using aria-level mapping)
-* hr: separator
-* img: img
-* img (empty alt value): none (A.K.A. presentation)
-* input (type=button): button
-* input (type=button, parent is menu): menuitem
-* input (type=checkbox): checkbox
-* input (type=checkbox, parent is menu): menuitemcheckbox
-* input (type=image): button
-* input (type=image, parent is menu): menuitem
-* input (type=number): spinbutton
-* input (type=radio): radio
-* input (type=radio, parent is menu) : menuitemradio
-* input (type=range): slider
-* input (type=reset): button
-* input (type=submit): button
-* input (type=search, no suggestions source element): searchbox
-* keygen: listbox
-* li (parent is ol or ul): listitem
-* main: main
-* math: math
-* menu (type=context): menu
-* menuitem (type=checkbox): menuitemcheckbox
-* menuitem (type=command): menuitem
-* menuitem (type=radio): menuitemradio
-* nav: navigation
-* optgroup: group
-* option (in a list of options or represents a suggestion in a datalist): option
-* progress: progressbar
-* section (with accessible name): region
-* select (with multiple attribute or size > 1): listbox
-* table: table
-* tbody: rowgroup
-* td (in table that is not a grid): cell
-* td (in table that is a grid): gridcell
-* textarea: textbox, with mapping for aria-multiline=true
-* th (is a column header): columnheader
-* th (is a row header): rowheader
-* th (not a header, table is not a grid): cell
-* th (not a header, table is a grid): gridcell
+These ARIA roles provide parity for the elements listed.
 
-### Parity Achieved in ARIA 1.2
+* `article`: `article`
+* `blockquote`: `blockquote`
+* `button`: `button`, `input` (`type` is `button`, `image`, `reset`, `submit`)
+* `caption`: `caption`, `figcaption`
+* `cell`: `td` and `th` (in a `table` that is not a `grid`)
+* `checkbox`: `input` (`type` is `checkbox`, parent is not `menu`)
+* `code`: `code`
+* `columnheader`: `th` (when it is a column header)
+* `combobox`: `input` (`type` is `text`, `email, `search`, `telephone`, `url` with suggestions source element) (https://github.com/w3c/aria/issues/962[An additional attribute may be created in 1.3])
+* `definition`: `dd`
+* `deletion`: `del`
+* `dialog`: `dialog`
+* `emphasis`: `em`
+* `figure`: `figure`
+* `form`: `form` (with an accessible name)
+* `generic` (with no additional attribute): `div`, `span`, `cite`, `footer` and `header` (not scoped to `body`), `form` and `section` (without accessible name), `tfoot`, `thead`
+* `generic` (https://github.com/w3c/aria/issues/960[an additional attribute may be created in 1.3]): `abbr`, `address`, `b`, `i`, `kbd`, `mark`, `pre`, `q`, `s`, `samp`, `small`, `u`, `var` (#960])
+* `gridcell`: `td` and `th` (in a `table` that is a `grid`)
+* `group`: `optgroup`
+* `heading`: `h1`, `h2`, `h3`, `h4`, `h5`, `h6`
+* `img`: `img`, `area` (no `href`)
+* `insertion`: `ins`
+* `link`: `a` and `area` (when they represent a hyperlink)
+* `list`: `ol` and `ul` (https://github.com/w3c/aria/issues/961[an additional attribute may be created in 1.3])
+* `listitem`: `li` (parent is `ol` or `ul`)
+* `listbox`: `datalist` (when represents pre-defined options for input element), `keygen`, `select` (with `multiple` attribute or `size` > 1)
+* `main`: `main`
+* `math`: `math`
+* `menuitem`: `a` (when it represents a hyperlink and parent is a `menu`), `input` (`type` is `button` or `image`, parent is `menu`), `menu` (`type` is `context`), `menuitem` (`type` is `command`)
+* `menuitemcheckbox`: `input` (`type` is `checkbox`, parent is `menu`), `menuitem` (`type` is `checkbox`)
+* `menuitemradio`: `input` (`type` is `radio`, parent is `menu`), `menuitem` (`type` is `radio`)
+* `meter`: `meter`
+* `navigation`: `nav`
+* `none`/`presentation`: `img` (empty alt value)
+* `option`: `option` (in a list of options or represents a suggestion in a `datalist`)
+* `paragraph`: `p`
+* `progressbar`: `progress`
+* `radio`: `input` (`type` is `radio`, parent is not `menu`)
+* `region`: `section` (with accessible name)
+* `rowgroup`: `tbody`
+* `rowheader`: `th` (when it is a row header)
+* `separator`: `hr`
+* `searchbox`: `input` (`type` is `search`, no suggestions source element)
+* `slider`: `input` (`type` is `range`)
+* `spinbutton`: `input` (`type` is `number`)
+* `status`: `output` (Is this sufficient for all of output's potential semantics?)
+* `strong`: `strong`
+* `subscript`: `sub`
+* `superscript`: `sup`
+* `table`: `table`
+* `textbox`: `input` (`type` is `text`, `email, `search`, `telephone`, `url` and no suggestions source element) (https://github.com/w3c/aria/issues/962[An additional attribute may be created in 1.3])
+* `textbox` + `aria-multiline` is `true`: `textarea`
+* `term`: `dfn`
+* `time`: `time`
 
-* blockquote: blockquote
-* caption: caption
-* code:code
-* del: deletion
-* div: generic
-* em: emphasis
-* figcaption: caption
-* footer (not scoped to body element): generic
-* form (without accessible name): generic
-* header (not scoped to body element): generic
-* ins: insertion
-* meter: meter
-* p: paragraph
-* section (without accessible name): generic
-* span: generic
-* strong: strong
-* sub: subscript
-* sup: superscript
-* tfoot: generic
-* thead: generic
-* time: time
+## Parity in Progress
 
-
-
-### Parity in Progress
-#### `label` - `label` role (Needs: APG, AccName, 2 implementations)
+### `label` - `label` role (Needs: APG, AccName, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/78b9178
 ** Working Draft: TODO
@@ -107,7 +87,7 @@ toc::[]
 ** Blink: TODO
 * Results: TODO
 
-#### `fieldset`, `legend` - `legend` role (Needs: APG, AccName, 2 implementations)
+### `fieldset`, `legend` - `legend` role (Needs: APG, AccName, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/71d5024 (plus a https://github.com/w3c/aria/commit/8194d29[typo fix])
 ** Working Draft: TODO
@@ -123,7 +103,7 @@ toc::[]
 ** Blink: TODO
 * Results: TODO
 
-#### `dl`, `dt`, `dd` - `associationlist`, `associationlistitemkey`, `associationlistitemvalue` roles (Needs: Core-AAM, 2 implementations)
+### `dl`, `dt`, `dd` - `associationlist`, `associationlistitemkey`, `associationlistitemvalue` roles (Needs: Core-AAM, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/b371203c
 ** Working Draft: TODO
@@ -139,75 +119,15 @@ toc::[]
 ** Blink: TODO
 * Results: TODO
 
-## TODO
+## TODO - 1.3
 
-### Generic Role (But may need an attribute for full parity) - Need to decide 1.2 or 1.3 (for those with attribute)
-
-A "generic" role will be created for the following elements. Some additional properties will be discussed for achieving more complete parity.
-
-#### Text-Attribute Related - Need to decide 1.2 or 1.3
-
-These elements have text attributes which might be of interest to users and/or ATs. (https://github.com/w3c/aria/issues/960[#960])
-
-* abbr
-* address
-* b
-* i
-* kbd
-* mark
-* pre
-* q
-* s
-* samp
-* small
-* u
-* var
-
-#### Triage Needed
-
-* a (no href)
-* bdi
-* bdo
-
-### Specific Role
-
-* cite (https://github.com/w3c/aria/issues/873[#873])
-* iframe (https://github.com/w3c/aria/issues/879[#879])
-
-### Partial Parity (May need an attribute for full parity)
-
-#### Input Types - Need to decide 1.2 or 1.3
-
-The specific type of input may be of interest to users and/or ATs.  (https://github.com/w3c/aria/issues/962[#962])
-
-* input (type=email, no suggestions source element): textbox
-* input (type=email,search,telephone,text,url, suggestion source element): combobox
-* input (type=telephone, no suggestions source element): textbox
-* input (type=text, no suggestions source element): textbox
-* input (type=url, no suggestions source element): textbox
-
-#### List Types - Need to decide 1.2 or 1.3
-
-The specific type of list may be of interest to users and/or ATs.  (https://github.com/w3c/aria/issues/962[#962])
-
-* ol: list
-* ul: list
-
-### Other Action Required
-
-* area (no href) - map to img and update HTML-AAM
-* body  - no parity will be attempted (don't see a value in creating a root-type role)
-* colgroup - investigate if it really should be mapped at all in HTML-AAM (Melanie will investigate; user agents are not exposing it for MSAA)
-* dt: no new role, but if in definition list role will support aria-posinset and aria-setsize
-* output: Currently mapped to status but this doesn't really fit all of output's potential semantics
-* map (when not used as an image map) - not mapped, file bug against HTML-AAM
-* select (no multiple attribute, size <= 1): combobox - change HTML-AAM mapping to listbox with aria-expanded set to false (needs to be added to listbox) and add aria-valuetext as a supported property of listbox
-* wbr - tentatively not mapped, check with HTML-AAM and Apple about why it's mapped
-
-### No Consensus Yet - Will do for 1.3
+* a (no href) - triage needed
+* bdi - triage needed
+* bdo - triage needed
 * canvas (https://github.com/w3c/aria/issues/927[#927])
 * details (https://github.com/w3c/aria/issues/928[#928])
 * embed (https://github.com/w3c/aria/issues/929[#929])
+* iframe (https://github.com/w3c/aria/issues/879[#879])
 * input (type=color) (https://github.com/w3c/aria/issues/930[#930])
 * input (type=date) (https://github.com/w3c/aria/issues/931[#931])
 * input (type=datetime-local) (https://github.com/w3c/aria/issues/932[#932])
@@ -222,16 +142,12 @@ The specific type of list may be of interest to users and/or ATs.  (https://gith
 * ruby (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
 * summary (https://github.com/w3c/aria/issues/939[#939])
 
-## WONTFIX
-* audio (https://github.com/w3c/aria/issues/517[#517])
-* video (https://github.com/w3c/aria/issues/517[#517])
-
 ## Template for Adding New Items
 
 The following template should be used for all items whose role parity is being achieved by an addition to ARIA:
 
 ```
-#### $HTML_ELEMENT - $NEW_ROLE role
+### $HTML_ELEMENT - $NEW_ROLE role
 * ARIA:
 ** Editor's Draft: TODO
 ** Working Draft: TODO
