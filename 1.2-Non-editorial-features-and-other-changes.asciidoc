@@ -7,31 +7,19 @@ toc::[]
 Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[dedicated page] for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 ## In Progress
 
-### Allow group as child of listbox (Needs: APG; MERGED into ARIA)
+### Prohibit label on certain roles (MERGE Into ARIA Stable)
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/71cc98e , followed by https://github.com/w3c/aria/commit/291a434
-** Working Draft: https://github.com/w3c/aria/commit/2a644d6 and https://github.com/w3c/aria/commit/f18363a
-* Core AAM and AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/765
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
+** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba, https://github.com/w3c/aria/commit/4413737
+** Working Draft: TODO
+* Core AAM: n/a
+* AccName: Done
+* Authoring Practices: Done - https://github.com/w3c/aria-practices/issues/1077
+* WPT: n/a (until AccName is ready to approach CR)
 * Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change; not passing for macOS due to roledescription)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### remove accessible name required from log and timer (Needs: APG; MERGED into ARIA)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/c0f8824
-** Working Draft: https://github.com/w3c/aria/commit/4dcc061
-* Core AAM and AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1201
-* WPT: n/a
-* Implementations:
-** WebKit: n/a (Link to issue until implemented)
-** Gecko: n/a (Link to issue until implemented)
-** Blink: n/a (Link to issue until implemented)
-* Test Results: n/a
+** WebKit: n/a (until AccName is ready to approach CR)
+** Gecko:  n/a (until AccName is ready to approach CR)
+** Blink:  n/a (until AccName is ready to approach CR)
+* Test Results: n/a (until AccName is ready to approach CR)
 
 ### Adds missing implicit values for progressbar (Needs: APG, tests, implementations)
 * ARIA:
@@ -113,22 +101,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Prohibit label on certain roles (Needs: AccName??, tests, and implementations)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba, https://github.com/w3c/aria/commit/4413737
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a (SANITY CHECK - HOW DO WE TEST)
-* Authoring Practices: Done - https://github.com/w3c/aria-practices/issues/1077
-* WPT: TODO
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
-
 ### Default value of aria-valuenow on spinbutton is now "there is no current value" (Needs: tests, implementations, and possibly AAM)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/d6a99dec
@@ -191,85 +163,16 @@ Dependent on many other features being merged. Merge into stable as late as we c
 
 ## Done
 
-### Remove children-presentational=true from `math` role
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/f0c830e
-** Working Draft: https://github.com/w3c/aria/commit/dddc322
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1076)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: https://bugs.webkit.org/show_bug.cgi?id=196756[TODO]
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+* Remove children-presentational=true from `math` role
+* Add support for `aria-expanded` for `application` and `checkbox`
+* Add support for aria-posinset and aria-setsize on row
+* Add support for `aria-required` to `checkbox` and `switch`
+* Allow menuitemcheckbox as child of group
 
-### Add support for `aria-expanded` for `application` and `checkbox`
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/6aed776
-** Working Draft: https://github.com/w3c/aria/commit/d91c6d6
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: No Changes needed (https://github.com/w3c/aria-practices/issues/1143)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: https://chromium-review.googlesource.com/c/chromium/src/+/1686724[Done]
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+## Done (modulo APG)
 
-### Add support for aria-posinset and aria-setsize on row
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/7480350
-** Working Draft: https://github.com/w3c/aria/commit/804f820
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/790)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change, though not passing for macOS)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### Add support for `aria-required` to `checkbox` and `switch`
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/45e5f4b
-** Working Draft: https://github.com/w3c/aria/commit/95a6273
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: No Changes needed (https://github.com/w3c/aria-practices/issues/1142)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-### Allow menuitemcheckbox as child of group
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/d02bba9
-** Working Draft: https://github.com/w3c/aria/commit/639d70
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: Done - https://github.com/w3c/aria-practices/issues/914
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done (prior to our change)
-** Gecko: Done (prior to our change)
-** Blink: Done (prior to our change)
-* Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
+* Allow group as child of listbox (APG in process)
+* Remove accessible name required from log and timer
 
 ## Template for Adding New Items
 
@@ -287,8 +190,8 @@ The following template should be used for all non-editorial changes which are su
 * Authoring Practices: TODO
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
 * Test Results: TODO
 ```
