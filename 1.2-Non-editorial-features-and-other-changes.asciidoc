@@ -10,11 +10,8 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ### Allow group as child of listbox (Needs: APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/71cc98e , followed by https://github.com/w3c/aria/commit/291a434
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
+** Working Draft: https://github.com/w3c/aria/commit/2a644d6
+* Core AAM and AccName: n/a
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/765
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
 * Implementations:
