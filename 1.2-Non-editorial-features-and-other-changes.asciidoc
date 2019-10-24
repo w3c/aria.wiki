@@ -7,10 +7,10 @@ toc::[]
 Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[dedicated page] for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 ## In Progress
 
-### Allow group as child of listbox (Needs: APG)
+### Allow group as child of listbox (Needs: APG; MERGED into ARIA)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/71cc98e , followed by https://github.com/w3c/aria/commit/291a434
-** Working Draft: https://github.com/w3c/aria/commit/2a644d6
+** Working Draft: https://github.com/w3c/aria/commit/2a644d6 and https://github.com/w3c/aria/commit/f18363a
 * Core AAM and AccName: n/a
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/765
 * WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
