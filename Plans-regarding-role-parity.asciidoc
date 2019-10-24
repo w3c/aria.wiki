@@ -182,7 +182,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: DONE
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `sub` + `sup` - `subscript` role + `superscript` role (Needs: 1 implementation)
+#### `sub` + `sup` - `subscript` role + `superscript` role (Needs: 1 implementation which is in process)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0218c0a
 ** Working Draft: TODO
@@ -198,7 +198,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO
 * Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-#### `time` - `time` role (Needs: 1 implementation)
+#### `time` - `time` role (Needs: 1 implementation which is in process)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/4278c8a
 ** Working Draft: TODO
@@ -246,7 +246,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO
 * Results: TODO
 
-#### `code` - `code` role (Needs: 1 implementation)
+#### `code` - `code` role (Needs: 1 implementation which is in process)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
 ** Working Draft: TODO
@@ -262,7 +262,7 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO
 * Results: TODO
 
-#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 1 implementation)
+#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 1 implementation which is in process)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
 ** Working Draft: TODO
