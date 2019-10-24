@@ -7,25 +7,8 @@ toc::[]
 ## Done
 
 ### No parity needed because not mapped
-* base
-* br
-* col
-* data
-* head
-* html
-* input (type=hidden)
-* link
-* map (when used as an imagemap)
-* meta
-* noscript
-* param
-* picture
-* script
-* source
-* style
-* template
-* title
-* track
+
+`base`, `br`, `col`, `data`, `head`, `html` `input` (`type=hidden`), `link`, `map` (when used as an imagemap), `meta`, `noscript`, `param`, `picture`, `script`, `source`, `style`, `template`, `title`, `track`.
 
 ### Parity Achieved in ARIA &lt;= 1.1
 
@@ -83,137 +66,31 @@ toc::[]
 
 ### Parity Achieved in ARIA 1.2
 
-#### blockquote - `blockquote` role
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/907b62d
-** Working Draft: https://github.com/w3c/aria/commit/efe72181
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
-** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
-* AccName: n/a
-* WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
-* Implementations:
-** WebKit: DONE
-** Gecko: DONE
-** Blink: DONE
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
+* blockquote: blockquote
+* caption: caption
+* code:code
+* del: deletion
+* div: generic
+* em: emphasis
+* figcaption: caption
+* footer (not scoped to body element): generic
+* form (without accessible name): generic
+* header (not scoped to body element): generic
+* ins: insertion
+* meter: meter
+* p: paragraph
+* section (without accessible name): generic
+* span: generic
+* strong: strong
+* sub: subscript
+* sup: superscript
+* tfoot: generic
+* thead: generic
+* time: time
 
-#### caption + figcaption - `caption` role (which covers both)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/907b62d
-** Working Draft: https://github.com/w3c/aria/commit/efe72181
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
-** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
-* WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
-* Implementations:
-** WebKit: DONE
-** Gecko: DONE
-** Blink: DONE
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
 
-#### `div`,`span` - `generic` role
-* ARIA: 
-** Editor's Draft: https://github.com/w3c/aria/commit/1fa5c62
-** Working Draft: https://github.com/w3c/aria/commit/e9b64d4
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/3d7477d
-** Working Draft: https://github.com/w3c/core-aam/commit/5f0388e
-* AccName: TODO
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1145)
-* WPT: TODO
-* Implementations:
-** WebKit: DONE
-** Gecko: TODO
-** Blink: DONE
-* Results: TODO
 
-#### p - `paragraph` role
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/907b62d
-** Working Draft: https://github.com/w3c/aria/commit/efe72181
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/66af571
-** Working Draft: https://github.com/w3c/core-aam/commit/1c96e009
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/700)
-* WPT: https://github.com/web-platform-tests/wpt/commit/e276a8b
-* Implementations:
-** WebKit: DONE
-** Gecko: DONE
-** Blink: DONE
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
-
-#### `meter` - `meter` role
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/b3aef2c (plus a https://github.com/w3c/aria/commit/22dbadf[typo fix])
-** Working Draft: https://github.com/w3c/aria/commit/60c32f3
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/fe0e29d
-** Working Draft: https://github.com/w3c/core-aam/commit/5bfd026
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1105
-https://github.com/w3c/aria-practices/issues/979
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: DONE
-** Gecko: TODO
-** Blink: DONE
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-#### `del` + `ins` - `deletion` role + `insertion` role
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/f2caee;
-** Working Draft: https://github.com/w3c/aria/commit/96b9e43
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/dd7d9d0 and https://github.com/w3c/core-aam/commit/6c4bb82
-** Working Draft: https://github.com/w3c/core-aam/commit/e9381d2
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1107)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done
-** Gecko: TODO
-** Blink: Done
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html (NOTE: Needs to be updated for Chrome)
-
-## Parity In Progress (Roles that are now in the ARIA Editor's Draft)
-
-#### `sub` + `sup` - `subscript` role + `superscript` role (Needs: 1 implementation which is in process)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/0218c0a
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/2dea9af and https://github.com/w3c/core-aam/commit/4edf6ca
-** Working Draft: TODO
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done
-** Gecko: TODO
-** Blink: TODO
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
-#### `time` - `time` role (Needs: 1 implementation which is in process)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/4278c8a
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/3922fc0 (plus a https://github.com/w3c/core-aam/commit/88580c4[typo fix])
-** Working Draft: TODO
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
-* WPT: https://github.com/web-platform-tests/wpt/commit/f56d498
-* Implementations:
-** WebKit: Done
-** Gecko: TODO
-** Blink: TODO
-* Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
-
+### Parity in Progress
 #### `label` - `label` role (Needs: APG, AccName, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/78b9178
@@ -246,38 +123,6 @@ https://github.com/w3c/aria-practices/issues/979
 ** Blink: TODO
 * Results: TODO
 
-#### `code` - `code` role (Needs: 1 implementation which is in process)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/ebe4082
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/95f138a, https://github.com/w3c/core-aam/commit/9afa107
-** Working Draft: TODO
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
-* WPT: TODO
-* Implementations:
-** WebKit: Done
-** Gecko: TODO
-** Blink: TODO
-* Results: TODO
-
-#### `strong` and `em` - `strong` and `emphasis` roles (Needs: 1 implementation which is in process)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/0f47d77
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/7d33859, https://github.com/w3c/core-aam/commit/1484435
-** Working Draft: TODO
-* AccName: n/a
-* Authoring Practices: Done (https://github.com/w3c/aria-practices/issues/1106)
-* WPT: TODO
-* Implementations:
-** WebKit: DONE
-** Gecko: TODO
-** Blink: TODO
-* Results: TODO
-
 #### `dl`, `dt`, `dd` - `associationlist`, `associationlistitemkey`, `associationlistitemvalue` roles (Needs: Core-AAM, 2 implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/b371203c
@@ -299,17 +144,6 @@ https://github.com/w3c/aria-practices/issues/979
 ### Generic Role (But may need an attribute for full parity) - Need to decide 1.2 or 1.3 (for those with attribute)
 
 A "generic" role will be created for the following elements. Some additional properties will be discussed for achieving more complete parity.
-
-#### Truly Generic - Will have parity once Generic role lands
-
-* div
-* form (without accessible name)
-* footer (not scoped to body element)
-* header (not scoped to body element)
-* section (without accessible name)
-* span
-* thead
-* tfoot
 
 #### Text-Attribute Related - Need to decide 1.2 or 1.3
 
