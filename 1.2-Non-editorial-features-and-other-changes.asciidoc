@@ -20,21 +20,18 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: Done (prior to our change; not passing for macOS due to roledescription)
 * Test Results: https://w3c.github.io/test-results/core-aam-1.2/all.html
 
-### remove accessible name required from log and timer (Needs: APG)
+### remove accessible name required from log and timer (Needs: APG; MERGED into ARIA)
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/c0f88242d59bf3fea4007dc4b384ffe594964477
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
+** Editor's Draft: https://github.com/w3c/aria/commit/c0f8824
+** Working Draft: https://github.com/w3c/aria/commit/4dcc061
+* Core AAM and AccName: n/a
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1201
 * WPT: n/a
 * Implementations:
 ** WebKit: n/a (Link to issue until implemented)
 ** Gecko: n/a (Link to issue until implemented)
 ** Blink: n/a (Link to issue until implemented)
-* Test Results: TODO
+* Test Results: n/a
 
 ### Adds missing implicit values for progressbar (Needs: APG, tests, implementations)
 * ARIA:
