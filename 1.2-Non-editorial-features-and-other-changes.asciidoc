@@ -119,7 +119,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Prohibit label on certain roles (Needs: APG, AccName??, tests, and implementations)
+### Prohibit label on certain roles (Needs: AccName??, tests, and implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/834a8ba, https://github.com/w3c/aria/commit/4413737
 ** Working Draft: TODO
@@ -127,7 +127,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Editor's Draft: n/a
 ** Working Draft: n/a
 * AccName: n/a (SANITY CHECK - HOW DO WE TEST)
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1077
+* Authoring Practices: Done - https://github.com/w3c/aria-practices/issues/1077
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
@@ -151,7 +151,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Remove aria-level on tablist
+### Remove aria-level on tablist (Needs Implementations, Tests)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/f391cf62a0609e9d691ebd7df40d0ed9cdb5285b
 ** Working Draft: TODO
@@ -167,7 +167,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Make aria-disabled, aria-errormessage, aria-invalid and aria-haspopup no longer global.
+### Make aria-disabled, aria-errormessage, aria-invalid and aria-haspopup no longer global. (Needs AAM, Tests, Implementations)
 
 Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make sure to also allow on subclasses during implementation.
 
@@ -178,7 +178,7 @@ Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make
 ** Editor's Draft: TODO
 ** Working Draft: TODO
 * AccName: n/a
-* Authoring Practices: TODO
+* Authoring Practices: n/a
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
