@@ -68,7 +68,6 @@ Do ATs really need these? If so, can we get mappings for all platforms?
 * `datetime` on `del` and `ins`
 * `datetime` on `time`
 * `dir`
-* `for` on `label` and `output`
 * `headers` on `td` and `th`
 * `href` on `a`, `area`
 * `list` on `input`
@@ -79,8 +78,9 @@ Do ATs really need these? If so, can we get mappings for all platforms?
 
 These need further discussion:
 
-* `accesskey` - Do we have sufficient parity through aria-keyshortcuts?
-* `autocomplete` - Need to get/update mappings for UIA, AXAPI. In addition, in HTML values are on/off. ARIA lacks these.
+* `accesskey`: Do we have sufficient parity through aria-keyshortcuts?
+* `autocomplete`: Need to get/update mappings for UIA, AXAPI. In addition, in HTML values are on/off. ARIA lacks these.
 * `draggable`: not mapped. Question: Do we want to deal with drag and drop during 1.3?
-* `maxlength` on `input`, `textarea`: not mapped. But maybe it should be??
+* `for` on `label` and `output`: Can this be covered via `aria-labelledby`?
+* `maxlength` on `input`, `textarea`: not mapped. But maybe it should be?
 * `type` on `input`: Exposure based on rendered widget. But see also https://github.com/w3c/aria/issues/962.
