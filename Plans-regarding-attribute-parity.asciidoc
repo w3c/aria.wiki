@@ -73,7 +73,8 @@ Do ATs really need these? If so, can we get mappings for all platforms?
 * `list` on `input`
 * `lang`
 * `open` on `details`
-* `pattern` on `input`
+* `pattern` on `input` (current mapping is for the presence of error; not the pattern itself)
+* `spellcheck` on `input` (current mapping is for the presence of error; not if checking is enabled)
 * `src` on `img`
 * `value` on `li`
 
