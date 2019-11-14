@@ -51,6 +51,7 @@ In addition, these will not be done for the stated reason:
 * `style`: Exposure to ATs should come from the rendered/calculated styles.
 * `tabindex`: Exposure mostly done via focusability (when not -1). We also have coverage by managing keyboard focus spec contents.
 * `type` on `ol`: Exposure comes via the text exposed for the list item markers.
+* `value` on `input`: Exposure comes via the text/value exposed as the `input`'s contents.
 * `width` on `canvas`, `embed`, `iframe`, `img`, `input`, `object`, `video`: Exposure to ATs should come from rendered object; not the property.
 
 ## TODO During 1.3
