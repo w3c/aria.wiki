@@ -77,7 +77,9 @@ Do ATs really need these? If so, can we get mappings for all platforms?
 * `open` on `details`
 * `pattern` on `input` (current mapping is for the presence of error; not the pattern itself)
 * `spellcheck` on `input` (current mapping is for the presence of error; not if checking is enabled)
+* `span` (on `colgroup`)
 * `src` on `img`
+* `step` on `input`
 * `value` on `li`
 
 These need further discussion:
