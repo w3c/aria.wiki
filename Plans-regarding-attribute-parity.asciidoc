@@ -75,6 +75,7 @@ Do ATs really need these? If so, can we get mappings for all platforms?
 * `open` on `details`
 * `pattern` on `input`
 * `src` on `img`
+* `value` on `li`
 
 These need further discussion:
 
