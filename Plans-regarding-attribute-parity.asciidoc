@@ -22,37 +22,37 @@ In addition, these will not be done for the stated reason:
 
 ## Already done via ARIA
 
-* `checked`: `aria-checked`
-* `colspan`: `aria-colspan`
-* `disabled`: `aria-disabled`
-* `hidden`: `aria-hidden`
-* `indeterminate`: `aria-checked=mixed`
-* `max`: `aria-valuemax`
-* `min`: `aria-valuemin`
-* `multiple` (on `select`): `aria-multiselectable`
-* `selected`: `aria-selected`
-* `placeholder`: `aria-placeholder`
-* `readonly`: `aria-readonly`
-* `required`: `aria-required`
-* `rowspan`: `aria-rowspan`
-* `scope=col`: `columnheader` role
-* `scope=row`: `rowheader` role
-* `value` (on `meter`, `progress`): `aria-valuenow`
+. `checked`: `aria-checked`
+. `colspan`: `aria-colspan`
+. `disabled`: `aria-disabled`
+. `hidden`: `aria-hidden`
+. `indeterminate`: `aria-checked=mixed`
+. `max`: `aria-valuemax`
+. `min`: `aria-valuemin`
+. `multiple` (on `select`): `aria-multiselectable`
+. `selected`: `aria-selected`
+. `placeholder`: `aria-placeholder`
+. `readonly`: `aria-readonly`
+. `required`: `aria-required`
+. `rowspan`: `aria-rowspan`
+. `scope=col`: `columnheader` role
+. `scope=row`: `rowheader` role
+. `value` (on `meter`, `progress`): `aria-valuenow`
 
 ## Already "done" via exposure of rendered result
 
-* `coords` on `area`: Exposure to ATs should come from rendered object; not the property.
-* `height` on `canvas`, `embed`, `iframe`, `img`, `input`, `object`, `video`: Exposure to ATs should come from rendered object; not the property.
-* `reversed` on `ol`: Exposure comes via the text exposed for the list item markers.
-* `size` on `input`: Exposure based on bounding box rendered widget.
-* `size` on `select`: Exposure based on rendered widget (similar to type on input).
-* `sizes` on `img`, `source`: Exposure to ATs should come from rendered object; not the property.
-* `start` on `ol`: Exposure comes via the text exposed for the list item markers.
-* `style`: Exposure to ATs should come from the rendered/calculated styles.
-* `tabindex`: Exposure mostly done via focusability (when not -1). We also have coverage by managing keyboard focus spec contents.
-* `type` on `ol`: Exposure comes via the text exposed for the list item markers.
-* `value` on `input`: Exposure comes via the text/value exposed as the `input`'s contents.
-* `width` on `canvas`, `embed`, `iframe`, `img`, `input`, `object`, `video`: Exposure to ATs should come from rendered object; not the property.
+. `coords` on `area`: Exposure to ATs should come from rendered object; not the property.
+. `height` on `canvas`, `embed`, `iframe`, `img`, `input`, `object`, `video`: Exposure to ATs should come from rendered object; not the property.
+. `reversed` on `ol`: Exposure comes via the text exposed for the list item markers.
+. `size` on `input`: Exposure based on bounding box rendered widget.
+. `size` on `select`: Exposure based on rendered widget (similar to type on input).
+. `sizes` on `img`, `source`: Exposure to ATs should come from rendered object; not the property.
+. `start` on `ol`: Exposure comes via the text exposed for the list item markers.
+. `style`: Exposure to ATs should come from the rendered/calculated styles.
+. `tabindex`: Exposure mostly done via focusability (when not -1). We also have coverage by managing keyboard focus spec contents.
+. `type` on `ol`: Exposure comes via the text exposed for the list item markers.
+. `value` on `input`: Exposure comes via the text/value exposed as the `input`'s contents.
+. `width` on `canvas`, `embed`, `iframe`, `img`, `input`, `object`, `video`: Exposure to ATs should come from rendered object; not the property.
 
 ## TODO During 1.3
 
