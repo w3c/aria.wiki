@@ -88,7 +88,7 @@ These need further discussion:
 . `autocomplete`: Need to get/update mappings for UIA, AXAPI. In addition, in HTML values are on/off. ARIA lacks these.
 . `draggable`: not mapped. Question: Do we want to deal with drag and drop during 1.3?
 . `for` on `label` and `output`: Can this be covered via `aria-labelledby`?
-. `maxlength` on `input`, `textarea`: not mapped. But maybe it should be?
+. `maxlength` on `input`, `textarea`: not mapped. But maybe it should be? https://github.com/w3c/aria/issues/1119[Joanie thinks so].
 . `type` on `button`: Exposure mainly based on label. But see also https://github.com/w3c/aria/issues/842
 . `type` on `input`: Exposure based on rendered widget. But see also https://github.com/w3c/aria/issues/962
 . `value` on `input`: Exposure comes via the text/value exposed as the content of the `input`.
