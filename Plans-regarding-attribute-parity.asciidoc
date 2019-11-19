@@ -79,7 +79,7 @@ Do ATs really need these? If so, can we get mappings for all platforms?
 . `spellcheck` on `input` (current mapping is for the presence of error; not if checking is enabled)
 . `span` (on `colgroup`)
 . `src` on `img`
-. `step` on `input`
+. `step` on `input` https://github.com/w3c/aria/issues/471
 . `value` on `li`
 
 These need further discussion:
