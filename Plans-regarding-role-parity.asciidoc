@@ -128,9 +128,8 @@ See also: https://github.com/w3c/aria/projects/8
 * bdi - triage needed
 * bdo - triage needed
 * canvas (https://github.com/w3c/aria/issues/927[#927])
-* details (https://github.com/w3c/aria/issues/928[#928])
-* embed (https://github.com/w3c/aria/issues/929[#929])
-* iframe (https://github.com/w3c/aria/issues/879[#879])
+* embed, object (https://github.com/w3c/aria/issues/929[#929]) - Assigned to Scott
+* iframe (https://github.com/w3c/aria/issues/879[#879]) - Assigned to Peter
 * input (type=color) (https://github.com/w3c/aria/issues/930[#930])
 * input (type=date) (https://github.com/w3c/aria/issues/931[#931])
 * input (type=datetime-local) (https://github.com/w3c/aria/issues/932[#932])
@@ -139,12 +138,9 @@ See also: https://github.com/w3c/aria/projects/8
 * input (type=password) (https://github.com/w3c/aria/issues/935[#935])
 * input (type=time) (https://github.com/w3c/aria/issues/936[#936])
 * input (type=week) (https://github.com/w3c/aria/issues/937[#937])
-* object (https://github.com/w3c/aria/issues/938[#938])
-* rp (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
-* rt (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
-* ruby (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
+* rp, rt, ruby (also check with i18n) (https://github.com/w3c/aria/issues/488[#488])
 * aria-textattribute for role parity with generic (https://github.com/w3c/aria/issues/960[#960])
-* aria-listtype for role parity with ul and ol (https://github.com/w3c/aria/issues/961[#961])
+* aria-listtype for role parity with ul and ol (https://github.com/w3c/aria/issues/961[#961]) - Assigned to Harris
 * aria-inputtype for role parity (https://github.com/w3c/aria/issues/962[#962])
 
 ## Template for Adding New Items
