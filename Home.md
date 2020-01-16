@@ -15,7 +15,7 @@ https://www.w3.org/2017/08/telecon-info_apg
 * April 20-May 2 San Francisco, CA USA - hosted by Level Access
 * September 16-17 TPAC in Fukuoka, Japan
 ### 2020
-* Tentative: May 5-May 7 - Dublin, Ireland - hosted by Facebook
+* May 5-May 7 - Dublin, Ireland - hosted by Facebook
 * Oct 26-30 (2 days) TPAC in Vancouver, Canada
 ### 2021
 * Tentative: February - ??Australia??
