@@ -5,3 +5,4 @@
 
 # 1.3 Planning
 * https://github.com/w3c/aria/wiki/1.3-Planning[1.3 Plans]
+* https://github.com/w3c/aria/wiki/non-parity-1.3-features[Other features]
