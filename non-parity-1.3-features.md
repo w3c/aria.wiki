@@ -54,6 +54,21 @@ toc::[]
 ** Blink: TODO
 * Results: TODO
 
+### Update `aria-details`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/e8b2274
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* AccName: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
+* Results: TODO 
 
 ## Template for Adding New Items
 
