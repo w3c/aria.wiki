@@ -38,7 +38,7 @@ toc::[]
 ** Blink: TODO
 * Results: TODO
 
-### `comment role`
+### `comment` role
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/eed0ef0
 ** Working Draft: TODO
