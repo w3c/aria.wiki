@@ -24,7 +24,9 @@ toc::[]
 
 ### `aria-description`, `aria-description` property 
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/f262087
+** Editor's Draft: 
+*** https://github.com/w3c/aria/commit/f262087
+*** https://github.com/w3c/aria/commit/8420961 
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: TODO
