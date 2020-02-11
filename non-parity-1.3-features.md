@@ -38,6 +38,23 @@ toc::[]
 ** Blink: TODO
 * Results: TODO
 
+### `comment role`
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/eed0ef0
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* AccName: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
+* Results: TODO
+
+
 ## Template for Adding New Items
 
 The following template should be used for all items whose role parity is being achieved by an addition to ARIA:
