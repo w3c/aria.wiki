@@ -27,7 +27,9 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 ### aria-brailleroledescription (Needs: APG, Core-AAM, tests, implementations)
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/2048cb523cba955e0161fbbe3fbf90f550805fef
+** Editor's Draft: 
+*** https://github.com/w3c/aria/commit/2048cb523cba955e0161fbbe3fbf90f550805fef
+*** https://github.com/w3c/aria/commit/db5a8c5e04031d910e54c4fddda2369e4a56379c
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: TODO
