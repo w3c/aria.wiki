@@ -123,6 +123,23 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
+### Prohibit aria-roledescription on generic
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/f41f707
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: n/a
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO  
+
+
 ### Make aria-disabled, aria-errormessage, aria-invalid and aria-haspopup no longer global. (Needs Tests, Implementations, Editor's note)
 
 Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make sure to also allow on subclasses during implementation.
