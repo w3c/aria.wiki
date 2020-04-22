@@ -7,7 +7,21 @@ toc::[]
 Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[dedicated page] for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 ## In Progress
 
-
+### Combobox value calculation
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/51ef35c 
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: TODO
+** Working Draft: TODO
+* AccName: TODO
+* Authoring Practices: TODO
+* WPT: TODO
+* Implementations:
+** WebKit: TODO
+** Gecko: TODO
+** Blink: TODO
+* Test Results: TODO
 
 ### Adds missing implicit values for progressbar (Needs: APG, tests, implementations)
 * ARIA:
@@ -158,6 +172,8 @@ Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make
 ** Gecko: TODO (Link to issue until implemented)
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
+
+
 
 ## Done
 
