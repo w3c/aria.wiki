@@ -26,4 +26,6 @@ test | expected behavior | JAWS + Chrome | JAWS + Firefox | JAWS + IE | NVDA + C
 `5.` HTML5 hidden aria-hidden=false | content hidden (in supporting browsers) and announced by screen reader | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 `6.` CSS display:none aria-hidden=false | content hidden (in supporting browsers) and announced by screen reader | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 `7.` CSS off screen aria-hidden=true | content hidden (in supporting browsers) and ignored by screen reader | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`8.` HTML5 hidden aria-hidden=false on child element | content hidden (in supporting browsers) and ignored by AT. | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`8.` HTML5 hidden aria-hidden=false on child element | content hidden (in supporting browsers) and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`9.` aria-hidden=false on child of aria-hidden=true element | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+
