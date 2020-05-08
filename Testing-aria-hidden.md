@@ -4,17 +4,17 @@
 * Edge 81
 * Firefox 76
 * Internet Explorer 11
-* Safari ?
+* Safari 13.1
 * JAWS 2019
 * NVDA 2019.3.1
-* VoiceOver on iOS ? (iPad ?)
-* VoiceOver on macOS ?
+* VoiceOver on iOS 13.3.1 (iPhone SE)
+* VoiceOver on macOS Catalina 10.15.4
 * ChromeVox on Chrome OS ?
-* Talkback on Android ?, Chrome ?
-* Orca ? Epiphany ?/ Webkit ?
-* Orca ? on Firefox ?/Ubuntu ?
-* Talkback ? on Android ?/Firefox ?
-* Talkback ? on Android ?/Firefox ?
+* Orca ? on Epiphany (Webkit) ?
+* Orca ? on Chromium ? Ubuntu ?
+* Orca ? on Firefox ? Ubuntu ?
+* Talkback ? on Android ? Chrome ?
+* Talkback ? on Android ? Firefox ?
 
 #### Test cases:
 https://carmacleod.github.io/playground/aria-hidden-tests.html
@@ -22,17 +22,17 @@ https://carmacleod.github.io/playground/aria-hidden-tests.html
 #### Results:
 screen reader support for various methods of hiding content
 
-test | JAWS + Chrome | JAWS + Edge | JAWS + Firefox | JAWS + IE | NVDA + Chrome | NVDA + Edge | NVDA + Firefox | NVDA + IE | VoiceOver macOS + Safari | VoiceOver iOS + Safari | ChromeVox + Chrome OS | Orca + Epiphany Webkit | Orca + Firefox Ubuntu | Talkback + Android Chrome | Talkback + Android Firefox |
---- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-`1.` aria-hidden=true | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`2.` html hidden | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`3.` CSS display:none | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`4.` CSS visibility:hidden | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`5.` CSS off screen | read | read | read | read | read | read | read | read | ? | ? | ? | ? | ? | ? | ?
-`6.` CSS off screen aria-hidden=true | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`7.` HTML hidden aria-hidden=false | ignored | ignored | ignored | read | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`8.` CSS display:none aria-hidden=false | ignored | ignored | ignored | read | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`9.` CSS visibility:hidden aria-hidden=false | ignored | ignored | ignored | read | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`10.` HTML hidden aria-hidden=false on child element | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
-`11.` aria-hidden=true with aria-hidden=false on child element | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ? | ?
+test | JAWS + Chrome | JAWS + Edge | JAWS + Firefox | JAWS + IE | NVDA + Chrome | NVDA + Edge | NVDA + Firefox | NVDA + IE | VoiceOver macOS + Safari | VoiceOver iOS + Safari | ChromeVox + Chrome OS | Orca + Epiphany (Webkit) | Orca + Chromium Ubuntu | Orca + Firefox Ubuntu | Talkback + Android Chrome | Talkback + Android Firefox |
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+`1.` aria-hidden=true | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
+`2.` html hidden | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
+`3.` CSS display:none | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
+`4.` CSS visibility:hidden | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
+`5.` CSS off screen | read | read | read | read | read | read | read | read | read | read | ? | ? | ? | ? | ? | ?
+`6.` CSS off screen aria-hidden=true | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
+`7.` HTML hidden aria-hidden=false | ignored | ignored | ignored | read | ignored | ignored | ignored | ignored | read | read | ? | ? | ? | ? | ? | ?
+`8.` CSS display:none aria-hidden=false | ignored | ignored | ignored | read | ignored | ignored | ignored | ignored | read | read | ? | ? | ? | ? | ? | ?
+`9.` CSS visibility:hidden aria-hidden=false | ignored | ignored | ignored | read | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
+`10.` HTML hidden with aria-hidden=false child | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
+`11.` aria-hidden=true with aria-hidden=false child | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ignored | ? | ? | ? | ? | ? | ?
 
