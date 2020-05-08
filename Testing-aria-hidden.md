@@ -22,12 +22,14 @@ screen reader support for various methods of hiding content
 test | expected behavior | JAWS + Chrome | JAWS + Edge | JAWS + Firefox | JAWS + IE | NVDA + Chrome | NVDA + Edge | NVDA + Firefox | NVDA + IE | VoiceOver macOS + Safari | VoiceOver iOS + Safari | ChromeVox + Chrome OS | Orca + Epiphany/Webkit | Orca + Firefox/Ubuntu | Talkback + Android/Chrome | Talkback + Android/Firefox |
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 `1.` aria-hidden=true | content visible and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`2.` html5 hidden | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`2.` html hidden | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 `3.` CSS display:none | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`4.` CSS off screen | content hidden and announced by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`5.` HTML5 hidden aria-hidden=false | content hidden and announced by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`6.` CSS display:none aria-hidden=false | content hidden and announced by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`7.` CSS off screen aria-hidden=true | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`8.` HTML5 hidden aria-hidden=false on child element | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-`9.` aria-hidden=false on child of aria-hidden=true element | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`4.` CSS visibility:hidden | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`5.` CSS off screen | content hidden and announced by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`6.` CSS off screen aria-hidden=true | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`7.` HTML hidden aria-hidden=false | content hidden and announced by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`8.` CSS display:none aria-hidden=false | content hidden and announced by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`9.` CSS visibility:hidden aria-hidden=false | content hidden and announced by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`10.` HTML hidden aria-hidden=false on child element | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+`11.` aria-hidden=true with aria-hidden=false on child element | content hidden and ignored by AT | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 
