@@ -58,7 +58,9 @@ toc::[]
 
 ### `suggestion` role
 * ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/2a047fd
+** Editor's Draft: 
+*** https://github.com/w3c/aria/commit/2a047fd
+*** https://github.com/w3c/aria/commit/48282a0
 ** Working Draft: TODO
 * Core AAM:
 ** Editor's Draft: TODO
