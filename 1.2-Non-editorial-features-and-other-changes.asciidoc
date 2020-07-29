@@ -11,11 +11,11 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/51ef35c 
 ** Working Draft: TODO
-* Core AAM:
+* Core AAM: https://github.com/w3c/core-aam/issues/76
 ** Editor's Draft: TODO
 ** Working Draft: TODO
-* AccName: TODO
-* Authoring Practices: TODO
+* AccName: N/A
+* Authoring Practices: https://github.com/w3c/aria-practices/issues/1476
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO
