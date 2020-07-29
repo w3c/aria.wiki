@@ -27,29 +27,11 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/43a80b42331351a72992d539ef8a1d8f2a828352
 ** Working Draft: TODO
-* Core AAM:
+* Core AAM: https://github.com/w3c/core-aam/issues/77
 ** Editor's Draft: N/A
 ** Working Draft: N/A
 * AccName: N/A
-* Authoring Practices: TODO?
-* WPT: TODO
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
-
-### aria-brailleroledescription (Needs: APG, Core-AAM, tests, implementations)
-* ARIA:
-** Editor's Draft: 
-*** https://github.com/w3c/aria/commit/2048cb523cba955e0161fbbe3fbf90f550805fef
-*** https://github.com/w3c/aria/commit/db5a8c5e04031d910e54c4fddda2369e4a56379c
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: TODO
-** Working Draft: TODO
-* AccName: TODO
-* Authoring Practices: TODO
+* Authoring Practices: N/A
 * WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
