@@ -23,7 +23,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO
 * Test Results: TODO
 
-### Adds missing implicit values for progressbar (Needs: APG, tests, implementations)
+### Adds missing implicit values for progressbar (Needs: tests, implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/43a80b42331351a72992d539ef8a1d8f2a828352
 ** Working Draft: TODO
@@ -39,21 +39,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Add `aria-rowindextext` and `aria-colindextext` (Needs: 2 implementations, macOS mappings, APG)
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/55a66bc
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: https://github.com/w3c/core-aam/commit/f114110 (N.B. needs macOS)
-** Working Draft: TODO
-* AccName: n/a
-* Authoring Practices: https://github.com/w3c/aria-practices/issues/1075
-* WPT: TODO
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
+
 
 ### AOM: Use element reflection for IDREF/IDREF list (Needs: tests and implementations)
 * ARIA:
@@ -136,7 +122,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 * Test Results: TODO  
 
 
-### Make aria-disabled, aria-errormessage, aria-invalid and aria-haspopup no longer global. (Needs Tests, Implementations, Editor's note)
+### Make aria-disabled, aria-errormessage, aria-invalid and aria-haspopup deprecated as globals. 
 
 Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make sure to also allow on subclasses during implementation.
 
