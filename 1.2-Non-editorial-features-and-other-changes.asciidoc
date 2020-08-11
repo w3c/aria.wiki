@@ -41,7 +41,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 
 
 
-### AOM: Use element reflection for IDREF/IDREF list (Needs: tests and implementations)
+### AOM: Use element reflection for IDREF/IDREF list (Needs: tests and implementations)- moved to 1.3
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/e182895
 ** Working Draft: TODO
