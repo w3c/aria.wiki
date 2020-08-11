@@ -73,7 +73,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Default value of aria-valuenow on spinbutton is now "there is no current value" (Needs: tests, implementations, and possibly AAM)
+### Default value of aria-valuenow on spinbutton is now "there is no current value" (Needs: tests, implementations, and possibly AAM) - at risk
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/d6a99dec
 ** Working Draft: TODO
@@ -105,7 +105,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Prohibit aria-roledescription on generic
+### Prohibit aria-roledescription on generic (Needs Implementations, Tests)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/f41f707
 ** Working Draft: TODO
@@ -143,7 +143,7 @@ Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make
 
 ### Implicit value removed for aria-expanded on combobox
 
-### Implicit value removed for aria-lavel on heading
+### Implicit value removed for aria-level on heading
 
 ### remove superclass of checkbox from menuitemcheckbox & radio from menuitemradio
 
