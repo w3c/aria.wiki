@@ -141,9 +141,21 @@ Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Implicit value added for aria-expanded on combobox
+### Implicit value removed for aria-expanded on combobox
 
-### 
+### Implicit value removed for aria-lavel on heading
+
+### remove superclass of checkbox from menuitemcheckbox & radio from menuitemradio
+
+### Menuitemradio language change (editorial - needs merging)
+
+### Editorial 
+
+* 4eed8b541e23e160788e7236d710bd6751f991ee
+* 2714fd041862f873fb3ce8a6a82305d74c847f64
+
+
+
 
 
 
