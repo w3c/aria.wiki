@@ -116,7 +116,7 @@ Adds back to roles as noted in https://github.com/w3c/aria/commit/5b971a1 - make
 ** Working Draft: TODO
 * AccName: n/a
 * Authoring Practices: n/a
-* WPT: TODO
+* WPT: n/a (right??)
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
