@@ -7,7 +7,7 @@ toc::[]
 Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[dedicated page] for work on achieving role parity with HTML5. Other non-editorial features and changes should be added here _after they have landed in the ARIA Editor's Draft_.
 ## In Progress
 
-### Combobox value calculation (needs CoreAAM, tests, implementations)
+### Combobox value calculation (needs CoreAAM, implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/51ef35c 
 ** Working Draft: TODO
@@ -16,7 +16,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Working Draft: TODO
 * AccName: N/A
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1476
-* WPT: TODO
+* WPT: Done (in local branch; merge request pending)
 * Implementations:
 ** WebKit: TODO
 ** Gecko: TODO
