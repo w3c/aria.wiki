@@ -23,7 +23,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO
 * Test Results: TODO
 
-### Adds missing implicit values for progressbar (Needs: tests, implementations)
+### Adds missing implicit values for progressbar (Needs: implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/43a80b42331351a72992d539ef8a1d8f2a828352
 ** Working Draft: TODO
@@ -32,7 +32,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Working Draft: N/A
 * AccName: N/A
 * Authoring Practices: N/A
-* WPT: TODO
+* WPT: Done (in local branch; merge request pending)
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
