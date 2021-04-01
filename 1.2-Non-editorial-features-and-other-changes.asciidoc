@@ -72,7 +72,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Remove aria-level on tablist (Needs Implementations, Has Question Re Tests, Editor's note)
+### Remove aria-level on tablist (Needs Implementations, Needs tests, Editor's note)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/f391cf62a0609e9d691ebd7df40d0ed9cdb5285b
 ** Working Draft: TODO
@@ -81,7 +81,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Working Draft: n/a
 * AccName: n/a
 * Authoring Practices: n/a
-* WPT: QUESTION: Do we expect implementations to change to check for this and stop exposure? (If so, some user agents might give pushback. If we don't expect this, then what is there to test? If it's validators, that is outside the scope of WPT.)
+* WPT: TODO
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
