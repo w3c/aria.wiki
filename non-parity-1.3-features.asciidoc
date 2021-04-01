@@ -6,6 +6,23 @@ toc::[]
 
 ## Features
 
+### AOM: Use element reflection for IDREF/IDREF list (Needs: tests and implementations)
+* ARIA:
+** Editor's Draft: https://github.com/w3c/aria/commit/e182895
+** Working Draft: TODO
+* Core AAM:
+** Editor's Draft: n/a
+** Working Draft: n/a
+* AccName: n/a
+* Authoring Practices: n/a
+* WPT: TODO
+* Implementations:
+** WebKit: TODO (Link to issue until implemented)
+** Gecko: TODO (Link to issue until implemented)
+** Blink: TODO (Link to issue until implemented)
+* Test Results: TODO
+
+
 ### Add `aria-rowindextext` and `aria-colindextext` (Needs: 2 implementations, macOS mappings, APG)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/55a66bc
