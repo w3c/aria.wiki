@@ -87,7 +87,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Prohibit aria-roledescription on generic (Needs Implementations, Tests)
+### Prohibit aria-roledescription on generic (Needs Implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/f41f707
 ** Working Draft: TODO
@@ -96,7 +96,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Working Draft: n/a
 * AccName: n/a
 * Authoring Practices: n/a
-* WPT: TODO
+* WPT: Done (in local branch; merge request pending)
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
