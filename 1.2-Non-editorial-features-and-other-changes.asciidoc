@@ -39,7 +39,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-### Name from contents is no longer supported on `rowgroup` (Needs tests and implementations)
+### Name from contents is no longer supported on `rowgroup` (Needs implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/bc4aa34
 ** Working Draft: TODO
@@ -48,7 +48,7 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Working Draft: n/a
 * AccName: n/a
 * Authoring Practices: DONE (https://w3c.github.io/aria-practices/#naming_role_guidance - see "rowgroup" in the table)
-* WPT: TODO
+* WPT: Done (in local branch; merge request pending)
 * Implementations:
 ** WebKit: TODO (Link to issue until implemented)
 ** Gecko: TODO (Link to issue until implemented)
