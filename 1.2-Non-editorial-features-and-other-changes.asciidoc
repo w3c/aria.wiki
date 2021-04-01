@@ -39,24 +39,6 @@ Note: We have a https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[ded
 ** Blink: TODO (Link to issue until implemented)
 * Test Results: TODO
 
-
-
-### AOM: Use element reflection for IDREF/IDREF list (Needs: tests and implementations)- moved to 1.3
-* ARIA:
-** Editor's Draft: https://github.com/w3c/aria/commit/e182895
-** Working Draft: TODO
-* Core AAM:
-** Editor's Draft: n/a
-** Working Draft: n/a
-* AccName: n/a
-* Authoring Practices: n/a
-* WPT: TODO
-* Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
-* Test Results: TODO
-
 ### Name from contents is no longer supported on `rowgroup` (Needs tests and implementations)
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/bc4aa34
