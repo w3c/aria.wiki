@@ -18,7 +18,7 @@
 ### Github
 * Link your Github and W3C accounts at:
   https://www.w3.org/users/myprofile/connectedaccounts
-* How to review the issue (James Craig?)
+* How to review the issue (James Craig?) - [Poll for training time](https://doodle.com/poll/6x5nzuh8u8tqth3k?utm_source=poll&utm_medium=link)
 * Github issue assignment and labeling(James Nurthen?)
 
 
