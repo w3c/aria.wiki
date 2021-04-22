@@ -1,5 +1,5 @@
-# How to Participate
-## IRC
+## How to Participate
+### IRC
 * Browser URL: http://irc.w3.org/
 * IRCCloud: https://www.irccloud.com/irc/w3.org/channel/aria
 > Settings:
@@ -8,25 +8,26 @@
 > * Add your nickname and more
 * Other IRC tool
 
-## Online meeting
+### Online meeting
 [Call Details -W3C Login Required](https://www.w3.org/2017/08/telecon-info_aria)
 
 # How to Contribute
 
-## Github
+### Github
 * Link your Github and W3C accounts at:
   https://www.w3.org/users/myprofile/connectedaccounts
 * Github issue assignment
 
-## Scribe
+### Scribe
 * How to Scribe
 * IRC Minutes Cheat sheet
 
-# How to Communicate
-## [Public mailing list](https://lists.w3.org/Archives/Public/public-aria/)
-As a participant to the Working Group, you will be automatically subscribed to the mailing list.
+## How to Communicate
+### Public mailing list
 
-## Slack Channel
+As a participant to the Working Group, you will be automatically subscribed to [public mailing list](https://lists.w3.org/Archives/Public/public-aria/).
+
+### Slack Channel
 - A11y Community: #aria-spec-authoring 
 - W3C Community: #aria
  
