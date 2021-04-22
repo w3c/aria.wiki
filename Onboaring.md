@@ -33,3 +33,6 @@ As a participant to the Working Group, you will be automatically subscribed to [
 - A11y Community: #aria-spec-authoring 
 - W3C Community: #aria
  
+## W3C Code of Conduct
+All participants are required to follow the W3C Code of Ethics and Professional Conduct:
+  https://www.w3.org/Consortium/cepc/
