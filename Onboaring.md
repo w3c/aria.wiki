@@ -11,7 +11,7 @@
 ### Online meeting
 [Call Details -W3C Login Required](https://www.w3.org/2017/08/telecon-info_aria)
 
-# How to Contribute
+## How to Contribute
 
 ### Github
 * Link your Github and W3C accounts at:
