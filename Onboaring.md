@@ -11,7 +11,7 @@
 * Other IRC tool
 
 ### Online meeting
-[Call Details -W3C Login Required](https://www.w3.org/2017/08/telecon-info_aria)
+[Call Details](https://www.w3.org/2017/08/telecon-info_aria)(W3C Login Required)
 
 ## How to Contribute
 
