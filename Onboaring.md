@@ -23,7 +23,7 @@
 
 ### Scribe
 * How to Scribe (Recording will be added)
-** Focus on the discussin points rather than type down majority of the words and phrases
+> * Focus on the discussin points rather than type down majority of the words and phrases
 * IRC Minutes Cheat sheet  
 > * Recording your attendance: **_present+ yourname_**
 > * Recording your absence: **_regrets+ yourname_**
