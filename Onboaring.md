@@ -29,7 +29,7 @@
 > * Recording your scribe: **_scribe: yourname_**
 > * Commenting outside the minutes: **_/me_**
 > * To ask question or add opinion: **_q+_**
-> * Adding agenda: **_agenda+ write agenda text_**
+> * Adding agenda: **_agenda+ add agenda text_**
 > * Bringing up added agenda: **_agenda?_**
 > * Open agenda IF agenda were added before the meeting:**_zakim, take up next_** or **_zakim, take up agendum number_**
 > * If agenda were not added, use: **_Topic: add agenda text_**
