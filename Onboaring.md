@@ -24,16 +24,16 @@
 ### Scribe
 * How to Scribe (Recording will be added)
 * IRC Minutes Cheat sheet  
-> * Recording your attendance: _present+ yourname_
-> * Recording your absence: _regrets+ yourname_
-> * Recording your scribe: _scribe: yourname_
-> * Commenting outside the minutes: _/me_
-> * To ask question or add opinion: _q+_
-> * Adding agenda: _agenda+ <text>_
-> * Bringing up added agenda: _agenda?_ 
-> * Open agenda IF agenda were added before the meeting:_ zakim, take up next_ or _zakim, take up agendum number_
-> * If agenda were not added, use: _Topic:<agenda text>_
-> * Generating the minutes: _rrsagent, make minutes_
+> * Recording your attendance: **_present+ yourname_**
+> * Recording your absence: **_regrets+ yourname_**
+> * Recording your scribe: **_scribe: yourname_**
+> * Commenting outside the minutes: **_/me_**
+> * To ask question or add opinion: **_q+_**
+> * Adding agenda: **_agenda+ agenda text**_
+> * Bringing up added agenda: **_agenda?_ **
+> * Open agenda IF agenda were added before the meeting:**_zakim, take up next_ or _zakim, take up agendum number_**
+> * If agenda were not added, use: **_Topic: agenda text_**
+> * Generating the minutes: **_rrsagent, make minutes_**
 
 ## How to Communicate
 ### Public mailing list
