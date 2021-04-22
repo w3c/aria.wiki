@@ -1,3 +1,5 @@
+## General Information
+[AIRA Working Group](https://www.w3.org/groups/wg/aria)
 ## How to Participate
 ### IRC
 * Browser URL: http://irc.w3.org/
