@@ -18,8 +18,9 @@
 ### Github
 * Link your Github and W3C accounts at:
   https://www.w3.org/users/myprofile/connectedaccounts
-* Github issue assignment(James?)
-* Github issue labeling
+* How to review the issue (James Craig?)
+* Github issue assignment and labeling(James Nurthen?)
+
 
 ### Scribe
 * How to Scribe (Recording will be added)
