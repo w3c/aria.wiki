@@ -138,7 +138,8 @@ Authors MUST set the aria-valuenow attribute
 ### 5.2.5 Prohibited States and Properties
 List of states and properties that are prohibited on a role. Authors MUST NOT specify a prohibited state or property.
 ### 5.2.8 Accessible Name Calculation
-prohibited: the element has no name. Authors MUST NOT use the aria-label or aria-labelledby attributes to name the element.
+* prohibited: the element has no name. Authors MUST NOT use the aria-label or aria-labelledby attributes to name the element.
+* test: https://joanmarie.github.io/aria/validator-tests/name-prohibited.html
 ### combobox role
 * Authors MUST ensure the popup element associated with a combobox has a role of listbox, tree, grid, or dialog.
 ### dialog role
