@@ -143,8 +143,8 @@ List of states and properties that are prohibited on a role. Authors MUST NOT sp
 ### combobox role
 * Authors MUST ensure the popup element associated with a combobox has a role of listbox, tree, grid, or dialog.
 ### dialog role
-Authors MUST provide an accessible name for a dialog, which can be done with the aria-label or aria-labelledby attribute.
-test: https://github.com/w3c/aria/pull/1507
+* Authors MUST provide an accessible name for a dialog, which can be done with the aria-label or aria-labelledby attribute.
+* test: https://github.com/w3c/aria/pull/1507
 ### form role
 Authors MUST give each element with role form a brief label that describes the purpose of the form.
 ### group role
