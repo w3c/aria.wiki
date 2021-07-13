@@ -23,7 +23,7 @@ A node in the accessibility tree of a platform accessibility API. Accessible obj
 
 _Keep definition and export_
 
-Assistive Technologies
+## Assistive Technologies
 Hardware and/or software that:
 
 relies on services provided by a user agent to retrieve and render Web content
@@ -44,28 +44,28 @@ In this specification, attribute is used as it is in markup languages. Attribute
 
 _Can we use the WCAG definition - they should own this_
 
-Class
+## Class
 A set of instance objects that share similar characteristics.
 
 _Drop_
 
-Deprecated
+## Deprecated
 A deprecated role, state, or property is one which has been outdated by newer constructs or changed circumstances, and which may be removed in future versions of the WAI-ARIA specification. User agents are encouraged to continue to support items identified as deprecated for backward compatibility. For more information, see Deprecated Requirements in the Conformance section.
 
 _keep but do not export_
 
-Defines
+## Defines
 Used in an attribute description to denote that the value type is an integer, number, or string.
 
 Related Terms: Identifies, Indicates
 _keep but do not export_
 
-Desktop focus event
+## Desktop focus event
 Event from/to the host operating system via the accessibility API, notifying of a change of input focus.
 
 _keep - no export_
 
-DOMString
+## DOMString
 Sequence of 16-bit unsigned integers, typically interpreted as UTF-16 code units. This corresponds to the JavaScript primitive String type.
 Element
 In this specification, element is used as it is in markup languages. Elements are the structural elements in markup language that contains the data profile for objects.
@@ -73,29 +73,39 @@ In this specification, element is used as it is in markup languages. Elements ar
 _remove and reference in WebIDL spec - they will need to export_
 
 
-Event
+## Event
 A programmatic message used to communicate discrete changes in the state of an object to other objects in a computational system. User input to a web page is commonly mediated through abstract events that describe the interaction and can provide notice of changes to the state of a document object. In some programming languages, events are more commonly known as notifications.
 
 _???_
 
-Expose
+## Expose
 Translated to platform-specific accessibility APIs as defined in the Core Accessibility API Mappings.
 
-Graphical Document
+_Do not export_
+
+## Graphical Document
 A document containing graphic representations with user-navigable parts. Charts, maps, diagrams, blueprints, and dashboards are examples of graphical documents. A graphical document is composed using any combination of symbols, images, text, and graphic primitives (shapes such as circles, points, lines, paths, rectangles, etc).
 
-Hidden
+_Drop_
+
+## Hidden
 Indicates that the element is not visible, perceivable, or interactive to any user. An element is considered hidden if it or any one of its ancestor elements is not rendered or is explicitly hidden.
+
+_make more specific_
 
 Identifies
 Used in an attribute description to denote that the value type is an ID reference (identifying a single element) or ID reference list (identifying one or more elements).
 
 Related Terms: Defines, Indicates
 
+_keep but do not export_
+
 Indicates
 Used in an attribute description to denote that the value type is a named token or otherwise token-like, including the Boolean-like true/false, true/false/undefined, tristate (true/false/mixed), a single named token, or a token list.
 
 Related Terms: Defines, Identifies
+
+_keep but do not export_
 
 Informative
 Content provided for information purposes and not required for conformance. Content required for conformance is referred to as normative.
