@@ -7,6 +7,10 @@ https://www.w3.org/2017/08/telecon-info_aria
 ARIA APG TF - Tuesdays, 2pm Boston Time
 https://www.w3.org/2017/08/telecon-info_apg
 
+## For New members
+
+[Onboarding documentation](https://github.com/w3c/aria/wiki/ARIA-WG-onboarding-:-Cheat-sheet-for-new-members)
+
 ## Face to Face meetings
 ### 2018
 * May 1-3 Toronto, Canada - hosted by Mozilla
