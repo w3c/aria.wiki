@@ -7,7 +7,6 @@
 * Add your nickname and more
 * Go to channel #aria
 
-
 ### Access via [IRC Web URL](http://irc.w3.org/)
 * add your **Nickname**, "your name"
 * add** Channels**, "#aria"
@@ -16,9 +15,9 @@
 * [ARIA Issue 1404](https://github.com/w3c/aria/issues/1401#issuecomment-786384070)
 
 ## ARIA Github Repository 
-### [Github URL](https://github.com/w3c/aria)
+### [ARIA Github Repo URL](https://github.com/w3c/aria)
 ### How to contribute
-* Your Github account needs to be added to list of people who have the permission to the repo. Please send email to the chairs for the access.
+* Your Github account needs to be added to list of people who have the permission to the repo. Please send email to the chairs or <public-aria-editors@w3.org> for access.
 * Assign yourself to the issues to review PR.  
 ### Current ARIA contributors
 * [Participants active in the ARIA WG at the time of publication](https://www.w3.org/TR/wai-aria-1.2/#ack_group)
