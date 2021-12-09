@@ -1,17 +1,20 @@
 # ARIA Meeting Information
 ## IRC
-### * IRC platform
-* Browser URL: http://irc.w3.org/
-* IRCCloud: https://www.irccloud.com/irc/w3.org/channel/aria
-* Settings:
-* Hostname:irc.irccloud.com
-* Port:6697(check secure port)
-* Add your nickname and more
-* Other IRC tool
-### IRC command 
-https://github.com/w3c/aria/issues/1401#issuecomment-786384070
+### IRC Cloud
+* [IRC Cloud URL](https://www.irccloud.com/irc/w3.org/channel/aria) 
+* IRC Cloud Settings:
+* * Hostname:irc.irccloud.com
+* * Port:6697(check secure port)
+* * Add your nickname and more
+* * Other IRC tool
+
+### Access via [IRC Web URL](http://irc.w3.org/)
+
+### IRC command cheat sheet
+* [ARIA Issue 1404](https://github.com/w3c/aria/issues/1401#issuecomment-786384070)
 
 ## ARIA Github Repository 
+### [Github URL](https://github.com/w3c/aria)
 ### How to contribute
 * Your Github account needs to be added to list of people who have the permission to the repo. Please send email to the chairs for the access.
 * Assign yourself to the issues to review PR.  
