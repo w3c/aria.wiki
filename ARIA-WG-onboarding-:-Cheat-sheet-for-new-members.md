@@ -9,7 +9,7 @@
 
 ### Access via [IRC Web URL](http://irc.w3.org/)
 * add your **Nickname**, "your name"
-* add** Channels**, "#aria"
+* add **Channels**, "#aria"
 
 ### IRC command cheat sheet
 * [ARIA Issue 1404](https://github.com/w3c/aria/issues/1401#issuecomment-786384070)
@@ -22,7 +22,7 @@
 ### Current ARIA contributors
 * [Participants active in the ARIA WG at the time of publication](https://www.w3.org/TR/wai-aria-1.2/#ack_group)
 ## Communication
-* Welcome email template(appendix)
+* New member will receive Welcome email from Chairs. If not, let the chairs know.
 * ARIA WG Public mailing list:public-aria@w3.org
 * Slack channel: W3C Community: #aria
 ## References(latest editor's drafts)
