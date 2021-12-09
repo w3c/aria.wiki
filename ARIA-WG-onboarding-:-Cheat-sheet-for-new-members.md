@@ -1,12 +1,12 @@
 # ARIA Meeting Information
 ## Inter Relay Chat(IRC)
 ### Access via IRC Cloud
-* IRC Cloud Settings:
-*  * Hostname:irc.irccloud.com
-*  * Port:6697(check secure port)
-*  * Add your nickname and more
-*  * Go to channel #aria
 * [IRC Cloud ARIA Channel URL](https://www.irccloud.com/irc/w3.org/channel/aria) 
+* Hostname:irc.irccloud.com
+* Port:6697(check secure port)
+* Add your nickname and more
+* Go to channel #aria
+
 
 ### Access via [IRC Web URL](http://irc.w3.org/)
 * add your **Nickname**, "your name"
