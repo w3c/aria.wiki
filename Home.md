@@ -7,7 +7,7 @@ https://www.w3.org/2017/08/telecon-info_aria
 ARIA APG TF - Tuesdays, 2pm Boston Time
 https://www.w3.org/2017/08/telecon-info_apg
 
-## For New members
+## For New Members
 
 [Onboarding documentation](https://github.com/w3c/aria/wiki/ARIA-WG-onboarding-:-Cheat-sheet-for-new-members)
 
