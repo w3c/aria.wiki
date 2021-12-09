@@ -1,12 +1,12 @@
 # ARIA Meeting Information
 ## IRC
 ### IRC Cloud
-* [IRC Cloud URL](https://www.irccloud.com/irc/w3.org/channel/aria) 
+* [IRC Cloud ARIA Channel URL](https://www.irccloud.com/irc/w3.org/channel/aria) 
 * IRC Cloud Settings:
 * * Hostname:irc.irccloud.com
 * * Port:6697(check secure port)
 * * Add your nickname and more
-* * Other IRC tool
+* * Go to channel #aria
 
 ### Access via [IRC Web URL](http://irc.w3.org/)
 
