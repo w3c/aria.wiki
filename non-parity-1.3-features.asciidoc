@@ -137,9 +137,9 @@ toc::[]
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1825
 * WPT: TODO
 * Implementations:
-** WebKit: TODO (Link to issue until implemented)
-** Gecko: TODO (Link to issue until implemented)
-** Blink: TODO (Link to issue until implemented)
+** WebKit: DONE (https://bugs.webkit.org/show_bug.cgi?id=220719, announced in Safari Technology Preview 120)
+** Gecko: DONE BY DEFAULT (exposes anything aria-*)
+** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=1289234)
 * Test Results: TODO
 
 ## braille-label
@@ -153,10 +153,10 @@ toc::[]
 * Authoring Practices: https://github.com/w3c/aria-practices/issues/1825
 * WPT: TODO
 * Implementations:
-** WebKit: TODO
-** Gecko: TODO
-** Blink: TODO
-* Results: TODO 
+** WebKit: DONE (https://bugs.webkit.org/show_bug.cgi?id=220719, announced in Safari Technology Preview 120)
+** Gecko: DONE BY DEFAULT (exposes anything aria-*)
+** Blink: TODO (https://bugs.chromium.org/p/chromium/issues/detail?id=1289234)
+* Test Results: TODO
 
 ## Template for Adding New Items
 
