@@ -53,13 +53,15 @@ In addition, these will not be done for the stated reason:
 . `type` on `ol`: Exposure comes via the text exposed for the list item markers.
 . `width` on `canvas`, `embed`, `iframe`, `img`, `input`, `object`, `video`: Exposure to ATs should come from rendered object; not the property.
 
-## TODO During 1.3
+## TODO 
 
 . `high` on `meter`
 . `low` on `meter`
 . `optimum` on `meter`
 
-## Candidates for 1.3 (Mapped on at least one platform)
+https://github.com/w3c/aria/issues/1336
+
+## Candidates (Mapped on at least one platform)
 
 Do ATs really need these? If so, can we get mappings for all platforms?
 
