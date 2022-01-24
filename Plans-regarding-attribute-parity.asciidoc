@@ -4,6 +4,10 @@
 
 toc::[]
 
+## IMPORTANT: This page moved!
+
+Please don't edit this wiki page anymore - edit or comment at https://github.com/w3c/aria/issues/1331 instead.
+
 ## Introduction
 
 This triage is based on what is in the HTML-AAM. Joanie did not go through the HTML spec looking for attributes that are in there, but not in the HTML-AAM. It would be great if someone could do that.
