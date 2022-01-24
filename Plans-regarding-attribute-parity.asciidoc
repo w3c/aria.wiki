@@ -74,14 +74,14 @@ Do ATs really need these? If so, can we get mappings for all platforms?
 . `dir`
 . `headers` on `td` and `th`
 . `href` on `a`, `area`
-. `list` on `input` https://github.com/w3c/aria/issues/472
+. `list` on `input` https://github.com/w3c/aria/issues/472 [closed / rejected (for now)]
 . `lang`
 . `open` on `details`
 . `pattern` on `input` (current mapping is for the presence of error; not the pattern itself)
 . `spellcheck` on `input` (current mapping is for the presence of error; not if checking is enabled)
 . `span` (on `colgroup`)
 . `src` on `img`
-. `step` on `input` https://github.com/w3c/aria/issues/471
+. `step` on `input` https://github.com/w3c/aria/issues/471 [closed / rejected (for now)]
 . `value` on `li`
 
 These need further discussion:
