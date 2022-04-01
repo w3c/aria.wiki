@@ -70,9 +70,10 @@ These ARIA roles provide parity for the elements listed.
 * `term`: `dfn`
 * `time`: `time`
 
-## Parity in Progress
+## Originally planned but moved out of 1.2, potentially to 1.3
 
 ### `label` - `label` role (Needs: APG, AccName, 2 implementations)
+
 * ARIA:
 ** Editor's Draft: https://github.com/w3c/aria/commit/78b9178
 ** Working Draft: TODO
