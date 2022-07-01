@@ -2,17 +2,17 @@
 
 ## Issues
 1. An issue is made on the ARIA repository
-2. New issues are "triaged" at the next ARIA meeting. At triage, it is decide:
-   - If the issue is a bug fix or feature request, a release tag is added for purposes of prioritizing whether the issue is resolved in the current release of ARIA or a subsequent release.
+2. New issues are "triaged" at the next ARIA meeting. During triage, the following happens:
+   - A release tag is added for purposes of prioritizing whether the issue is resolved in the current release of ARIA or a subsequent release.
    - WG members are assigned to the issue if appropriate.
-   - If the issue clearly needs group discussion, the "agenda" tag is added to the issue in order for the issue to be scheduled for dicussion at a later meeting.
+   - If the issue clearly needs group discussion, the "agenda" tag is added to the issue in order for the issue to be scheduled for discussion at a later meeting.
 3. WG members can add the "agenda" tag to any issue they feel needs more discussion in order to reach consensus.
-4. After the issue is discussed in a meeting: a WG member should be assigned to summarize the conclusion of the discussion in the issue and open a PR with relevent changes.
+4. After the issue is discussed in a meeting, a WG member should be assigned to summarize the conclusion of the discussion in the issue and open a PR with relevant changes.
 
 ## The life of a PR
 
 ### Normative Changes
-1. A PR that includes changes to the normative text of a specification should reference it's "tracking issue". The "tracking issue" contains a checklist of all the items needed for that change to land in a feature release.
+1. A PR that includes changes to the normative text of a specification should reference it's "tracking issue". The "tracking issue" contains a kind of check list for all the changes that must happen else where (in CORE-AAM, browsers, or the APG) in order for the change to be considered ready for publication.
    - The checklist is added automatically to new issues that are created with the "feature request" template.
    - If the checklist is not already in the issue, you can copy it into the issue description from below.
 2. Newly opend PRs are "triaged" at the next ARIA meeting. At triage, it is decide:
@@ -40,7 +40,9 @@ After a RP has the appropriate number of reviews:
 
 ## Normative Change Checklist
 
-If you opening a PR with a change to the normative text of the ARIA specification, you must add the following tracking list to the description of the corresponding tracking issue. Add "n/a" to all items that do not apply to this change (for example, if there is no change to CORE-AAM, the CORE-AAM item should look like: `* Core AAM PR: n/a`)
+The "tracking list" list a kind of "to do list" for all the changes that must happen else where (in CORE-AAM, browsers, or the APG) in order for a change to be considered ready for publication. If you opening a PR with a change to the normative text of the ARIA specification, you must make sure the following tracking list is included in the description of the corresponding tracking issue. 
+
+You can add "n/a" to all items that do not apply to this change (for example, if there is no change to CORE-AAM, the CORE-AAM item should look like: `* Core AAM PR: n/a`)
 
 ```
 # PR tracking
