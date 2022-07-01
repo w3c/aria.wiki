@@ -11,7 +11,7 @@ https://www.w3.org/2017/08/telecon-info_apg
 
 [Onboarding for new members](https://github.com/w3c/aria/wiki/ARIA-WG-onboarding-:-Cheat-sheet-for-new-members)
 
-[ARIA WG Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-process)
+[ARIA WG Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-Process-Document)
 
 ## Face to Face meetings
 ### 2018
