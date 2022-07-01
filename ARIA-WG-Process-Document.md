@@ -40,7 +40,7 @@ After a RP has the appropriate number of reviews:
 
 ## Normative Change Checklist
 
-If you opening a PR with a change to the normative text of the ARIA specification, you must add the following tracking list to the corresponding tracking issue. Add "n/a" to all items that do not apply to this change (for example, if there is no change to CORE-AAM, the CORE-AAM item should look like: `* Core AAM PR: n/a`)
+If you opening a PR with a change to the normative text of the ARIA specification, you must add the following tracking list to the description of the corresponding tracking issue. Add "n/a" to all items that do not apply to this change (for example, if there is no change to CORE-AAM, the CORE-AAM item should look like: `* Core AAM PR: n/a`)
 
 ```
 # PR tracking
