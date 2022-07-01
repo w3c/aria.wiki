@@ -27,8 +27,8 @@
 #### Merging Commits
 
 There are three important branches in the ARIA repository:
-1. **main**: All PRs should be open against the main branch. This branch contains all changes that have been consensused upon by the working group.
-2. **stable**: Once a normative change has implementations in all browsers, the merge commit with that change will be applied to this branch. The stable branch can, in theory, be released as a new version at any moment.
+1. **main**: All new PRs should be open against the main branch. This branch contains all changes that have been consensused upon by the working group.
+2. **stable**: Once a normative change has implementations in all browsers, the merge commit with that change will be applied to this branch. The stable branch can, in theory, be released as a new version of the ARIA spec at any moment.
 3. The next release branches, such as **1.2**: The release branch is a snapshot of stable. There should be no changes to the release except for the removing of "at risk" changes to the spec.
 
 After a RP has the appropriate number of reviews:
