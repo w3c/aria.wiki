@@ -38,4 +38,25 @@ After a RP has the appropriate number of reviews:
    - The issue should be kept open until any changes in the PR, OR any related changes in CORE-AAM, have been implemented in all browsers.
    - Once all changes have all been implemented, the tag "waiting for implementations" should be removed and the issue can be closed.
 
-# Normative Change Checklist
+## Normative Change Checklist
+
+If you opening a PR with a change to the normative text of the ARIA specification, you must add the following tracking list to the corresponding tracking issue. Add "n/a" to all items that do not apply to this change (for example, if there is no change to CORE-AAM, the CORE-AAM item should look like: `* Core AAM PR: n/a`)
+
+```
+# PR tracking
+
+* ARIA PR:
+   * Editor's Draft commit:
+   * Working Draft commit:
+* Core AAM PR:
+* AccName PR:
+* APG PR:
+
+# Implementation tracking (for feature tracking, leave as is when submitting)
+
+* WPT test:
+* Implementations (link to issue or when done, link to commit):
+   * WebKit: [ISSUE]()
+   * Gecko: [ISSUE]()
+   * Blink: [ISSUE]()
+```
