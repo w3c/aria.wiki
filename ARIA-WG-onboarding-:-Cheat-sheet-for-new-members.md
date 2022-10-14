@@ -1,3 +1,5 @@
+Please read the [ARIA WG Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-Process-Document)
+
 # ARIA Meeting Information
 ## Inter Relay Chat(IRC)
 ### Access via IRC Cloud
