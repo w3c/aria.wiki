@@ -14,15 +14,17 @@ https://www.w3.org/2017/08/telecon-info_apg
 [ARIA WG Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-Process-Document)
 
 ## Face to Face meetings
-### 2018
-* May 1-3 Toronto, Canada - hosted by Mozilla
-* October 25-26 TPAC in Lyon, France
-### 2019
-* April 20-May 2 San Francisco, CA USA - hosted by Level Access
-* September 16-17 TPAC in Fukuoka, Japan
+### 2021
+* Tentative: Fall @TPAC (likely in Europe)
 ### 2020
 * May 5-May 7 - Virtual F2F - cancelled
 * Oct 26-30 (2 days) TPAC in Vancouver, Canada - cancelled
-### 2021
-* Tentative: February - ??Australia??
-* Tentative: Fall @TPAC (likely in Europe)
+### 2019
+* April 20-May 2 San Francisco, CA USA - hosted by Level Access
+* September 16-17 TPAC in Fukuoka, Japan
+### 2018
+* May 1-3 Toronto, Canada - hosted by Mozilla
+* October 25-26 TPAC in Lyon, France
+
+
+
