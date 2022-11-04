@@ -27,7 +27,7 @@ Note: The fact that a PR requires implementation to merge is new as of 2022. We 
 1. A PR with only editorial changes MUST have "Editorial: " at the beginning of the PR's title.
 2. An editorial change PR needs at least two approving review to be merged, but another reviewer can be request if the change is complex.
 
-#### Branches
+### Branches
 
 Important branches in the ARIA repository:
 1. **main**: All new PRs should be open against the main branch.
