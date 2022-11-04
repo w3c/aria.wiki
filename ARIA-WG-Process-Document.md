@@ -35,9 +35,9 @@ Important branches in the ARIA repository:
 
 ## Normative Change Checklist
 
-The "tracking list" list a kind of "to do list" for all the changes that must happen else where (in CORE-AAM, browsers, or the APG) in order for a change to be considered ready for publication. If you opening a PR with a change to the normative text of the ARIA specification, you must make sure the following tracking list is included in the description of the corresponding tracking issue. 
+The "tracking list" list a kind of "to do list" for all the changes that must happen else where (in CORE-AAM, browsers, or the APG) in order for a change to be considered ready for merge. If you opening a PR with a change to the normative text of the ARIA specification, you must make sure the following tracking list is included in the description of PR. 
 
-You can add "n/a" to all items that do not apply to this change (for example, if there is no change to CORE-AAM, the CORE-AAM item should look like: `* Core AAM PR: n/a`)
+You can add "n/a" to all items that do not apply to this change.
 
 ```
 # PR tracking
