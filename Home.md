@@ -13,6 +13,8 @@ https://www.w3.org/2017/08/telecon-info_apg
 
 [ARIA WG Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-Process-Document)
 
+[ARIA Test Overview](https://github.com/w3c/aria/wiki/ARIA-Test-Overview)
+
 ## Face to Face meetings
 ### 2021
 * Tentative: Fall @TPAC (likely in Europe)
