@@ -12,31 +12,26 @@
 ## The life of a PR
 
 ### Normative Changes
-1. A PR that includes changes to the normative text of a specification should reference it's "tracking issue". The "tracking issue" contains a kind of check list for all the changes that must happen else where (in CORE-AAM, browsers, or the APG) in order for the change to be considered ready for publication.
-   - The checklist is added automatically to new issues that are created with the "feature request" template.
-   - If the checklist is not already in the issue, you can copy it into the issue description from below.
-2. Newly opend PRs are "triaged" at the next ARIA meeting. At triage, it is decide:
+1. A PR that includes changes to the normative text of a specification should contains checklist (which is included in the PR template). The checklist is used for tracking all changes that need to happen else where (in CORE-AAM, browsers, in test suites, or the APG) in order for the change to be considered ready for publication.
+   - If the checklist is not already in the PR, you can copy it into the PR from below.
+2. Newly opened PRs are "triaged" at the next ARIA meeting. At triage, it is decide:
    - Who should review the PR
    - If the PR needs extra discussion by the whole working group, the "agenda" tag can be added.
-3. A PR needs three approving PRs to be merged
+3. Requirements for merge:
+   - A PR needs three approving PRs to be merged. The approving PRs can be made based on the text of the change, not on whether the checklist has been fulfilled.
+   - A PR also needs implementations and test to merge.
+
+Note: The fact that a PR requires implementation to merge is new as of 2022. We understand this will cause the life of a PR to be long -- and that the original champion of the PR might need to hand off work to another working group member while the PR waits for implementations.
 
 ### Editorial Changes
 1. A PR with only editorial changes MUST have "Editorial: " at the beginning of the PR's title.
-2. An editorial change PR needs one approving review to be merged.
+2. An editorial change PR needs at least two approving review to be merged, but another reviewer can be request if the change is complex.
 
-#### Merging Commits
+#### Branches
 
-There are three important branches in the ARIA repository:
-1. **main**: All new PRs should be open against the main branch. This branch contains all changes that have been consensused upon by the working group.
-2. **stable**: Once a normative change has implementations in all browsers, the merge commit with that change will be applied to this branch. The stable branch can, in theory, be released as a new version of the ARIA spec at any moment.
-3. The next release branches, such as **1.2**: The release branch is a snapshot of stable. There should be no changes to the release except for the removing of "at risk" changes to the spec.
-
-After a RP has the appropriate number of reviews:
-1. An editor should merge the PR into `main`.
-2. If the changes in the PR are editorial, then the editor should also cherry pick the merge from the `main` branch and add it to the `stable` branch.
-3. If the changes in the PR are normative, then the editor should add the "waiting for implementations" to the tracking issue.
-   - The issue should be kept open until any changes in the PR, OR any related changes in CORE-AAM, have been implemented in all browsers.
-   - Once all changes have all been implemented, the tag "waiting for implementations" should be removed and the issue can be closed.
+Important branches in the ARIA repository:
+1. **main**: All new PRs should be open against the main branch.
+2. The next release branches, such as **1.3**. (At the time of current editing, Nov 4 2022, the 1.2 branch is called "stable".) 
 
 ## Normative Change Checklist
 
@@ -46,19 +41,22 @@ You can add "n/a" to all items that do not apply to this change (for example, if
 
 ```
 # PR tracking
+if not applicable state N/A
 
-* ARIA PR:
-   * Editor's Draft commit:
-   * Working Draft commit:
-* Core AAM PR:
-* AccName PR:
-* APG PR:
+<!--- Check these once you have confirmed the related change is not necessary or created an issue/PR and added the link here -->
 
-# Implementation tracking (for feature tracking, leave as is when submitting)
+* [ ] Related Core AAM Issue/PR:
+* [ ] Related AccName Issue/PR:
+* [ ] Related APG Issue/PR:
+* [ ] Any other dependent changes?
 
-* WPT test:
-* Implementations (link to issue or when done, link to commit):
+# Implementation tracking
+
+* [ ] validator tests
+* [ ] WPT tests: [LINK]()
+* [ ] Browser implementations (link to issue or when done, link to commit):
    * WebKit: [ISSUE]()
    * Gecko: [ISSUE]()
    * Blink: [ISSUE]()
+* [ ] Does this need AT implementations?
 ```
