@@ -42,7 +42,10 @@ You can add "n/a" to all items that do not apply to this change.
 
 ```
 # PR tracking
-Check these once you have confirmed the related change is not necessary (also add N/A) OR when the relevant issue or PR has been made. Leave uncheck if you are unsure. Read the [Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-Process-Document/_edit) or [Test Overview](https://github.com/w3c/aria/wiki/ARIA-Test-Overview) for more information.
+Check these once you have confirmed the related change is not necessary (also add N/A) OR
+when the relevant issue or PR has been made. Leave uncheck if you are unsure. Read the
+[Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-Process-Document/_edit) or
+[Test Overview](https://github.com/w3c/aria/wiki/ARIA-Test-Overview) for more information.
 
 * [ ] Related Core AAM Issue/PR:
 * [ ] Related AccName Issue/PR:
