@@ -42,9 +42,7 @@ You can add "n/a" to all items that do not apply to this change.
 
 ```
 # PR tracking
-if not applicable state N/A
-
-<!--- Check these once you have confirmed the related change is not necessary or created an issue/PR and added the link here -->
+Check these once you have confirmed the related change is not necessary (also add N/A) OR when the relevant issue or PR has been made. Leave uncheck if you are unsure. Read the [Process Document](https://github.com/w3c/aria/wiki/ARIA-WG-Process-Document/_edit) or [Test Overview](https://github.com/w3c/aria/wiki/ARIA-Test-Overview) for more information.
 
 * [ ] Related Core AAM Issue/PR:
 * [ ] Related AccName Issue/PR:
@@ -54,10 +52,10 @@ if not applicable state N/A
 # Implementation tracking
 
 * [ ] validator tests
-* [ ] WPT tests: [LINK]()
+* [ ] WPT tests:
 * [ ] Browser implementations (link to issue or when done, link to commit):
-   * WebKit: [ISSUE]()
-   * Gecko: [ISSUE]()
-   * Blink: [ISSUE]()
+   * WebKit:
+   * Gecko:
+   * Blink:
 * [ ] Does this need AT implementations?
 ```
