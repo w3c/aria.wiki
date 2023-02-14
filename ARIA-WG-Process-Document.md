@@ -19,7 +19,8 @@
    - If the PR needs extra discussion by the whole working group, the "agenda" tag can be added.
 3. Requirements for merge:
    - A PR needs three approving PRs to be merged. The approving PRs can be made based on the text of the change, not on whether the checklist has been fulfilled.
-   - A PR also needs implementations and test to merge.
+   - A PR also needs at least one implementation before merging, and implementation commitment from other browsers.
+   - A PR also needs tests before merging.
 
 Note: The fact that a PR requires implementation to merge is new as of 2022. We understand this will cause the life of a PR to be long -- and that the original champion of the PR might need to hand off work to another working group member while the PR waits for implementations.
 
