@@ -9,17 +9,17 @@
 3. WG members can add the "agenda" tag to any issue they feel needs more discussion in order to reach consensus.
 4. After the issue is discussed in a meeting, a WG member should be assigned to summarize the conclusion of the discussion in the issue and open a PR with relevant changes.
 
-## The life of a PR
+## Pull Requests
 
-### Normative Changes
+Newly opened PRs are "triaged" at the next ARIA meeting. At triage, it is decide:
+- Who should review the PR
+- If the PR needs extra discussion by the whole working group, the "agenda" tag can be added.
 
-1. A PR that includes changes to the normative text of a specification should contains checklist (which is included in the PR template). The checklist is used for tracking all changes that need to happen else where (in CORE-AAM, browsers, in test suites, or the APG) in order for the change to be considered ready for publication.
-   - If the checklist is not already in the PR, you can copy it into the PR from below.
-2. Newly opened PRs are "triaged" at the next ARIA meeting. At triage, it is decide:
-   - Who should review the PR
-   - If the PR needs extra discussion by the whole working group, the "agenda" tag can be added.
+### Normative Changes 
 
-#### Requirements for merge:
+A "normative" change is change to the specification that is not editorial, that is, it will change the implementation of the ARIA in browsers (for example, adding a new attribute) OR it will change how ARIA can or should be used by web authors (for example, changing which attributes are allowed on a role).
+
+#### Requirements for merging a normative PR:
 1. **Consensus:** The change in the PR has been discussed in a working group and the general direction of the changes consensed on.
     - The discussion may have happened before the PR has been opened, in the linked issue.
 2. **Review:** Three approving reviews from working group members.
@@ -33,6 +33,9 @@
 Note: The fact that a PR requires implementation to merge is new as of 2022. We understand this will cause the life of a PR to be long -- and that the original champion of the PR might need to hand off work to another working group member while the PR waits for implementations.
 
 ### Editorial Changes
+
+An "editorial" change is a change that is not normative. Editorial changes are things like grammar fixes, improvements to a section for improve readability or clarity, re-organization, the introduction of terms, etc.
+
 1. A PR with only editorial changes MUST have "Editorial: " at the beginning of the PR's title.
 2. An editorial change PR needs at least two approving review to be merged, but another reviewer can be request if the change is complex.
 
