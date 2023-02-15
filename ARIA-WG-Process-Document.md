@@ -23,7 +23,7 @@ A "normative" change is change to the specification that is not editorial, that 
 1. **Consensus:** The change in the PR has been discussed in a working group and the general direction of the changes consensed on.
     - The discussion may have happened before the PR has been opened, in the linked issue.
 2. **Review:** Three approving reviews from working group members.
-    - The reviewers should be made based on the text of the change, not on whether the checklist has been fulfilled.
+    - The reviewers should be made based on the text and meaning of the change, not on whether the checklist has been fulfilled.
 3. **Tests:** If the change requires tests, tests should be add to the validators directory or WPT repo before merging. See [Aria Test Overview](https://github.com/w3c/aria/wiki).
 4. **APG:** If the change requires a change to the APG, and issue on the APG should be made describing the change after the PR has been approved.
 5. **Implementation:** If the change requires implementation changes, issues should be opened on the browser after the PR has been approved.
