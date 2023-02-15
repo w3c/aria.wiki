@@ -12,15 +12,23 @@
 ## The life of a PR
 
 ### Normative Changes
+
 1. A PR that includes changes to the normative text of a specification should contains checklist (which is included in the PR template). The checklist is used for tracking all changes that need to happen else where (in CORE-AAM, browsers, in test suites, or the APG) in order for the change to be considered ready for publication.
    - If the checklist is not already in the PR, you can copy it into the PR from below.
 2. Newly opened PRs are "triaged" at the next ARIA meeting. At triage, it is decide:
    - Who should review the PR
    - If the PR needs extra discussion by the whole working group, the "agenda" tag can be added.
-3. Requirements for merge:
-   - A PR needs three approving PRs to be merged. The approving PRs can be made based on the text of the change, not on whether the checklist has been fulfilled.
-   - A PR also needs at least one implementation before merging, and implementation commitment from other browsers.
-   - A PR also needs tests before merging.
+
+#### Requirements for merge:
+1. **Consensus:** The change in the PR has been discussed in a working group and the general direction of the changes consensed on.
+    - The discussion may have happened before the PR has been opened, in the linked issue.
+2. **Review:** Three approving reviews from working group members.
+    - The reviewers should be made based on the text of the change, not on whether the checklist has been fulfilled.
+3. **Tests:** If the change requires tests, tests should be add to the validators directory or WPT repo before merging. See [Aria Test Overview](https://github.com/w3c/aria/wiki).
+4. **APG:** If the change requires a change to the APG, and issue on the APG should be made describing the change after the PR has been approved.
+5. **Implementation:** If the change requires implementation changes, issues should be opened on the browser after the PR has been approved.
+   - At least one implementation is required for merge. Implementation or implementation commitment from two browsers is required for merge.
+6. **Related Spec Changes:** If the change requires changes to CORE-AAM, HTML-AAM or AccName, the PRs with dependent changes should be merged at the same time. All repositories have the same review and implementation requirements before merging.
 
 Note: The fact that a PR requires implementation to merge is new as of 2022. We understand this will cause the life of a PR to be long -- and that the original champion of the PR might need to hand off work to another working group member while the PR waits for implementations.
 
