@@ -20,12 +20,12 @@ Newly opened PRs are "triaged" at the next ARIA meeting. At triage, it is decide
 A "normative" change is change to the specification that is not editorial, that is, it will change the implementation of the ARIA in browsers (for example, adding a new attribute) OR it will change how ARIA can or should be used by web authors (for example, changing which attributes are allowed on a role).
 
 #### Requirements for merging a normative PR:
-1. **Consensus:** The change in the PR has been discussed in a working group and the general direction of the changes consensed on.
+1. **Consensus:** The change in the PR has been discussed in the working group and the general direction of the changes consensed on. TODO: update to before a PR has consensus, leave PR in draft.
     - The discussion may have happened before the PR has been opened, in the linked issue.
-2. **Review:** Three approving reviews from working group members.
+2. **Review:** Every PR needs at least two approving reviews from working group members, but depending on the complexity of the change, the ARIA working group may assign more optional reviewers.
     - The reviewers should be made based on the text and meaning of the change, not on whether the checklist has been fulfilled.
-3. **Tests:** If the change requires tests, tests should be add to the validators directory or WPT repo before merging. See [Aria Test Overview](https://github.com/w3c/aria/wiki).
-4. **APG:** If the change requires a change to the APG, and issue on the APG should be made describing the change after the PR has been approved.
+3. **Tests:** If the change is testable, tests should be add to the validators directory or WPT repo before merging. See [Aria Test Overview](https://github.com/w3c/aria/wiki). TODO: update to filing issues describing the test.
+4. **APG:** If the change requires a change to the APG, an issue on the APG should be made describing the change after the PR has been approved. TODO: add tag "aria-specification-dependency" when making change on APG. Decide early on when to make this issue because the authoring guidance might help inform the review process.
 5. **Implementation:** If the change requires implementation changes, issues should be opened on the browser after the PR has been approved.
    - At least one implementation is required for merge. Implementation or implementation commitment from two browsers is required for merge.
 6. **Related Spec Changes:** If the change requires changes to CORE-AAM, HTML-AAM or AccName, the PRs with dependent changes should be merged at the same time. All repositories have the same review and implementation requirements before merging.
