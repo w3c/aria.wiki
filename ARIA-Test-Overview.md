@@ -1,8 +1,8 @@
 # Kinds of ARIA tests
 
-## "author Must" / Validator Tests
+## "author MUST" / Validator Tests
 
-Validator tests are written for "author MUST" statements. An "author MUST" statement is testable if an HTML validator (such as [AXE](https://www.deque.com/axe/) or [validator.nu](https://validator.nu/) can test whether a given piece of HTML conforms to the specification. Not all "author must" statements are testable. For example, the following statement is testable:
+Validator tests are written for "author MUST" or "author MUST NOT" statements. An "author MUST" statement is testable if an HTML validator (such as [AXE](https://www.deque.com/axe/) or [validator.nu](https://validator.nu/) can test whether a given piece of HTML conforms to the specification. Not all "author must" statements are testable. For example, the following statement is testable:
 
 > In order for elements with a role of img to be perceivable, authors MUST provide a label using the aria-label or aria-labelledby attribute.
 
@@ -12,9 +12,9 @@ But the following statement is not testable, because managing focus is dynamic a
 
 The validator tests belong in the [validator-test directory](https://github.com/w3c/aria/tree/main/validator-tests). When adding or updating a test, also supply the test results required in the [README](https://github.com/w3c/aria/tree/main/validator-tests/README.md).
 
-## "user agent Must"
+## "user agent MUST"
 
-Ideally, we should have a test suite to test all "user agent Must" statements, but we do not have the tooling to write all these tests.
+Ideally, we should have a test suite to test all "user agent MUST" statements, but we do not have the tooling to write all these tests.
 
 If our change adds or changes a "user agent must" or "user agent must not" statement, please add a issue describing the test one the PR is ready for merge.
 
