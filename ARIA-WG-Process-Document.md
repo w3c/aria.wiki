@@ -24,12 +24,11 @@ A "normative" change is change to the specification that is not editorial, that 
     - If a PR has been opened for an issue that has not been discussed, or if the PR has been open to explore an option that the ARIA WG has not yet come to consensus on, the PR should be left in the draft state.
     - During the course of review of the PR, the consensus of the ARIA WG might change. This can happen in any ARIA WG meeting.
 2. **Review:** Every PR needs at least two approving reviews from ARIA WG members, but depending on the complexity of the change, the ARIA WG may assign additional reviewers.
-    - PR owners may recommend appropriate reviewers.
-    - Any working group member can add themselves as a reviewer.
-    - Any one from the general public is allowed to review PRs, but their review will not be considered part of the consensus calculation.
     - The reviewers should be made based on the text and meaning of the change, not on whether the checklist has been fulfilled.
-3. **Tests:** If the change is testable, tests should be add to the validators directory or WPT repo before merging. See [Aria Test Overview](https://github.com/w3c/aria/wiki). TODO: update to filing issues describing the test.
-4. **APG:** If the change requires a change to the APG, an issue on the APG should be made describing the change after the PR has been approved. TODO: add tag "aria-specification-dependency" when making change on APG. Decide early on when to make this issue because the authoring guidance might help inform the review process.
+    - Any working group member can add themselves as a reviewer.
+    - Any one from the general public is allowed to review PRs in order to inform the ARIA WG of approval or concerns.
+3. **Tests:** If the change is testable, tests should be add to the validators directory or WPT repo before merging, or, if the PR owner does not have the expertise to write tests, issues should be file in the ARIA repository as a follow up. See [Aria Test Overview](https://github.com/w3c/aria/wiki).
+4. **APG:** If the change requires a change to the [APG](https://github.com/w3c/aria-practices), an issue on the APG should be made describing the change.
 5. **Implementation:** If the change requires implementation changes, issues should be opened on the browser after the PR has been approved.
    - At least one implementation is required for merge. Implementation or implementation commitment from two browsers is required for merge.
 6. **Related Spec Changes:** If the change requires changes to CORE-AAM, HTML-AAM or AccName, the PRs with dependent changes should be merged at the same time. All repositories have the same review and implementation requirements before merging.
