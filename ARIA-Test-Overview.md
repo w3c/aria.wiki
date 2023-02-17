@@ -1,6 +1,6 @@
 # Kinds of ARIA tests
 
-## "Author Must" / Validator Tests
+## "author Must" / Validator Tests
 
 Validator tests are written for "author MUST" statements. An "author MUST" statement is testable if an HTML validator (such as [AXE](https://www.deque.com/axe/) or [validator.nu](https://validator.nu/) can test whether a given piece of HTML conforms to the specification. Not all "author must" statements are testable. For example, the following statement is testable:
 
@@ -18,7 +18,7 @@ Ideally, we should have a test suite to test all "user agent Must" statements, b
 
 If our change adds or changes a "user agent must" or "user agent must not" statement, please add a issue describing the test one the PR is ready for merge.
 
-## CORE-AAM Tests
+## CORE-AAM Tests / WPT Tests
 
 The tests are located in [WPT's core-aam folder](https://github.com/web-platform-tests/wpt/tree/master/core-aam). They are "manual" tests in that you have to use a tool outside of the web browser and WPT test suite to inspect the accessibility API. For now, Valerie will maintain these CORE-AAM tests and no one else needs to write them.
 
