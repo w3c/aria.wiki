@@ -27,7 +27,7 @@ A "normative" change is change to the specification that is not editorial, that 
     - The reviewers should be made based on the text and meaning of the change, not on whether the checklist has been fulfilled.
     - Any working group member can add themselves as a reviewer.
     - Any one from the general public is allowed to review PRs in order to inform the ARIA WG of approval or concerns.
-3. **Tests:** If the change is testable, tests should be add to the validators directory or WPT repo before merging, or, if the PR owner does not have the expertise to write tests, issues should be file in the ARIA repository as a follow up. See [Aria Test Overview](https://github.com/w3c/aria/wiki).
+3. **Tests:** If the change is testable, tests should be add to the validators directory or WPT repo before merging, or, if the PR owner does not have the expertise to write tests, issues should be file in the ARIA repository as a follow up. See [Aria Test Overview](https://github.com/w3c/aria/wiki/ARIA-Test-Overview).
 4. **APG:** If the change requires a change to the [APG](https://github.com/w3c/aria-practices), an issue on the APG should be made describing the change.
 5. **Implementation:** If the change requires implementation changes, issues should be opened on the browser after the PR has been approved.
    - At least one implementation is required for merge. Implementation or implementation commitment from two browsers is required for merge.
