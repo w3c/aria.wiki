@@ -16,12 +16,12 @@ https://www.w3.org/2017/08/telecon-info_apg
 [ARIA Test Overview](https://github.com/w3c/aria/wiki/ARIA-Test-Overview)
 
 ## Face to Face meetings
-### 2022
+### 2023
 * May 3-4, Seattle, [Details](https://github.com/w3c/aria/wiki/Spring-2023-F2F)
-### 2021
-* Tentative: Fall @TPAC, Vancouver
+### 2022
+* Fall @TPAC, Vancouver
 ### 2020
-* May 5-May 7 - Virtual F2F - cancelled
+* May 5-May 7 - Dublin, Ireland F2F - cancelled
 * Oct 26-30 (2 days) TPAC in Vancouver, Canada - cancelled
 ### 2019
 * April 20-May 2 San Francisco, CA USA - hosted by Level Access
