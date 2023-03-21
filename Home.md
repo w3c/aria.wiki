@@ -17,7 +17,7 @@ https://www.w3.org/2017/08/telecon-info_apg
 
 ## Face to Face meetings
 ### 2022
-* May 3-4, Seattle, (Details)[https://github.com/w3c/aria/wiki/Spring-2023-F2F]
+* May 3-4, Seattle, [Details](https://github.com/w3c/aria/wiki/Spring-2023-F2F)
 ### 2021
 * Tentative: Fall @TPAC, Vancouver
 ### 2020
