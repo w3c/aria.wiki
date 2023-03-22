@@ -8,7 +8,7 @@ Agenda:
 * [Candidate topics](https://github.com/w3c/aria/labels/F2FCandidate)
 
 Close Hotels:
-* [Staybridge Suites Seattle](https://www.ihg.com/staybridge/hotels/us/en/seattle/seasb/hoteldetail)
+* [Staybridge Suites Seattle - Freemont](https://www.ihg.com/staybridge/hotels/us/en/seattle/seasb/hoteldetail)
    * one half mile from venue
 
 Meals:
