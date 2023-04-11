@@ -1,18 +1,44 @@
 [Registration Form and Accessibility Requests](https://www.w3.org/2002/09/wbs/83726/2023ARIAf2f/)
 
-Details:
+## Details:
 * Date: 2023-05-03/2023-05-04
 * Meeting times: start 9am - 5pm with break for lunch 12-1. 
 * I will be at the office from 8am - room is on the 3rd floor and I will need to escort people to the room.
 * Location: Petrale Sole Room, [Adobe Office, 801 N 34th St, Seattle, WA 98103](https://www.google.com/maps/place/Adobe+Seattle/@47.648312,-122.3488709,19z/data=!4m15!1m8!3m7!1s0x54901506bc3aa79f:0xb21dadb703ffd024!2s801+N+34th+St,+Seattle,+WA+98103!3b1!8m2!3d47.648253!4d-122.3491386!16s%2Fg%2F11bw4lv8kq!3m5!1s0x54901506ba72d6e5:0xf693cdc0af40611e!8m2!3d47.6483332!4d-122.3479291!16s%2Fg%2F1vvr5xw7)
 
-Agenda:
-* [Candidate topics](https://github.com/w3c/aria/labels/F2FCandidate)
+## Agenda:
 
-Close Hotels:
+You can only get into the build between 8:30 and 9am, if you arrive after 9 you will be disrupting the meeting (as James will have to leave the meeting to fetch you).
+
+[Candidate topics](https://github.com/w3c/aria/labels/F2FCandidate)
+
+### Wednesday 3 April 2023
+| Time Block | Topic | Agenda Setter |
+|------------|-------|---------------|
+| 9:00 - 10:15 | ARIA Prioritization | Valerie Young
+| 10:15 - 10:30 | Break | |
+| 10:30 - 11:45 | Introduction/Overview of Automated Testing #1879 | James Craig |
+| 11:45 - 13:00 | Lunch | |
+| 13:00 - 14:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | |
+| 14:30 - 15:00 | Break | |
+| 15:00 - 16:30 | Live Regions #1883 ||
+
+### Thursday 4 April 2023
+| Time Block | Topic | Agenda Setter |
+|------------|-------|---------------|
+| 9:00 - 10:15 | Discussion on ARIA Relational Terms | Valerie Young
+| 10:15 - 10:30 | Break | |
+| 10:30 - 11:45 | | |
+| 11:45 - 13:00 | Lunch | |
+| 13:00 - 13:45 | Need a decision on computedrole, #1887, #529 | James Craig |
+| 13:45 - 14:30 | Test Writing! | James Craig |
+| 14:30 - 15:00 | Break | |
+| 15:00 - 16:30 | ||
+
+## Close Hotels:
 * [Staybridge Suites Seattle - Fremont](https://www.ihg.com/staybridge/hotels/us/en/seattle/seasb/hoteldetail)
    * one half mile from venue
 
-Meals:
+## Meals:
 * We will have lunch in the Cafe on site.
 * If anyone wants to sponsor dinner Wednesday evening, reach out!
