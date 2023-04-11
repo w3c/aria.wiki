@@ -17,23 +17,23 @@ You can only get into the build between 8:30 and 9am, if you arrive after 9 you 
 |------------|-------|---------------|
 | 9:00 - 10:15 | ARIA Prioritization | Valerie Young
 | 10:15 - 10:30 | Break | |
-| 10:30 - 11:45 | Introduction/Overview of Automated Testing #1879 | James Craig |
+| 10:30 - 11:45 | [Introduction/Overview of Automated Testing](https://github.com/w3c/aria/issues/1879) | James Craig |
 | 11:45 - 13:00 | Lunch | |
-| 13:00 - 14:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | |
+| 13:00 - 14:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | Aaron Leventhal |
 | 14:30 - 15:00 | Break | |
-| 15:00 - 16:30 | Live Regions #1883 ||
+| 15:00 - 16:30 | [Live Regions](https://github.com/w3c/aria/issues/1883) ||
 
 ### Thursday 4 April 2023
 | Time Block | Topic | Agenda Setter |
 |------------|-------|---------------|
 | 9:00 - 10:15 | Discussion on ARIA Relational Terms | Valerie Young
 | 10:15 - 10:30 | Break | |
-| 10:30 - 11:45 | | |
+| 10:30 - 11:45 | TBD | |
 | 11:45 - 13:00 | Lunch | |
-| 13:00 - 13:45 | Need a decision on computedrole, #1887, #529 | James Craig |
-| 13:45 - 14:30 | Test Writing! | James Craig |
+| 13:00 - 13:45 | [Host Language Computed Role](https://github.com/w3c/aria/issues/529), [Extension Spec Computed Role](https://github.com/w3c/aria/issues/1887) | James Craig |
+| 13:45 - 14:30 | [Test Writing!](https://github.com/w3c/aria/issues/1879) | James Craig |
 | 14:30 - 15:00 | Break | |
-| 15:00 - 16:30 | ||
+| 15:00 - 16:30 | TBD | |
 
 ## Close Hotels:
 * [Staybridge Suites Seattle - Fremont](https://www.ihg.com/staybridge/hotels/us/en/seattle/seasb/hoteldetail)
