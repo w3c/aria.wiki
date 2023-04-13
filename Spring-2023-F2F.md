@@ -23,6 +23,8 @@ You can only get into the build between 8:30 and 9am, if you arrive after 9 you 
 | 14:30 - 15:00 | Break | |
 | 15:00 - 16:30 | [Live Regions](https://github.com/w3c/aria/issues/1883) ||
 
+Remote attendance:
+
 ### Thursday 4 April 2023
 | Time Block | Topic | Agenda Setter |
 |------------|-------|---------------|
@@ -34,6 +36,8 @@ You can only get into the build between 8:30 and 9am, if you arrive after 9 you 
 | 13:45 - 14:30 | [Test Writing!](https://github.com/w3c/aria/issues/1879) | James Craig |
 | 14:30 - 15:00 | Break | |
 | 15:00 - 16:30 | TBD | |
+
+Remote attendance:
 
 ## Close Hotels:
 * [Staybridge Suites Seattle - Fremont](https://www.ihg.com/staybridge/hotels/us/en/seattle/seasb/hoteldetail)
