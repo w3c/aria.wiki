@@ -12,7 +12,7 @@ You can only get into the build between 8:30 and 9am, if you arrive after 9 you 
 
 [Candidate topics](https://github.com/w3c/aria/labels/F2FCandidate)
 
-### Wednesday 3 April 2023
+### Wednesday 3 May 2023
 | Time Block | Topic | Agenda Setter |
 |------------|-------|---------------|
 | 9:00 - 10:15 | [What do you want to work on in ARIA this year?](https://github.com/w3c/aria/issues/1884) | Valerie Young
@@ -25,7 +25,7 @@ You can only get into the build between 8:30 and 9am, if you arrive after 9 you 
 
 Remote attendance:
 
-### Thursday 4 April 2023
+### Thursday 4 May 2023
 | Time Block | Topic | Agenda Setter |
 |------------|-------|---------------|
 | 9:00 - 10:15 | [Discussion on ARIA Relational Terms](https://github.com/w3c/aria/issues/1914) | Valerie Young
