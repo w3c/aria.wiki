@@ -9,11 +9,10 @@ https://www.w3.org/2017/08/telecon-info_apg
 
 ## Documentation
 
-[Onboarding for new members](https://github.com/w3c/aria/blob/main/documentation/onboarding.md)
-
-[ARIA WG Process Document](https://github.com/w3c/aria/blob/main/documentation/process.md)
-
-[ARIA Test Overview](https://github.com/w3c/aria/blob/main/documentation/tests.md)
+Please see the project [README.md](https://github.com/w3c/aria/blob/main/README.md) and the following files in the `/document` folder:
+* [Onboarding for new members](https://github.com/w3c/aria/blob/main/documentation/onboarding.md)
+* [ARIA WG Process Document](https://github.com/w3c/aria/blob/main/documentation/process.md)
+* [ARIA Test Overview](https://github.com/w3c/aria/blob/main/documentation/tests.md)
 
 ## Face to Face meetings
 ### 2023
