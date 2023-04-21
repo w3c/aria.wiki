@@ -47,4 +47,4 @@ Remote attendance:
 
 ## Meals:
 * We will have lunch in the Cafe on site.
-* If anyone wants to sponsor dinner Wednesday evening, reach out!
+* Group dinner at Ivar's Salmon House on Wed evening. Not Sponsored so pay your own check. https://www.ivars.com/salmon-house - 401 NE Northlake Way
