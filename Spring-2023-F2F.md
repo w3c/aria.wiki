@@ -19,20 +19,20 @@ You can only get into the build between 8:30 and 9am, if you arrive after 9 you 
 | 10:15 - 10:30 | Break | | |
 | 10:30 - 11:45 | [Introduction/Overview of Automated Testing](https://github.com/w3c/aria/issues/1879) | James Craig | |
 | 11:45 - 13:00 | Lunch | | |
-| 13:00 - 14:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | Aaron Leventhal | |
+| 13:00 - 14:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | Sarah Higley | |
 | 14:30 - 15:00 | Break | | |
-| 15:00 - 15:45 | [Host Language Computed Role](https://github.com/w3c/aria/issues/529), [Extension Spec Computed Role](https://github.com/w3c/aria/issues/1887) | James Craig | |
-| 15:45 - 16:30 | [Test Writing!](https://github.com/w3c/aria/issues/1879) | James Craig | |
-
+| 15:00 - 16:30 | [Live Regions](https://github.com/w3c/aria/issues/1883) | Doug Geoffray | |
 
 Remote attendance:
+Jamie Teh from 1pm+
 
 ### Thursday 4 May 2023
 | Time Block | Topic | Agenda Setter | Other |
 |------------|-------|---------------|-------|
-| 9:00 - 10:15 | [Discussion on ARIA Relational Terms](https://github.com/w3c/aria/issues/1914) | Valerie Young | |
+| 9:00 - 9:45 | [Discussion on ARIA Relational Terms](https://github.com/w3c/aria/issues/1914) | Valerie Young | |
+| 9:45 - 10:15 | [Host Language Computed Role](https://github.com/w3c/aria/issues/529), [Extension Spec Computed Role](https://github.com/w3c/aria/issues/1887) | James Craig | |
 | 10:15 - 10:30 | Break | | |
-| 10:30 - 11:45 | [Live Regions](https://github.com/w3c/aria/issues/1883) | Doug Geoffray | |
+| 10:30 - 11:45 | [Test Writing!](https://github.com/w3c/aria/issues/1879) | James Craig | |
 | 11:45 - 13:00 | Lunch | | |
 | 13:00 - 14:00 | AOM Sync Up | Nolan Lawson | Do not move - Nolan arriving at 1pm|
 | 14:00 - 14:30 | TBD | | |
@@ -40,6 +40,7 @@ Remote attendance:
 | 15:00 - 16:30 | [The relationship between ARIA and ATs](https://github.com/w3c/aria/issues/1921) | | |
 
 Remote attendance:
+Jamie Teh from 1pm+
 
 ## Close Hotels:
 * [Staybridge Suites Seattle - Fremont](https://www.ihg.com/staybridge/hotels/us/en/seattle/seasb/hoteldetail)
