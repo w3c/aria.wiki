@@ -20,9 +20,9 @@ You can only get into the build between 8:30 and 9am, if you arrive after 9 you 
 | 10:15 - 10:30 | Break | | |
 | 10:30 - 11:45 | [Introduction/Overview of Automated Testing](https://github.com/w3c/aria/issues/1879) | James Craig | |
 | 11:45 - 13:00 | Lunch | | |
-| 13:00 - 14:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | Sarah Higley | |
+| 13:00 - 14:30 | [Live Regions](https://github.com/w3c/aria/issues/1883) | Doug Geoffray | Don't move - for Scott |
 | 14:30 - 15:00 | Break | | |
-| 15:00 - 16:30 | [Live Regions](https://github.com/w3c/aria/issues/1883) | Doug Geoffray | |
+| 15:00 - 16:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | Sarah Higley | |
 
 Remote attendance:
 Jamie Teh from 1pm+
