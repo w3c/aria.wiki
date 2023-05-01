@@ -9,7 +9,7 @@
 
 ## Agenda:
 
-You can only get into the build between 8:30 and 9am, if you arrive after 9 you will be disrupting the meeting (as James will have to leave the meeting to fetch you).
+Arrive no later than 8:45, if you arrive after 9 you will be disrupting the meeting (as James will have to leave the meeting to fetch you).
 
 [Candidate topics](https://github.com/w3c/aria/labels/F2FCandidate)
 
