@@ -36,7 +36,7 @@ Jamie Teh from 1pm+
 | 10:30 - 11:45 | [Test Writing!](https://github.com/w3c/aria/issues/1879) | James Craig | |
 | 11:45 - 13:00 | Lunch | | |
 | 13:00 - 14:00 | AOM Sync Up, including [ComputeAccessibleNode](https://github.com/WICG/aom/issues/197) | Nolan Lawson | Do not move - Nolan arriving at 1pm|
-| 14:00 - 14:30 | Virtualization | | |
+| 14:00 - 14:30 | Virtualization - please read [explainer](https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Accessibility/VirtualContent/explainer.md) for background | | |
 | 14:30 - 15:00 | Break | | |
 | 15:00 - 16:30 | [The relationship between ARIA and ATs](https://github.com/w3c/aria/issues/1921) | James Nurthen | |
 
