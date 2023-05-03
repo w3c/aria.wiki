@@ -49,4 +49,4 @@ Jamie Teh from 1pm+
 
 ## Meals:
 * We will have lunch in the Cafe on site.
-* Group dinner at Ivar's Salmon House on Wed evening. Not Sponsored so pay your own check. https://www.ivars.com/salmon-house - 401 NE Northlake Way
+* Group dinner at Ivar's Salmon House at 6:45 Wed evening. Not Sponsored so pay your own check. https://www.ivars.com/salmon-house - 401 NE Northlake Way
