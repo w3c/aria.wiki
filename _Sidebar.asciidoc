@@ -1,8 +1,3 @@
-# 1.2 Progress Tracker
-
-* https://github.com/w3c/aria/wiki/Plans-regarding-role-parity[Role Parity]
-* https://github.com/w3c/aria/wiki/1.2-Non-editorial-features-and-other-changes[Other non-editorial features/changes]
-
 # 1.3 Planning
 * https://github.com/w3c/aria/wiki/1.3-Planning[1.3 Plans]
 * https://github.com/w3c/aria/wiki/non-parity-1.3-features[Other features]
