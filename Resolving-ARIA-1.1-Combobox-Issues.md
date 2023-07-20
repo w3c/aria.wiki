@@ -13,7 +13,6 @@ The ARIA 1.1 combobox has 3 primary parts:
 
 Many comboboxes also have a down arrow icon or button that serves as a control for display of the popup for mouse and touch users. That button is not part of the definition of the combobox. If it is inside the container, the authoring practices advise excluding it from the page tab sequence.
 
-
 Combobox example from ARIA 1.1:
 
 ```
@@ -26,7 +25,7 @@ Combobox example from ARIA 1.1:
 </ul>
 ```
 
-You can view an [example of an ARIA 1.1 combobox here](http://w3c.github.io/aria-practices/examples/combobox/aria1.1pattern/listbox-combo.html).
+You can view an [example of an ARIA 1.1 combobox here](https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/examples/combobox/aria1.1pattern/listbox-combo.html).
 
 ## ARIA 1.0 Combobox Problem
 
@@ -44,7 +43,7 @@ ARIA 1.0 specifies two parts for the combobox -- the input and the popup. ARIA 1
 </ul>
 ```
 
-You can view an [example of the ARIA 1.0 combobox here](http://w3c.github.io/aria-practices/examples/combobox/aria1.0pattern/combobox-autocomplete-list.html).
+You can view an [example of the ARIA 1.0 combobox here](https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/examples/combobox/aria1.0pattern/combobox-autocomplete-both.html).
 
 Because the input-popup relationship is specified with `aria-owns` in an ARIA 1.0 combobox, in accessibility trees, the popup is a child of the input. In other words, The accessibility tree for an ARIA 1.0 combobox has a textbox with a listbox inside of it. While the role of the textbox is `combobox`, it still functions as a textbox where users can edit text. In a sense, an ARIA 1.0 combobox input is also a container.
 
