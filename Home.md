@@ -16,6 +16,7 @@ Please see the project [README.md](https://github.com/w3c/aria/blob/main/README.
 
 ## Face to Face meetings
 ### 2023
+* September 11, 12, 14, Seville Spain [Details]()
 * May 3-4, Seattle, [Details](https://github.com/w3c/aria/wiki/Spring-2023-F2F)
 ### 2022
 * Fall @TPAC, Vancouver
