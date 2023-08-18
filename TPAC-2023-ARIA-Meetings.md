@@ -6,7 +6,9 @@
 
 [Candidate topics](https://github.com/w3c/aria/labels/F2FCandidate)
 
-### Wednesday 3 May 2023
+The timezone of these meetings will be UTC+2.
+
+### Monday September 11
 | Time Block | Topic | Agenda Setter | Other |
 |------------|-------|---------------|-------|
 | 9:00 - 10:15 | [What do you want to work on in ARIA this year?](https://github.com/w3c/aria/issues/1884) | Valerie Young | |
@@ -20,7 +22,7 @@
 Remote attendance:
 
 
-### Thursday 4 May 2023
+### Tuesday September 12
 | Time Block | Topic | Agenda Setter | Other |
 |------------|-------|---------------|-------|
 | 9:00 - 9:45 | [Discussion on ARIA Relational Terms](https://github.com/w3c/aria/issues/1914) | Valerie Young | |
@@ -31,7 +33,8 @@ Remote attendance:
 | 13:00 - 14:00 | AOM Sync Up, including [ComputeAccessibleNode](https://github.com/WICG/aom/issues/197) | Nolan Lawson | Do not move - Nolan arriving at 1pm|
 | 14:00 - 14:30 | Virtualization - please read [explainer](https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Accessibility/VirtualContent/explainer.md) for background | | |
 | 14:30 - 15:00 | Break | | |
-| 15:00 - 16:30 | [The relationship between ARIA and ATs](https://github.com/w3c/aria/issues/1921) | James Nurthen | |
+#############
+| 17:30 - 18:30 | [Notification Proposal](https://github.com/w3c/aria/discussions/1958) |  | Joint Meeting with APA |
 
 Remote attendance:
 
