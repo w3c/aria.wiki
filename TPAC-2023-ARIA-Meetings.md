@@ -8,34 +8,51 @@
 
 The timezone of these meetings will be UTC+2.
 
-### Monday September 11
-| Time Block | Topic | Agenda Setter | Other |
-|------------|-------|---------------|-------|
-| 9:00 - 10:15 | [What do you want to work on in ARIA this year?](https://github.com/w3c/aria/issues/1884) | Valerie Young | |
-| 10:15 - 10:30 | Break | | |
-| 10:30 - 11:45 | [Introduction/Overview of Automated Testing](https://github.com/w3c/aria/issues/1879) | James Craig | |
-| 11:45 - 13:00 | Lunch | | |
-| 13:00 - 14:30 | [Live Regions](https://github.com/w3c/aria/issues/1883) | Doug Geoffray | Don't move - for Scott |
-| 14:30 - 15:00 | Break | | |
-| 15:00 - 16:30 | [How to Progress Secondary Actions](https://github.com/w3c/aria/issues/1440#issuecomment-1424665168) | Sarah Higley | |
+Times:
+* Registration opens at 09:00
+* Coffee available from 09:00 to 09:30
+* Breaks (drinks and snacks) will be available from 11:00 to 11:30 and from 16:30 to 17:00
+* Lunch will be available from 13:00 to 14:30
+
+### Monday September 11, 9:30-18:30
+
+| Time Block | Length | Topic | Agenda Setter | Other |
+|------------|--------|-------|---------------|-------|
+|  9:30 - 10:15 | 45 min | |  | |
+| 10:15 - 11:00 | 45 min | |  | |
+| 11:00 - 11:30 | 30 min| BREAK |  | |
+| 11:30 - 12:15 | 45 min| |  | |
+| 12:15 - 13:00 | 45 min| |  | |
+| 13:00 - 14:30 | 90 min | LUNCH |  | |
+| 14:30 - 15:30 | 60 min | |  | |
+| 15:30 - 16:30 | 60 min | |  | |
+| 16:30 - 17:00 | 40 min | BREAK |  | |
+| 17:00 - 17:45 | 45 min | |  | |
+| 17:45 - 18:30 | 45 min | |  | |
 
 Remote attendance:
 
 
-### Tuesday September 12
-| Time Block | Topic | Agenda Setter | Other |
-|------------|-------|---------------|-------|
-| 9:00 - 9:45 | [Discussion on ARIA Relational Terms](https://github.com/w3c/aria/issues/1914) | Valerie Young | |
-| 9:45 - 10:15 | [Host Language Computed Role](https://github.com/w3c/aria/issues/529), [Extension Spec Computed Role](https://github.com/w3c/aria/issues/1887) | James Craig | |
-| 10:15 - 10:30 | Break | | |
-| 10:30 - 11:45 | [Test Writing!](https://github.com/w3c/aria/issues/1879) | James Craig | |
-| 11:45 - 13:00 | Lunch | | |
-| 13:00 - 14:00 | AOM Sync Up, including [ComputeAccessibleNode](https://github.com/WICG/aom/issues/197) | Nolan Lawson | Do not move - Nolan arriving at 1pm|
-| 14:00 - 14:30 | Virtualization - please read [explainer](https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Accessibility/VirtualContent/explainer.md) for background | | |
-| 14:30 - 15:00 | Break | | |
-#############
-| 17:30 - 18:30 | [Notification Proposal](https://github.com/w3c/aria/discussions/1958) |  | Joint Meeting with APA |
+### Tuesday September 12, 9:30-13:00, 17:30-18:30
+
+| Time Block | Length | Topic | Agenda Setter | Other |
+|------------|--------|-------|---------------|-------|
+|  9:30 - 10:15 | 45 min | |  | |
+| 10:15 - 11:00 | 45 min | |  | |
+| 11:00 - 11:30 | 30 min| BREAK |  | |
+| 11:30 - 12:15 | 45 min| |  | |
+| 12:15 - 13:00 | 45 min| |  | |
+| 13:00 - 14:30 | 90 min | LUNCH |  | |
+| 14:30 - 17:30 | | NO MEETINGS | | |
+| 17:30 - 18:30 | 60 min | [Notification Proposal](https://github.com/w3c/aria/discussions/1958) |  | Joint Meeting with APA |
 
 Remote attendance:
 
+### Friday September 15, 9:30-11:00
 
+| Time Block | Length | Topic | Agenda Setter | Other |
+|------------|--------|-------|---------------|-------|
+|  9:30 - 10:15 | 45 min | |  | |
+| 10:15 - 11:00 | 45 min | |  | |
+
+Remote attendance:
