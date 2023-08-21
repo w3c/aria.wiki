@@ -18,7 +18,7 @@ Times:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | Introductions |  | |
+|  9:30 - 10:15 | 45 min | Introductions and Process Reflections | Valerie Young | |
 | 10:15 - 11:00 | 45 min | |  | |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 12:15 | 45 min | [Explain how values are obtained](https://github.com/w3c/accname/issues/184) | Melanie Sumner | |
