@@ -18,17 +18,16 @@ Times:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | |  | |
+|  9:30 - 10:15 | 45 min | Introductions |  | |
 | 10:15 - 11:00 | 45 min | |  | |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
-| 11:30 - 12:15 | 45 min| |  | |
-| 12:15 - 13:00 | 45 min| |  | |
+| 11:30 - 12:15 | 45 min | [Explain how values are obtained](https://github.com/w3c/accname/issues/184) | Melanie Sumner | |
+| 12:15 - 13:00 | 45 min|  |  | |
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
-| 14:30 - 15:30 | 60 min |  [Proposal for "dashboard" and "tile" roles](https://github.com/w3c/aria/issues/1994) | Mario  | |
-| 15:30 - 16:30 | 60 min | |  | |
+| 14:30 - 15:30 | 60 min | [Proposal for "dashboard" and "tile" roles](https://github.com/w3c/aria/issues/1994) | Mario  | |
+| 15:30 - 16:30 | 60 min | [Rethink how "hidden" is aria-hidden content?](https://github.com/w3c/aria/issues/1951) | Aaron? | |
 | 16:30 - 17:00 | 30 min | BREAK |  | |
-| 17:00 - 17:45 | 45 min | |  | |
-| 17:45 - 18:30 | 45 min | |  | |
+| 17:00 - 18:30 | 90 min | [Virtualize content](https://github.com/w3c/aria/issues/1963) | ?? | |
 
 Remote attendance:
 
@@ -37,14 +36,13 @@ Remote attendance:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | |  | |
+|  9:30 - 10:15 | 45 min | [Windows/Mac differences in presentation of some HTML-AAM implicit roles #467](https://github.com/w3c/html-aam/issues/467) | James Craig | |
 | 10:15 - 11:00 | 45 min | |  | |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
-| 11:30 - 12:15 | 45 min| |  | |
-| 12:15 - 13:00 | 45 min| |  | |
+| 11:30 - 13:00 | 90 min| [1.4 Prioritization](https://github.com/w3c/aria/issues/1884) | Valerie Young | |
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
 | 14:30 - 17:30 | | NO MEETINGS | | |
-| 17:30 - 18:30 | 60 min | [Notification Proposal](https://github.com/w3c/aria/discussions/1958) |  | Joint Meeting with APA |
+| 17:30 - 18:30 | 60 min | [Notification Proposal](https://github.com/w3c/aria/discussions/1958) |  | Joint Meeting with APA, in APA room |
 
 Remote attendance:
 
@@ -56,6 +54,10 @@ Remote attendance:
 | 10:15 - 11:00 | 45 min | |  | |
 
 To plan with other working groups:
-* [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) with ACT, meeting Thursday and Friday
+* [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) with ACT, meeting Thursday and Friday
 
 Remote attendance:
+
+### Unsure whether to schedule
+* [The relationship between ARIA and ATs](https://github.com/w3c/aria/issues/1921)
+* [ARIA Data Visualisation module](https://github.com/w3c/aria/issues/991)
