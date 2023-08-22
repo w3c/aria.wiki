@@ -46,6 +46,15 @@ Remote attendance:
 
 Remote attendance:
 
+
+### Thursday September 14
+
+| Time Block | Length | Topic | Agenda Setter | Other |
+|------------|--------|-------|---------------|-------|
+| 12:15 - 13:00 | 45 min | [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) | ?? | ACT Meeting Room |
+
+Remote attendance:
+
 ### Friday September 15, 9:30-11:00
 
 | Time Block | Length | Topic | Agenda Setter | Other |
