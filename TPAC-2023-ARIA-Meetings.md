@@ -24,7 +24,7 @@ Times:
 | 11:30 - 12:15 | 45 min | [Explain how values are obtained](https://github.com/w3c/accname/issues/184) | Melanie Sumner | |
 | 12:15 - 13:00 | 45 min|  |  | |
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
-| 14:30 - 15:30 | 60 min | [Proposal for "dashboard" and "tile" roles](https://github.com/w3c/aria/issues/1994) [Discourage use of grid role for layout purposes](https://github.com/w3c/aria/issues/2000) | Mario  | |
+| 14:30 - 15:30 | 60 min | [Proposal for "dashboard" and "tile" roles](https://github.com/w3c/aria/issues/1994), [Discourage use of grid role for layout purposes](https://github.com/w3c/aria/issues/2000) | Mario  | |
 | 15:30 - 16:30 | 60 min | [Rethink how "hidden" is aria-hidden content?](https://github.com/w3c/aria/issues/1951) | Aaron? | |
 | 16:30 - 17:00 | 30 min | BREAK |  | |
 | 17:00 - 18:30 | 90 min | [Virtualize content](https://github.com/w3c/aria/issues/1963) | ?? | |
