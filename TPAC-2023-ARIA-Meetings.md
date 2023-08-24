@@ -28,7 +28,7 @@ Times:
 | 15:30 - 16:30 | 60 min | [Rethink how "hidden" is aria-hidden content?](https://github.com/w3c/aria/issues/1951) | Aaron/James N | |
 | 16:30 - 17:00 | 30 min | BREAK |  | |
 | 17:00 - 17:45 | 45 min | [Definitive tooltip design pattern](https://github.com/w3c/aria/issues/2002) | Juanita George and Sarah Higley?? | |
-| 17:45 - 18:30 | 45 min | Notification API | Doug | |
+| 17:45 - 18:30 | 45 min | Notification API, how to move forward | Doug, Aaron | |
 
 Remote attendance:
 
