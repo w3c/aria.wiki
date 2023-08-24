@@ -27,7 +27,7 @@ Times:
 | 14:30 - 15:30 | 60 min | [Proposal for "dashboard" and "tile" roles](https://github.com/w3c/aria/issues/1994), [Discourage use of grid role for layout purposes](https://github.com/w3c/aria/issues/2000) | Mario  | |
 | 15:30 - 16:30 | 60 min | [Rethink how "hidden" is aria-hidden content?](https://github.com/w3c/aria/issues/1951) | Aaron, James N with input from Scott | |
 | 16:30 - 17:00 | 30 min | BREAK |  | |
-| 17:00 - 17:45 | 45 min | [Definitive tooltip design pattern](https://github.com/w3c/aria/issues/2002) | Juanita George and Sarah Higley?? | |
+| 17:00 - 17:45 | 45 min | [Definitive tooltip design pattern](https://github.com/w3c/aria/issues/2002) | Juanita George and Sarah Higley | |
 | 17:45 - 18:30 | 45 min | Notification API, how to move forward | Doug, Aaron | |
 
 Remote attendance:
