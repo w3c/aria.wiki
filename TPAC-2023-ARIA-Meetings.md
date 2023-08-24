@@ -22,7 +22,7 @@ Times:
 | 10:15 - 11:00 | 45 min | | | |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 12:15 | 45 min | [Explain how values are obtained](https://github.com/w3c/accname/issues/184) | Melanie Sumner | |
-| 12:15 - 13:00 | 45 min|  |  | |
+| 12:15 - 13:00 | 45 min| [ARIA Data Visualisation module](https://github.com/w3c/aria/issues/991) | James N + ?? | |
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
 | 14:30 - 15:30 | 60 min | [Proposal for "dashboard" and "tile" roles](https://github.com/w3c/aria/issues/1994), [Discourage use of grid role for layout purposes](https://github.com/w3c/aria/issues/2000) | Mario  | |
 | 15:30 - 16:30 | 60 min | [Rethink how "hidden" is aria-hidden content?](https://github.com/w3c/aria/issues/1951) | Aaron/James N | |
@@ -65,7 +65,3 @@ Remote attendance:
 
 
 Remote attendance:
-
-### Unsure whether to schedule
-* [The relationship between ARIA and ATs](https://github.com/w3c/aria/issues/1921)
-* [ARIA Data Visualisation module](https://github.com/w3c/aria/issues/991)
