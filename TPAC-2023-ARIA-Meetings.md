@@ -38,7 +38,7 @@ Remote attendance:
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
 |  9:30 - 10:15 | 45 min | [Windows/Mac differences in presentation of some HTML-AAM implicit roles #467](https://github.com/w3c/html-aam/issues/467) | James Craig | |
-| 10:15 - 11:00 | 45 min | Relationship with ATs and ARIA-AT results  | Matt King  | |
+| 10:15 - 11:00 | 45 min | Relationship with ATs and ARIA-AT results  | Matt King  | To invite NVDA and Vispero |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 13:00 | 90 min| [1.4 Prioritization](https://github.com/w3c/aria/issues/1884) | Valerie Young | |
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
