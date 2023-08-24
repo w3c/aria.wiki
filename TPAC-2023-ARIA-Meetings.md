@@ -37,7 +37,7 @@ Remote attendance:
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
 |  9:30 - 10:15 | 45 min | [Windows/Mac differences in presentation of some HTML-AAM implicit roles #467](https://github.com/w3c/html-aam/issues/467) | James Craig | |
-| 10:15 - 11:00 | 45 min | [Definitive tooltip design pattern](https://github.com/w3c/aria/issues/2002) |  | |
+| 10:15 - 11:00 | 45 min | [Definitive tooltip design pattern](https://github.com/w3c/aria/issues/2002) | Juanita George  | |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 13:00 | 90 min| [1.4 Prioritization](https://github.com/w3c/aria/issues/1884) | Valerie Young | |
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
