@@ -62,8 +62,6 @@ Remote attendance:
 |  9:30 - 10:15 | 45 min | |  | |
 | 10:15 - 11:00 | 45 min | |  | |
 
-To plan with other working groups:
-* [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) with ACT, meeting Thursday and Friday
 
 Remote attendance:
 
