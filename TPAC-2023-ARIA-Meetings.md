@@ -38,9 +38,9 @@ Remote attendance:
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
 |  9:30 - 10:15 | 45 min | [Windows/Mac differences in presentation of some HTML-AAM implicit roles #467](https://github.com/w3c/html-aam/issues/467) | James Craig | |
-| 10:15 - 11:00 | 45 min | Relationship with ATs and ARIA-AT results  | Matt King  | To invite NVDA and Vispero |
+| 10:15 - 11:00 | 45 min | Relationship with ATs, and update on ARIA-AT results  | Matt King  | To invite NVDA and Vispero |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
-| 11:30 - 13:00 | 90 min| [1.4 Prioritization](https://github.com/w3c/aria/issues/1884) | Valerie Young | |
+| 11:30 - 13:00 | 90 min| [1.4 Prioritization](https://github.com/w3c/aria/issues/1884) | Valerie Young and James N | |
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
 | 14:30 - 17:30 | | NO MEETINGS | | |
 | 17:30 - 18:30 | 60 min | [Notification Proposal](https://github.com/w3c/aria/discussions/1958) |  | Joint Meeting with APA, in APA room |
@@ -52,7 +52,7 @@ Remote attendance:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-| 12:15 - 13:00 | 45 min | [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) | ?? | ACT Meeting Room |
+| 12:15 - 13:00 | 45 min | [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) |  | ACT Meeting Room |
 
 Remote attendance:
 
