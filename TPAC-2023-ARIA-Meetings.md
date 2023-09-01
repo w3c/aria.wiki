@@ -18,8 +18,8 @@ Times:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | Introductions and Process Reflections | Valerie Young | |
-| 10:15 - 11:00 | 45 min | | | |
+|  9:30 - 10:30 | 60 min | Introductions and Process Reflections | Valerie Young | |
+| 10:30 - 11:00 | 30 min | ARIA Math Role | Presentation by Publishing working group | |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 12:15 | 45 min | [Explain how values are obtained](https://github.com/w3c/accname/issues/184) | Melanie Sumner | |
 | 12:15 - 13:00 | 45 min| [ARIA Data Visualisation module](https://github.com/w3c/aria/issues/991) | James N + ?? | |
@@ -37,7 +37,7 @@ Remote attendance:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | [Windows/Mac differences in presentation of some HTML-AAM implicit roles #467](https://github.com/w3c/html-aam/issues/467) | James Craig | |
+|  9:30 - 10:15 | 45 min |  |  | |
 | 10:15 - 11:00 | 45 min | Relationship with ATs, and update on ARIA-AT results  | Matt King  | To invite NVDA and Vispero |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 13:00 | 90 min| [1.4 Prioritization](https://github.com/w3c/aria/issues/1884) | Valerie Young and James N | |
