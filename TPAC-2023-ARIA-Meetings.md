@@ -60,10 +60,10 @@ Remote attendance:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | |  | |
-| 10:15 - 11:00 | 45 min | |  | |
-| 11:00 - 12:30 | | NO MEETINGS |  | |
-| 12:30 - 13:14 | 45 min | Joint meeting with Immersive Web WG](https://github.com/immersive-web/administrivia/tree/main/TPAC-2023#agenda) | | 
+|  9:30 - 10:15 | 45 min |  |  |  |
+| 10:15 - 11:00 | 45 min |  |  |  |
+| 11:00 - 12:30 | | NO MEETINGS |  |  | 
+| 12:30 - 13:14 | 45 min | [Joint meeting with Immersive Web WG](https://github.com/immersive-web/administrivia/tree/main/TPAC-2023#agenda) | | |
 | 11:00 - 14:30 |  | NO MEETINGS |  | |
 | 14:30 - 15:30 | 60 min | Computed Accessible Node | James Craig and Co. | This is a [WICG meeting in the WICG Meeting Room](https://github.com/WICG/admin/wiki/TPAC-2023-agenda#friday-15)| 
 
