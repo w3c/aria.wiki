@@ -48,6 +48,13 @@ Remote attendance:
 
 Remote attendance:
 
+### Wednesday September 13
+
+Break out sessions!
+
+| Time Block | Topic | Other |
+|------------|-------|-------|
+| 12:15–13:15 | [Cross-Browser Automated Accessibility Testing in WPT Interop 2023 and Beyond](https://www.w3.org/events/meetings/7ea3022f-4424-45da-ba98-2953baf7d997/) | |
 
 ### Thursday September 14
 
