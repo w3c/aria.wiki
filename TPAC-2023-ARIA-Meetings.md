@@ -19,7 +19,7 @@ Times:
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
 |  9:30 - 10:30 | 60 min | Introductions and Process Reflections | Valerie Young | |
-| 10:30 - 11:00 | 30 min | ARIA Math Role | Presentation by Publishing working group | |
+| 10:30 - 11:00 | 30 min | ARIA Math Role in Publishing, [explainer](https://github.com/w3c/publ-a11y/wiki/Accessible-inline-math) | Presentation by Publishing community group | |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 12:15 | 45 min | [Explain how values are obtained](https://github.com/w3c/accname/issues/184) | Melanie Sumner | |
 | 12:15 - 13:00 | 45 min| [ARIA Data Visualisation module](https://github.com/w3c/aria/issues/991) | James N + ?? | |
