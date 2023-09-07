@@ -37,7 +37,7 @@ Remote attendance:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | Interactive Lists Overview status and next steps | Mario | |
+|  9:30 - 10:15 | 45 min | Interactive Lists Overview status and next steps | Mario | Remote attendance: Sarah |
 | 10:15 - 11:00 | 45 min | Relationship with ATs, and update on ARIA-AT results  | Matt King  | To invite NVDA and Vispero |
 | 11:00 - 11:30 | 30 min| BREAK |  | |
 | 11:30 - 13:00 | 90 min| [1.4 Prioritization](https://github.com/w3c/aria/issues/1884) | Valerie Young and James N | |
