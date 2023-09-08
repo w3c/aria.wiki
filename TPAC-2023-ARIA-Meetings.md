@@ -61,7 +61,7 @@ Break out sessions!
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-| 12:15 - 13:00 | 45 min | [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) |  | ACT Meeting Room |
+| 12:15 - 13:00 | 45 min | [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) and [Marking of directory as "Deprecated" in all places](https://github.com/w3c/aria/issues/2029) |  | ACT Meeting Room |
 
 Remote attendance:
 
