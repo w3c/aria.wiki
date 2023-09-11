@@ -69,7 +69,7 @@ Remote attendance:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min |  |  |  |
+|  9:30 - 10:15 | 45 min | More about Tooltips |  |  |
 | 10:15 - 11:00 | 45 min |  |  |  |
 | 11:00 - 12:30 | | NO MEETINGS |  |  | 
 | 12:30 - 13:15 | 45 min | [Joint meeting with Immersive Web WG](https://github.com/immersive-web/administrivia/tree/main/TPAC-2023#agenda) | | |
