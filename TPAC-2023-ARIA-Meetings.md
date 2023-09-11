@@ -44,7 +44,7 @@ Remote attendance:
 | 13:00 - 14:30 | 90 min | LUNCH |  | |
 | 14:30 - 17:30 | | NO MEETINGS | | |
 | 17:00 - 18:00 | 60 min | [Notification Proposal](https://github.com/w3c/aria/discussions/1958) |  | Joint Meeting with APA, in APA room |
-| 18:00 - 19:00 | 60 min | Presentation from Meta on A11y work in XR |  | |
+| ~~18:00 - 19:00~~ | ~~60 min~~ | CANCELLED: ~~Presentation from Meta on A11y work in XR~~ |  | |
 
 Remote attendance:
 
