@@ -55,6 +55,7 @@ Break out sessions!
 | Time Block | Topic | Other |
 |------------|-------|-------|
 | 12:15–13:15 | [Cross-Browser Automated Accessibility Testing in WPT Interop 2023 and Beyond](https://www.w3.org/events/meetings/7ea3022f-4424-45da-ba98-2953baf7d997/) | [Meeting link (location+zoom)](https://www.w3.org/events/meetings/7ea3022f-4424-45da-ba98-2953baf7d997/) |
+| 14:30–15:30 | [Design Tokens for Accessibility Settings: Empowering Inclusive Design with CSS](https://github.com/w3c/tpac2023-breakouts/issues/10) | Marcelo Paiva |
 | 14:30–15:30 | [AT Driver: Get Involved](https://www.w3.org/events/meetings/fcde7756-f9a9-4ad5-b67a-0d7049e5b10b/) | [Meeting link (location+zoom)](https://www.w3.org/events/meetings/fcde7756-f9a9-4ad5-b67a-0d7049e5b10b/) |
 
 ### Thursday September 14
