@@ -62,7 +62,7 @@ Break out sessions!
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-| 11:00 - 12:00 | 60 mins | WPT joint meeting | James Craig | |
+| 11:00 - 12:00 | 60 mins | Browser testing + tools joint meeting | James Craig |[Meeting link (location+zoom)](https://www.w3.org/events/meetings/684f83a6-eb9a-4c1f-9484-5311fbf159ed/) |
 | 12:15 - 13:00 | 45 min | [Deprecate rather than remove aria-expanded from static roles](https://github.com/w3c/aria/issues/1990) and [Validator punishing devs: role and property deprecation vs. removal discussion](https://github.com/w3c/aria/issues/2005) and [Marking of directory as "Deprecated" in all places](https://github.com/w3c/aria/issues/2029) | Joint meeting with ACT | [Meeting link (location+zoom)](https://www.w3.org/events/meetings/1b605eaf-9091-492e-a1a4-c9ecbe48b7e8/) |
 
 Remote attendance:
