@@ -71,8 +71,7 @@ Remote attendance:
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-|  9:30 - 10:15 | 45 min | More about Tooltips |  | [ARIA meeting room](https://www.w3.org/events/meetings/b2db2f06-ff72-4365-a067-5df39cf2fcd6/) |
-| 10:15 - 11:00 | 45 min |  |  |  |
+|  10:00 - 11:00 | 60 min | More about Tooltips |  | [ARIA meeting room](https://www.w3.org/events/meetings/b2db2f06-ff72-4365-a067-5df39cf2fcd6/) |
 | 11:00 - 12:30 | | NO MEETINGS |  |  | 
 | 12:30 - 13:15 | 45 min | [Joint meeting with Immersive Web WG](https://github.com/immersive-web/administrivia/tree/main/TPAC-2023#agenda) | | [Meeting link (location+zoom)](https://www.w3.org/events/meetings/7e00b17e-b4ef-471b-96c1-21a2c9d77c92/) |
 | 11:00 - 14:30 |  | NO MEETINGS |  | |
