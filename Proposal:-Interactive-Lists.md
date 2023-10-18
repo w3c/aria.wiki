@@ -1,5 +1,3 @@
-# Proposal for Interactive Lists
-
 This article tries to consolidate in one place all the thoughts about interactive lists and to propose some new roles as a possible solution.
 
 The text is based in first place on the issues and comments of Sarah Higley and Stefan Schnabel but of course also on the results of group discussions in the ARIA WG.
