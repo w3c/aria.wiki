@@ -10,7 +10,7 @@ Moving specifications into a monorepo, which repos -- all of them?
 * [HTML-ARIA](https://github.com/w3c/html-aria)
 
 Open questions:
-* What other specs use a monorepo, what is there insight on this proposal?
+* What other specs use a monorepo, what is their insight on this proposal?
 * How to publish the different specifications from one repo
    * How to publish evergreen vs versioned specifications
 * How to maintain old URLs (like github.io editor's drafts)
