@@ -18,3 +18,4 @@ Open questions:
 * How to modify ARIA process
 * Whether to leave repositories open for issue tracking
 * Are modifications necessary for pr-preview?
+* What will we do with open PRs?
