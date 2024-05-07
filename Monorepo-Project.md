@@ -19,3 +19,6 @@ Open questions:
 * Whether to leave repositories open for issue tracking
 * Are modifications necessary for pr-preview?
 * What will we do with open PRs?
+
+Example of monorepos:
+* https://github.com/w3c/epub-specs
