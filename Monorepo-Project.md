@@ -14,7 +14,7 @@ Open questions:
   * [ePub Working Group](https://github.com/w3c/epub-specs) is currently using a "monorepo" approach. Publlishing ever-green specs is doable with current [specprod options](https://w3c.github.io/spec-prod/#options). Daniel will set up a proposal for handling our specs.
 * How to publish the different specifications from one repo
    * How to publish evergreen vs versioned specifications
-     * Daniel suggests that we use automated publication for ever-green specs but we keep using manual publication for versioned specs. Every transition requests needs to happen manually anyway.
+     * Daniel suggests that we use automated publication for ever-green specs but we keep using manual publication for versioned specs. Most transition requests need to happen manually anyway.
 * How to maintain old URLs (like github.io editor's drafts)
 * What URL to use for editor's drafts
 * How to modify ARIA process
