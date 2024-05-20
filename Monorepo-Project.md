@@ -1,14 +1,15 @@
 Moving specifications into a monorepo, which repos -- all of them?
 * [Accessible Name and Description Computation (aka "accname")](https://github.com/w3c/accame)
 * [CORE-AAM](https://github.com/w3c/core-aam)
-* [HTML-AAM](https://github.com/w3c/html-aam)
+* [HTML-ARIA](https://github.com/w3c/html-aria)
+  * [HTML-AAM](https://github.com/w3c/html-aam)
 * [DPUB-ARIA](https://github.com/w3c/dpub-aria)
 * [DPUB-AAM](https://github.com/w3c/dpub-aam)
 * [MathML-AAM](https://github.com/w3c/mathml-aam)
 * [Graphics-ARIA](https://github.com/w3c/graphics-aria)
 * [Graphics-AAM](https://github.com/w3c/graphics-aam)
-* [HTML-ARIA](https://github.com/w3c/html-aria)
 
+ARIA [Monorepo](https://github.com/w3c/aria/tree/monorepo) branch starts off with a basic structure + some demo GitHub workflows for publication.
 Open questions:
 * What other specs use a monorepo, what is their insight on this proposal?
   * [ePub Working Group](https://github.com/w3c/epub-specs) is currently using a "monorepo" approach. Publlishing ever-green specs is doable with current [specprod options](https://w3c.github.io/spec-prod/#options). Daniel will set up a proposal for handling our specs.
@@ -21,6 +22,7 @@ Open questions:
 * Whether to leave repositories open for issue tracking
 * Are modifications necessary for pr-preview?
 * What will we do with open PRs?
+* Do we want to take the time to change some old branch mnaming and usage? HTML-aam still uses gh-pages as the main branch.
 
 Example of monorepos:
 * https://github.com/w3c/epub-specs
