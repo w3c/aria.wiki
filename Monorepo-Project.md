@@ -8,9 +8,7 @@ Moving specifications into a monorepo, which repos -- all of them?
 * [MathML-AAM](https://github.com/w3c/mathml-aam)
 * [Graphics-ARIA](https://github.com/w3c/graphics-aria)
 * [Graphics-AAM](https://github.com/w3c/graphics-aam)
-
-Other specs we don't own:
-* SVG-AAM
+* [SVG-AAM](https://github.com/w3c/svg-aam)
 
 ARIA [Monorepo](https://github.com/w3c/aria/tree/monorepo) branch starts off with a basic structure + some demo GitHub workflows for publication.
 Open questions:
