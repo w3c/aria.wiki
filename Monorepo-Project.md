@@ -9,6 +9,9 @@ Moving specifications into a monorepo, which repos -- all of them?
 * [Graphics-ARIA](https://github.com/w3c/graphics-aria)
 * [Graphics-AAM](https://github.com/w3c/graphics-aam)
 
+Other specs we don't own:
+* SVG-AAM
+
 ARIA [Monorepo](https://github.com/w3c/aria/tree/monorepo) branch starts off with a basic structure + some demo GitHub workflows for publication.
 Open questions:
 * What other specs use a monorepo, what is their insight on this proposal?
