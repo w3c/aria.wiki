@@ -1,14 +1,16 @@
 Moving specifications into a monorepo, which repos -- all of them?
 * [Accessible Name and Description Computation (aka "accname")](https://github.com/w3c/accame)
 * [CORE-AAM](https://github.com/w3c/core-aam)
-* [HTML-ARIA](https://github.com/w3c/html-aria)
-  * [HTML-AAM](https://github.com/w3c/html-aam)
+* [HTML-AAM](https://github.com/w3c/html-aam)
 * [DPUB-ARIA](https://github.com/w3c/dpub-aria)
 * [DPUB-AAM](https://github.com/w3c/dpub-aam)
 * [MathML-AAM](https://github.com/w3c/mathml-aam)
 * [Graphics-ARIA](https://github.com/w3c/graphics-aria)
 * [Graphics-AAM](https://github.com/w3c/graphics-aam)
 * [SVG-AAM](https://github.com/w3c/svg-aam)
+
+We will move after the recharter:
+* [HTML-ARIA](https://github.com/w3c/html-aria)
 
 ARIA [Monorepo](https://github.com/w3c/aria/tree/monorepo) branch starts off with a basic structure + some demo GitHub workflows for publication.
 Open questions:
