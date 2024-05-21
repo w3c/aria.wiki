@@ -27,3 +27,33 @@ Open questions:
 
 Example of monorepos:
 * https://github.com/w3c/epub-specs
+
+
+## notes
+
+### merging git repositories
+
+Based on  https://build5nines.com/git-merge-repositories-with-history/
+
+Terminology: 'source' repository (e.g., accname) getting merged into 'target' repo (as a subfolder, e.g., aria).
+
+Strategy: use `git-filter-repo` to rewrite source repository, moving its content into a subfolder. Then merge that rewritten repository into the target repository.
+
+- install https://github.com/newren/git-filter-repo/
+- Clone source 
+  - `$ git clone https://github.com/w3c/source.git source`
+  - `$ cd source`
+- Use 'git-filter-repo' to rewrite 'source' repo to subfolder named 'Foo' (maintaining history)
+  - `$ git filter-repo -f --to-subdirectory-filter Foo --tag-rename :foo-`
+  - After running the root '/' contents of 'source' repo will be located in '/Foo/' subfolder
+- Clone target
+  - `$ git clone https://github.com/build5nines/target-repo.git target`
+- Prep 'target' repo:
+  - `$ cd target`
+  - `$ git checkout -b merged-repos`
+- Add source as (local folder) git remote to 'target'
+  - `$ git remote add -f source ../source`
+- merge source repo into target, allowing unrelated history
+  `$ git merge --allow-unrelated-histories -m 'merge source repository with history' source/main` 
+- Push branch to remote / GitHub
+  `$ git push --set-upstream origin merged-repos`
