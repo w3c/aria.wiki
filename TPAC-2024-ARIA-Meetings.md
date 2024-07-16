@@ -19,8 +19,12 @@ The timezone of these meetings will be UTC-7.
 ## Monday, September 23
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/76c7e7a2-7fc9-4498-bdab-ae61cb573696/)
 
+Agenda TBD
+
 ## Tuesday, September 24
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/b1f093f7-0e2a-4780-b474-96bedd198082/)
+
+Agenda TBD
 
 ## Thursday, September 26
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
