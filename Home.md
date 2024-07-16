@@ -15,6 +15,9 @@ Please see the project [README.md](https://github.com/w3c/aria/blob/main/README.
 * [ARIA Test Overview](https://github.com/w3c/aria/blob/main/documentation/tests.md)
 
 ## Face to Face meetings
+
+### 2024
+* September 23–27 September, Anaheim CA [Details](https://github.com/w3c/aria/wiki/TPAC-2024-ARIA-Meetings)
 ### 2023
 * September 11, 12, 14, Seville Spain [Details](https://github.com/w3c/aria/wiki/TPAC-2023-ARIA-Meetings)
 * May 3-4, Seattle, [Details](https://github.com/w3c/aria/wiki/Spring-2023-F2F)
