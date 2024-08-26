@@ -38,7 +38,7 @@ The timezone of these meetings will be UTC-7.
 * Interactive lists
   * Agenda setter: Sarah
   * [Disccusion topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10278380)
-* List view:
+* List view
   * Agenda setter: Matt King
 * ARIA notify
   * Agenda setter: Doug?
