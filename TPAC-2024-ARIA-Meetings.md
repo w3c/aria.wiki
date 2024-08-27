@@ -33,11 +33,11 @@ The timezone of these meetings will be UTC-7.
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
 * New CSS features - updates
   * Agenda Setter: Aaron?
-  * Topic including: css anchor positioning, css reading flow to, ::scroll-marker / scrollttarget
+  * Topic including: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
 * Interactive lists
   * Agenda setter: Sarah
-  * [Disccusion topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10278380)
+  * [Discussion topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10278380)
 * List view
   * Agenda setter: Matt King
 * ARIA notify
