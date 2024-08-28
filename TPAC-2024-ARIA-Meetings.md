@@ -29,11 +29,11 @@ The timezone of these meetings will be UTC-7.
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
 * New HTML features - updates
   * Agenda Setter: Aaron?
-  * Topic including: popover, popover=hint, customizable select, command/commandfor, interesttarget, details/summary a11y improvement
+  * Topic including: popover, popover=hint, customizable select, command/commandfor, interesttarget, details/summary a11y improvement, text fragments
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
 * New CSS features - updates
   * Agenda Setter: Aaron?
-  * Topic including: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget
+  * Topic including: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget, custom highlights (mappings)
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
 * Interactive lists
   * Agenda setter: Sarah
