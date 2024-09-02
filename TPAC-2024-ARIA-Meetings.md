@@ -5,6 +5,12 @@
 * [TPAC 2024 Website](https://www.w3.org/2024/09/TPAC/)
 * [Attendance](https://www.w3.org/register/tpac2024/registrants#meeting-263)
 
+Locations of breaks and lunch from [TPAC Detailed Schedule](https://www.w3.org/2024/09/TPAC/schedule.html):
+* Registration opens at 08:30 - California Registration Desk, Ballroom Level, Second Floor
+* Coffee available from 08:30 to 09:00 - Sunset Deck, Fifth Floor
+* Breaks (drinks and snacks) will be available from 10:30 to 11:00 and from 16:00 to 16:30 - Sunset Deck, Fifth Floor
+* Lunch will be available from 12:30 to 14:00 - Sunset Deck, Fifth Floor 
+
 ## Agenda:
 
 Candidate topics:
@@ -38,8 +44,6 @@ The timezone of these meetings will be UTC-7.
 * Interactive lists
   * Agenda setter: Sarah
   * [Discussion topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10278380)
-* List view
-  * Agenda setter: Matt King
 * ARIA notify
   * Agenda setter: Doug?
 * td, th naming doesn't align with ARIA
@@ -56,12 +60,36 @@ The timezone of these meetings will be UTC-7.
 ## Monday, September 23
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/76c7e7a2-7fc9-4498-bdab-ae61cb573696/)
 
-Agenda TBD
+| Time Block | Length | Topic | Agenda Setter | Other |
+|------------|--------|-------|---------------|-------|
+| 9:00 - ? | | | | |
+| ? - 10:30 | | | | |
+| 10:30 - 11:00 | 30 mins | BREAK | | |
+| 11:00 - ? | | | | |
+| ? - 12:30 | | | | |
+| 12:30 - 14:00 | 90 mins | LUNCH | | |
+| 14:00 - ? | | | | |
+| ? - 16:00 | | | | |
+| 16:00 - 16:30 | 30 mins | BREAK | | |
+| 16:30 - ? | | | | |
+| ? - 18:00 | | | | |
 
 ## Tuesday, September 24
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/b1f093f7-0e2a-4780-b474-96bedd198082/)
 
-Agenda TBD
+| Time Block | Length | Topic | Agenda Setter | Other |
+|------------|--------|-------|---------------|-------|
+| 9:00 - ? | | | | |
+| ? - 10:30 | | | | |
+| 10:30 - 11:00 | 30 mins | BREAK | | |
+| 11:00 - ? | | | | |
+| ? - 12:30 | | | | |
+| 12:30 - 14:00 | 90 mins | LUNCH | | |
+| 14:00 - ? | | | | |
+| ? - 16:00 | | | | |
+| 16:00 - 16:30 | 30 mins | BREAK | | |
+| 16:30 - ? | | | | |
+| ? - 18:00 | | | | |
 
 ## Thursday, September 26
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
