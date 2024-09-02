@@ -17,7 +17,7 @@ Candidate topics:
 The timezone of these meetings will be UTC-7.
 
 ## Topics to schedule
-* ARIA (now) yearly process review+feedback
+* ARIA yearly process review+feedback
   * Agenda Setter: Valerie
   * Related: [Issue from Mel](https://github.com/w3c/aria/issues/2314)
 * 2026 prioritization
