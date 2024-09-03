@@ -51,7 +51,7 @@ The timezone of these meetings will be UTC-7.
 * ARIA notify - ?? mins
   * Agenda setter: Doug and Allison
   * Time: any time
-* td, th naming doesn't align with ARIA - 45 mins?
+* td, th naming doesn't align with ARIA - 30 mins
   * Agenda setter: Adrian? 
   * [Issue](https://github.com/w3c/html-aam/issues/543)
   * Time: any time
