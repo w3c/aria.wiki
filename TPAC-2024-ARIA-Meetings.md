@@ -23,7 +23,7 @@ Candidate topics:
 The timezone of these meetings will be UTC-7.
 
 ## Topics to schedule
-* Intros and ARIA yearly process review+feedback - 1 hour
+* Intros and ARIA yearly process review+feedback - 45-1 hour
   * Agenda Setter: Valerie
   * Related: [Issue from Mel](https://github.com/w3c/aria/issues/2314)
   * Time: first session
@@ -38,34 +38,39 @@ The timezone of these meetings will be UTC-7.
   * Agenda Setter: Aaron+Scott
   * Topic including: popover, popover=hint, customizable select, command/commandfor, interesttarget, details/summary a11y improvement, text fragments
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
-  * Any time
+  * Time: Any time
 * New CSS features/CSS mappings - updates - ?? mins
   * Agenda Setter: Aaron+Scott
   * Topic including: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget, custom highlights (mappings)
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
-  * Monday
+  * Time: Monday
 * Interactive lists - 1 hour
   * Agenda setter: Sarah
   * [Discussion topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10278380)
+  * Time: Any time
 * ARIA notify - ?? mins
   * Agenda setter: Doug and Allison
+  * Time: any time
 * td, th naming doesn't align with ARIA - 45 mins?
   * Agenda setter: Adrian? 
   * [Issue](https://github.com/w3c/html-aam/issues/543)
+  * Time: any time
 * User agent and authoring requirements for aria-actions - 45 mins
   * Agenda setter: Matt King
-  * Monday
+  * Time: Monday
 * Update on ARIA-AT - 20 mins
   * Time: 20 min
   * Agenda setter: Matt King
-  * Tuesday
+  * Time: Tuesday
 * AT expectations for aria-actions - 45 mins
   * Agenda setter: Matt King
-  * Tuesday, following ARIA-AT
+  * Time: Tuesday, following ARIA-AT
 * IDL - ?? mins
    * Agenda setter: Rahim
-* 2025 prioritization
+   * Time: any time
+* 2025 prioritization: 30-45 mins
   * Agenda Setter: Valerie and James N
+  * Time: Tuesday
 
 ## Monday, September 23
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/76c7e7a2-7fc9-4498-bdab-ae61cb573696/)
