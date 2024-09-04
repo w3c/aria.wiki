@@ -65,9 +65,9 @@ The timezone of these meetings will be UTC-7.
 * AT expectations for aria-actions - 45 mins
   * Agenda setter: Matt King
   * Time: Tuesday, following ARIA-AT
-* IDL - ?? mins
+* IDL - 60 mins
    * Agenda setter: Rahim
-   * Time: any time
+   * Time: Monday
 * 2025 prioritization: 30-45 mins
   * Agenda Setter: Valerie and James N
   * Time: Tuesday
