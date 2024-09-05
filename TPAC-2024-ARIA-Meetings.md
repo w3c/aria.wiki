@@ -48,9 +48,9 @@ The timezone of these meetings will be UTC-7.
   * Agenda setter: Sarah
   * [Discussion topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10278380)
   * Time: Any time
-* ARIA notify - ?? mins
+* ARIA notify - ideally 90 mins
   * Agenda setter: Doug and Allison
-  * Time: any time
+  * Time: monday between 14:00-18:00 
 * td, th naming doesn't align with ARIA - 30 mins
   * Agenda setter: Adrian? 
   * [Issue](https://github.com/w3c/html-aam/issues/543)
