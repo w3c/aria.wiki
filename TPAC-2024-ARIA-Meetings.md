@@ -30,18 +30,18 @@ The timezone of these meetings will be UTC-7.
 * Process for ARIA working with AT, how can we do better? - 1 hour
   * Agenda Setter: James N
   * Time: afternoon first day?
-* Prohibited name repair (prototype available in Chromium) - 45 mins?
+* Prohibited name repair (prototype available in Chromium) - 15 mins
   * Agenda Setter: Aaron
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
   * Time: any time
 * New HTML features - updates - ?? mins
   * Agenda Setter: Aaron+Scott
-  * Topic including: popover, popover=hint, customizable select, command/commandfor, interesttarget, details/summary a11y improvement, text fragments
+  * Topic including: popover (45 min), popover=hint (optional 15 min), customizable select, command/commandfor/interesttarget, (optional 15 min)_ details/summary a11y improvement, text fragments
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
   * Time: Any time
-* New CSS features/CSS mappings - updates - ?? mins
+* New CSS features/CSS mappings - updates - 60 mins
   * Agenda Setter: Aaron+Scott
-  * Topic including: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget, custom highlights (mappings)
+  * Topic including: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget, custom highlights (mappings) 
   * [Discussion Topic](https://github.com/w3c/aria/discussions/2283#discussioncomment-10215093)
   * Time: Monday
 * Interactive lists - 1 hour
@@ -77,34 +77,33 @@ The timezone of these meetings will be UTC-7.
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-| 9:00 - ? | | | | |
-| ? - 10:30 | | | | |
+| 9:00 - 9:45 | 45 | Intros and ARIA yearly process review+feedback | Valerie | |
+| 9:45 - 10:30 | 45 | popover | Aaron & Scott | |
 | 10:30 - 11:00 | 30 mins | BREAK | | |
-| 11:00 - ? | | | | |
-| ? - 12:30 | | | | |
+| 11:00 - 11:45 | 45 | Process for ARIA working with AT, how can we do better? | James| |
+| 11:45 - 12:30 | 45 | User agent and authoring requirements for aria-actions | Matt | |
 | 12:30 - 14:00 | 90 mins | LUNCH | | |
-| 14:00 - ? | | | | |
-| ? - 16:00 | | | | |
+| 14:00 - 15:00 | 60 | New CSS Features | Aaron & Scott | |
+| 15:00 - 16:00 | 60 | IDL | Rahim | |
 | 16:00 - 16:30 | 30 mins | BREAK | | |
-| 16:30 - ? | | | | |
-| ? - 18:00 | | | | |
+| 16:30 - end of day | 60 | aria-notify | Doug & Allison & Keith | |
 
 ## Tuesday, September 24
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/b1f093f7-0e2a-4780-b474-96bedd198082/)
 
 | Time Block | Length | Topic | Agenda Setter | Other |
 |------------|--------|-------|---------------|-------|
-| 9:00 - ? | | | | |
-| ? - 10:30 | | | | |
+| 9:00 - 9:30 | 30 | Update on ARIA-AT| Matt | |
+| 9:30 - 10:15 | 45 | AT expectations for aria-actions | Matt | |
+| 10:15 - 10:30 | 15 | Prohibited name repair (prototype available in Chromium) | Aaron | |
 | 10:30 - 11:00 | 30 mins | BREAK | | |
-| 11:00 - ? | | | | |
-| ? - 12:30 | | | | |
+| 11:00 - 12:00 | 60 | Interactive Lists | Sarah | |
+| 12:00 - 12:30 | 30 | td, th naming doesn't align with ARIA | Adrian | |
 | 12:30 - 14:00 | 90 mins | LUNCH | | |
-| 14:00 - ? | | | | |
-| ? - 16:00 | | | | |
+| 14:00 - 15:00 | 60 | other new HTML features (popover=hint, customizable select, command/commandfor/interesttarget, details/summary a11y improvement, text fragments | Aaron | |
+| 15:00 - 16:00 | 60 | tbd | | |
 | 16:00 - 16:30 | 30 mins | BREAK | | |
-| 16:30 - ? | | | | |
-| ? - 18:00 | | | | |
+| 16:30 - 17:30 | | 2025 Priorities | James | |
 
 ## Thursday, September 26
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
