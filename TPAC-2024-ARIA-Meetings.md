@@ -47,7 +47,7 @@ The timezone of these meetings will be UTC-7.
 | 9:30 - 10:15 | 45 | AT expectations for aria-actions | Matt | |
 | 10:15 - 10:30 | 15 | Prohibited name repair (prototype available in Chromium) | Aaron | |
 | 10:30 - 11:00 | 30 | BREAK | | |
-| 11:00 - 12:00 | 60 | Interactive Lists | Sarah | https://gist.github.com/smhigley/a613aab8287726f61202869e2f479553 |
+| 11:00 - 12:00 | 60 | Interactive Lists | Sarah | [gist](https://gist.github.com/smhigley/a613aab8287726f61202869e2f479553) |
 | 12:00 - 12:30 | 30 | [td, th naming doesn't align with ARIA](https://github.com/w3c/html-aam/issues/543) | Adrian | |
 | 12:30 - 14:00 | 90 | LUNCH | | |
 | 14:00 - 15:00 | 60 | Other new HTML features  | Aaron | may include: popover=hint, customizable select, command/commandfor/interesttarget, details/summary a11y improvement, text fragments |
