@@ -51,7 +51,7 @@ The timezone of these meetings will be UTC-7.
 | 12:00 - 12:30 | 30 | [td, th naming doesn't align with ARIA](https://github.com/w3c/html-aam/issues/543) | Adrian | |
 | 12:30 - 14:00 | 90 | LUNCH | | |
 | 14:00 - 15:00 | 60 | Other new HTML features  | Aaron | may include: popover=hint, customizable select, command/commandfor/interesttarget, details/summary a11y improvement, text fragments |
-| 15:00 - 16:00 | 60 | | | |
+| 15:00 - 16:00 | 60 | Acacia AAM automated tests | Valerie | |
 | 16:00 - 16:30 | 30 | BREAK | | |
 | 16:30 - 17:30 | 60 | 2025 Priorities | James | |
 
