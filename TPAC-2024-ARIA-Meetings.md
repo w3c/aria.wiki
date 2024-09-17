@@ -63,6 +63,6 @@ The timezone of these meetings will be UTC-7.
 ## Friday, September 27
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
 |------------|--------------------|--------|--------|--------------|--------|
-| 14:00-16:00 | Accessible Platform Architecture | APG, primarily | | [link](https://www.w3.org/events/meetings/81873b67-62ba-490a-b275-b8c44a5d1650/) | |
+| 14:00-16:00 | Accessible Platform Architecture | Ideas for bringing new content to ARIA Authoring Practices (APG) | | [link](https://www.w3.org/events/meetings/81873b67-62ba-490a-b275-b8c44a5d1650/) | |
 
 
