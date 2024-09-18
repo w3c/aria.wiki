@@ -36,7 +36,7 @@ The timezone of these meetings will be UTC-7.
 | 14:00 - 15:00 | 60 | New CSS Features | Aaron & Scott | may include: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget, custom highlights (mappings) |
 | 15:00 - 16:00 | 60 | IDL | Rahim | |
 | 16:00 - 16:30 | 30 | BREAK | | |
-| 16:30 - end of day | 60 | aria-notify | Doug & Allison & Keith | |
+| 16:30 - end of day | 60 | aria-notify | Doug & Allison & Keith | [Explainer and Agenda](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit?usp=sharing) |
 
 ## Tuesday, September 24
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/b1f093f7-0e2a-4780-b474-96bedd198082/)
