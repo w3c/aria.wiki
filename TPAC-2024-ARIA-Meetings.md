@@ -28,12 +28,12 @@ The timezone of these meetings will be UTC-7.
 | Time Block | Length (mins) | Topic | Agenda Setter | Notes |
 |------------|--------|-------|---------------|-------|
 | 9:00 - 9:45 | 45 | Intros and ARIA yearly process review+feedback | Valerie | [Issue from Mel](https://github.com/w3c/aria/issues/2314) |
-| 9:45 - 10:30 | 45 | popover | Aaron & Scott | |
+| 9:45 - 10:30 | 45 | popover | Aaron & Scott | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk) |
 | 10:30 - 11:00 | 30 | BREAK | | |
 | 11:00 - 11:45 | 45 | Process for ARIA working with AT, how can we do better? | James| |
 | 11:45 - 12:30 | 45 | User agent and authoring requirements for aria-actions | Matt | |
 | 12:30 - 14:00 | 90 | LUNCH | | |
-| 14:00 - 15:00 | 60 | New CSS Features | Aaron & Scott | may include: css anchor positioning, css reading flow to, ::scroll-marker / scrolltarget, custom highlights (mappings) |
+| 14:00 - 15:00 | 60 | New CSS Features | Aaron & Scott | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk), also discuss mappings |
 | 15:00 - 16:00 | 60 | IDL | Rahim | |
 | 16:00 - 16:30 | 30 | BREAK | | |
 | 16:30 - end of day | 60 | [aria-notify](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit) | Doug & Allison & Keith | [Explainer and Agenda](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit?usp=sharing) |
@@ -50,7 +50,7 @@ The timezone of these meetings will be UTC-7.
 | 11:00 - 12:00 | 60 | Interactive Lists | Sarah | [gist](https://gist.github.com/smhigley/a613aab8287726f61202869e2f479553) |
 | 12:00 - 12:30 | 30 | [td, th naming doesn't align with ARIA](https://github.com/w3c/html-aam/issues/543) | Adrian | |
 | 12:30 - 14:00 | 90 | LUNCH | | |
-| 14:00 - 15:00 | 60 | Other new HTML features  | Aaron | may include: popover=hint, customizable select, command/commandfor/interesttarget, details/summary a11y improvement, text fragments |
+| 14:00 - 15:00 | 60 | Other new HTML features  | Aaron | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk) |
 | 15:00 - 16:00 | 60 | Acacia AAM automated tests | Valerie | |
 | 16:00 - 16:30 | 30 | BREAK | | |
 | 16:30 - 17:30 | 60 | 2025 Priorities | James | |
