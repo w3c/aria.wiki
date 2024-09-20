@@ -23,7 +23,7 @@ Candidate topics:
 The timezone of these meetings will be UTC-7.
 
 ## Monday, September 23
-[Meeting Link For Full Day](https://www.w3.org/events/meetings/76c7e7a2-7fc9-4498-bdab-ae61cb573696/)
+[Meeting Link For Full Day](https://www.w3.org/events/meetings/76c7e7a2-7fc9-4498-bdab-ae61cb573696/) 4 Concourse Level - Redondo
 
 | Time Block | Length (mins) | Topic | Agenda Setter | Notes |
 |------------|--------|-------|---------------|-------|
@@ -39,7 +39,7 @@ The timezone of these meetings will be UTC-7.
 | 16:30 - end of day | 60 | [aria-notify](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit) | Doug & Allison & Keith | [Explainer and Agenda](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit?usp=sharing) |
 
 ## Tuesday, September 24
-[Meeting Link For Full Day](https://www.w3.org/events/meetings/b1f093f7-0e2a-4780-b474-96bedd198082/)
+[Meeting Link For Full Day](https://www.w3.org/events/meetings/b1f093f7-0e2a-4780-b474-96bedd198082/) 4 Concourse Level - Redondo
 
 | Time Block | Length | Topic | Agenda Setter | Notes |
 |------------|--------|-------|---------------|-------|
@@ -58,11 +58,11 @@ The timezone of these meetings will be UTC-7.
 ## Thursday, September 26
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
 |------------|--------------------|--------|--------|--------------|--------|
-| 14:00-16:00 | Accessible Guidelines WG | WCAG 3 ARIA Techniques | | [link](https://www.w3.org/events/meetings/8b30448b-de20-4eb1-8cc2-df4547ed4891/) | |
+| 14:00-16:00 | Accessible Guidelines WG | WCAG 3 ARIA Techniques | 4 Concourse Level - Palos Verdes | [link](https://www.w3.org/events/meetings/8b30448b-de20-4eb1-8cc2-df4547ed4891/) | |
 
 ## Friday, September 27
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
 |------------|--------------------|--------|--------|--------------|--------|
-| 14:00-16:00 | Accessible Platform Architecture | Ideas for bringing new content to ARIA Authoring Practices (APG) | | [link](https://www.w3.org/events/meetings/81873b67-62ba-490a-b275-b8c44a5d1650/) | |
+| 14:00-16:00 | Accessible Platform Architecture | Ideas for bringing new content to ARIA Authoring Practices (APG) | 4 Concourse Level - Palos Verdes | [link](https://www.w3.org/events/meetings/81873b67-62ba-490a-b275-b8c44a5d1650/) | |
 
 
