@@ -31,7 +31,7 @@ The timezone of these meetings will be UTC-7.
 | 9:45 - 10:30 | 45 | popover | Aaron & Scott | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk) |
 | 10:30 - 11:00 | 30 | BREAK | | |
 | 11:00 - 11:45 | 45 | Process for ARIA working with AT, how can we do better? | James| |
-| 11:45 - 12:30 | 45 | User agent and authoring requirements for aria-actions | Matt | |
+| 11:45 - 12:30 | 45 | User agent and authoring requirements for aria-actions | Matt | [Questions about aria-actions to discuss at TPAC 2024](https://gist.github.com/mcking65/adb77e66dda4fd024607606528d770c7) |
 | 12:30 - 14:00 | 90 | LUNCH | | |
 | 14:00 - 15:00 | 60 | New CSS Features | Aaron & Scott | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk), also discuss mappings |
 | 15:00 - 16:00 | 60 | IDL | Rahim | [ARIA IDL presentation](https://docs.google.com/presentation/d/1U31P2w8PeEb8w3TKnCVpSjfVA7IZMgCKOoh6_fvLQI0/edit?usp=sharing)|
