@@ -44,7 +44,7 @@ The timezone of these meetings will be UTC-7.
 | Time Block | Length | Topic | Agenda Setter | Notes |
 |------------|--------|-------|---------------|-------|
 | 9:00 - 9:30 | 30 | Update on ARIA-AT| Matt | |
-| 9:30 - 10:15 | 45 | AT expectations for aria-actions | Matt | |
+| 9:30 - 10:15 | 45 | AT expectations for aria-actions | Matt | [Draft guidance for aria-actions behavior in screen readers](https://gist.github.com/smhigley/37180c2ba6ba86bd2e1dba6e1a4de464) |
 | 10:15 - 10:30 | 15 | Prohibited name repair (prototype available in Chromium) | Aaron | |
 | 10:30 - 11:00 | 30 | BREAK | | |
 | 11:00 - 12:00 | 60 | Interactive Lists | Sarah | [gist](https://gist.github.com/smhigley/a613aab8287726f61202869e2f479553) |
