@@ -27,7 +27,7 @@ The timezone of these meetings will be UTC-7.
 
 | Time Block | Length (mins) | Topic | Agenda Setter | Notes |
 |------------|--------|-------|---------------|-------|
-| 9:00 - 9:45 | 45 | Intros and ARIA yearly process review+feedback | Valerie | [Issue from Mel](https://github.com/w3c/aria/issues/2314) |
+| 9:00 - 9:45 | 45 | Intros and ARIA yearly process review+feedback | Valerie | [Intro+feedback session slides](https://notes.igalia.com/p/x_CACsyF1) |
 | 9:45 - 10:30 | 45 | popover | Aaron & Scott | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk) |
 | 10:30 - 11:00 | 30 | BREAK | | |
 | 11:00 - 11:45 | 45 | Process for ARIA working with AT, how can we do better? | James| |
