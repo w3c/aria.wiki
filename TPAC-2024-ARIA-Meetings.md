@@ -35,8 +35,8 @@ The timezone of these meetings will be UTC-7.
 | 12:30 - 14:00 | 90 | LUNCH | | |
 | 14:00 - 15:00 | 60 | New CSS Features | Aaron & Scott | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk), also discuss mappings |
 | 15:00 - 16:00 | 60 | IDL | Rahim | [ARIA IDL presentation](https://docs.google.com/presentation/d/1U31P2w8PeEb8w3TKnCVpSjfVA7IZMgCKOoh6_fvLQI0/edit?usp=sharing)|
-| 16:00 - 16:30 | 30 | BREAK | | |
-| 16:30 - end of day | 60 | [aria-notify](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit) | Doug & Allison & Keith | [Explainer and Agenda](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit?usp=sharing) |
+| 16:10 - 16:40 | 30 | BREAK | | |
+| 16:40 - end of day | 60 | [aria-notify](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit) | Doug & Allison & Keith | [Explainer and Agenda](https://docs.google.com/document/d/1gwTSfZeT3xIB9k1nVgoLm0Cg64eODGHBDcvB-42xQ4k/edit?usp=sharing) |
 
 ## Tuesday, September 24
 [Meeting Link For Full Day](https://www.w3.org/events/meetings/b1f093f7-0e2a-4780-b474-96bedd198082/) 4 Concourse Level - Redondo
