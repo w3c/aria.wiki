@@ -54,7 +54,7 @@ The timezone of these meetings will be UTC-7.
 | 15:00 - 16:00 | 60 | Acacia AAM automated tests | Valerie | |
 | 16:00 - 16:30 | 30 | BREAK | | |
 | 16:30 - 17:00 | 30 | [td, th naming doesn't align with ARIA](https://github.com/w3c/html-aam/issues/543) | Adrian | |
-| 17:00 - 17:30 | 60 | 2025 Priorities | James | |
+| 17:00 - 17:30 | 30 | 2025 Priorities | James | |
 
 ## Thursday, September 26
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
