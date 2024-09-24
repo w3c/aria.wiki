@@ -51,7 +51,7 @@ The timezone of these meetings will be UTC-7.
 | 11:30 - 12:30 | 60 | Interactive Lists | Sarah | [gist](https://gist.github.com/smhigley/a613aab8287726f61202869e2f479553) |
 | 12:30 - 14:00 | 90 | LUNCH | | |
 | 14:00 - 15:00 | 60 | Other new HTML features  | Aaron | [Please read this explainer](https://docs.google.com/document/d/1lg5jC1vLSRBBLPHq-F0MnmQZfkuTUwaOKt7C2WImPCM/edit#heading=h.83kbi4fzoerk) |
-| 15:00 - 16:00 | 60 | Acacia AAM automated tests | Valerie | |
+| 15:00 - 16:00 | 60 | Acacia AAM automated tests | Valerie | [Acacia Intro Slides](https://notes.igalia.com/p/u3q-Rq8Cw#/) |
 | 16:00 - 16:30 | 30 | BREAK | | |
 | 16:30 - 17:00 | 30 | [td, th naming doesn't align with ARIA](https://github.com/w3c/html-aam/issues/543) | Adrian | |
 | 17:00 - 17:30 | 30 | 2025 Priorities | James | |
