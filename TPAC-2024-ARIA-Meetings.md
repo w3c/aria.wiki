@@ -60,9 +60,5 @@ The timezone of these meetings will be UTC-7.
 |------------|--------------------|--------|--------|--------------|--------|
 | 14:00-16:00 | Accessible Guidelines WG | WCAG 3 ARIA Techniques | 4 Concourse Level - Palos Verdes | [link](https://www.w3.org/events/meetings/8b30448b-de20-4eb1-8cc2-df4547ed4891/) | |
 
-## Friday, September 27
-| Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
-|------------|--------------------|--------|--------|--------------|--------|
-| 14:00-16:00 | Accessible Platform Architecture | Ideas for bringing new content to ARIA Authoring Practices (APG) | 4 Concourse Level - Palos Verdes | [link](https://www.w3.org/events/meetings/81873b67-62ba-490a-b275-b8c44a5d1650/) | |
 
 
