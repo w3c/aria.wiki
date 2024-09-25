@@ -59,9 +59,11 @@ The timezone of these meetings will be UTC-7.
 ## Thursday, September 26
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
 |------------|--------------------|--------|--------|--------------|--------|
-| Unknown | Browser Testing and Tools | Acacia | -1 Lower Level - Catalina 3 | [Browser Testing and Tools Meeting Link](https://www.w3.org/events/meetings/f2bf3d58-2389-4e40-9e2c-34ff8fc3b749/) | |
 | 14:00-16:00 | Accessible Guidelines WG | WCAG 3 ARIA Techniques | 4 Concourse Level - Palos Verdes | [link](https://www.w3.org/events/meetings/8b30448b-de20-4eb1-8cc2-df4547ed4891/) | |
 
-
+## Friday, September 27
+| Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
+|------------|--------------------|--------|--------|--------------|--------|
+| 10:00-11:00 (needs confirming) | Browser Testing and Tools | Acacia | -1 Lower Level - Catalina 3 | [Browser Testing and Tools Meeting Link](https://www.w3.org/events/meetings/f2bf3d58-2389-4e40-9e2c-34ff8fc3b749/) | |
 
 
