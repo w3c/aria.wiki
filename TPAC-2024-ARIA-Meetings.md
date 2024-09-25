@@ -64,6 +64,6 @@ The timezone of these meetings will be UTC-7.
 ## Friday, September 27
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
 |------------|--------------------|--------|--------|--------------|--------|
-| 10:00-11:00 (needs confirming) | Browser Testing and Tools | Acacia | -1 Lower Level - Catalina 3 | [Browser Testing and Tools Meeting Link](https://www.w3.org/events/meetings/f2bf3d58-2389-4e40-9e2c-34ff8fc3b749/) | |
+| 10:00-11:00 | Browser Testing and Tools | Acacia | -1 Lower Level - Catalina 3 | [Browser Testing and Tools Meeting Link](https://www.w3.org/events/meetings/f2bf3d58-2389-4e40-9e2c-34ff8fc3b749/) | |
 
 
