@@ -59,7 +59,7 @@ The timezone of these meetings will be UTC-7.
 ## Thursday, September 26
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
 |------------|--------------------|--------|--------|--------------|--------|
-| 14:00-16:00 | Accessible Guidelines WG | WCAG 3 ARIA Techniques | 4 Concourse Level - Palos Verdes | [link](https://www.w3.org/events/meetings/8b30448b-de20-4eb1-8cc2-df4547ed4891/) | |
+| 14:00-16:00 | Accessible Guidelines WG | WCAG 3 ARIA Techniques | 4 Concourse Level - Palos Verdes | [link](https://www.w3.org/events/meetings/8b30448b-de20-4eb1-8cc2-df4547ed4891/) | [Draft slides](https://docs.google.com/presentation/d/14aDIKVA8UOYefJ1cGVcuBePgurDR0wo4oqbq-pBj5Ac/edit?usp=sharing) |
 
 ## Friday, September 27
 | Time Block | Joint Meeting With | Topics | Where? | Meeting Link | Other  |
