@@ -53,9 +53,16 @@ console.log(button.ariaPressed)                   // "blah", IDL attribute value
 
 Contrast the current JavaScript experience of the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes, that should behave like the `type` attribute, aren't formally defined as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), with predefined, browser-enforced keywords, states and missing/invalid value defaults. 
 
-Conversely, the HTML spec defines attributes like [`type`](https://html.spec.whatwg.org/#attr-input-type) as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), and enumerated attributes have keywords, state and missing/invalid value defaults. 
+Conversely, the HTML spec defines attributes like [`type`](https://html.spec.whatwg.org/#attr-input-type) as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), and enumerated attributes have keywords, state and missing/invalid value defaults. Enumerated attributes have several benefits:
+- Validation and error handling
+- Feature detection
+- Type safety 
+- Easier authoring and predictability
+- Spec alignment and interoperability
+- Support accessibility - Invalid string assignments map to a defined fallback, preventing AT from receiving junk values.
+- More exhaustive testing via WPT
 
-The following ARIA attributes may be mistaken as enumerated attributes, but are not currently defined as such in ARIA spec:
+For these reasons, any ARIA attributes like `type` (for <input>) should be migrated to enumerated. The following ARIA attributes meet this criteria:
 * aria-atomic
 * aria-autocomplete
 * aria-busy
