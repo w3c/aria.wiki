@@ -167,7 +167,7 @@ Here's a table for all the updated attributes, with keyword, states, and missing
       </td>
       <td style="border: 1px solid black; padding: 4px;">False</td>
       <td style="border: 1px solid black; padding: 4px;">True</td>
-      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 4px;"><code>aria-disabled</code></td>
