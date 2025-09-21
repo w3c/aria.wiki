@@ -62,9 +62,9 @@ To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484)
 * **Validation and error handling**: Browsers normalize invalid and missing values to known defaults.
 * **Feature detection**: Developers and user agent implementors can reliably check for supported keywords, and easily provide fallback behavior (e.g., a new `diagonal` value for `aria-orientation` would return either `diagonal` or the invalid value default).
 * **Spec alignment and interoperability**: Ensure all browsers handle values the same way.
-* **Support accessibility**: Supports greater flexibility for accessibility APIs that handle validation downstream.
-* **Reduce ambiguity around "undefined"**: Clarifies what happens for "undefined" literal string value assignment, as opposed to an Undefined state (i.e., null).
-* **More exhaustive testing via [WPT](https://web-platform-tests.org)**: A closed set of valid/invalid keywords enables complete test coverage.
+* **Support accessibility**: Support greater flexibility for accessibility APIs that handle validation downstream.
+* **Reduce ambiguity around "undefined"**: Clarify what happens for "undefined" literal string value assignment, as opposed to an Undefined state (i.e., null).
+* **More exhaustive testing via [WPT](https://web-platform-tests.org)**: Enables complete test coverage with known permissible values.
 * **Support future ARIA spec work**: New ARIA content attributes will benefit from clear direction in IDL behavior.
 
 The following ARIA attributes are now enumerated:
