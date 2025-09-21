@@ -36,7 +36,7 @@ Each ARIA IDL attribute reflects as one of the following three types:
 
 ARIA IDL attributes that reflect as `FrozenArray<Element>?` and `Element?` behave without issue in IDL. However, taking a closer look at ARIA IDL attributes that currently reflect as `DOMString?`: this means that the IDL attribute reflects either a null value (a content attribute's absence), or the string value of the corresponding content attribute. This is OK for attributes such as `aria-label` where the IDL attribute simply string-reflects (e.g., `<button aria-label="my accessible button">`). 
 
-However, a large set of ARIA content attributes have a predefined set of values that correspond to unique states. For example, `aria-checked` supports `true`, `false`, `mixed`. These types of ARIA attributes also string-reflect in IDL, e.g.,:
+However, a large set of ARIA content attributes have a predefined set of values that correspond to unique states. For example, `aria-checked` supports `true`, `false`, `mixed`. These types of ARIA attributes also currently string-reflect in IDL, e.g.,:
 
 ```html
 // example HTML file
