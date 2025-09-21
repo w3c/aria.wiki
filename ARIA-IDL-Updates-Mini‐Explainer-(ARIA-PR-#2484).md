@@ -31,7 +31,7 @@ This example demonstrates one of the primary advantages of IDL attributes, which
 
 # Motivation for Improving ARIA IDL
 
-Each ARIA IDL attribute reflects as one of the following three types:
+Each ARIA IDL attribute currently reflects as one of the following three types:
 - **Nullable `FrozenArray<Element>?`** - E.g., `ariaActiveDescendantElement`
 - **Nullable `Element?`** - E.g., `ariaLabelledByElements`, `ariaDescribedByElements`
 - **Nullable `DOMString?`** - E.g., `ariaCurrent`, `ariaChecked`, `ariaHidden`, `ariaLabel`, `ariaPressed`, `ariaSort`
