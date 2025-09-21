@@ -359,12 +359,12 @@ For example, `<button disabled="">` evaluates to `true` for the `disabled` IDL a
 ## How is the "undefined" string being treated for enumerated ARIA attributes? Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
 
 When the following ARIA attributes are assigned a literal string value of "undefined", they map to values that align with ARIA spec and the intent of authors:
-* `aria-checked` ("undefined" maps to null)
-* `aria-expanded` ("undefined" maps to null)
-* `aria-hidden` ("undefined" maps to False state)
-* `aria-orientation` ("undefined" maps to null)
-* `aria-pressed` ("undefined" maps to null)
-* `aria-selected` ("undefined" maps to null) 
+* `aria-checked`: "undefined" maps to Undefined state (null)
+* `aria-expanded`: "undefined" maps to Undefined state (null)
+* `aria-hidden`: "undefined" maps to False state
+* `aria-orientation`: "undefined" maps to Undefined state (null)
+* `aria-pressed`: "undefined" maps to Undefined state (null)
+* `aria-selected`: "undefined" maps to Undefined state (null)
 
 For more details, please see the new section in the PR titled "Relationship Between the Undefined State and "undefined" String Value". 
 
