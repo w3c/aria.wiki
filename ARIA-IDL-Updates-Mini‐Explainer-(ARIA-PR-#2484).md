@@ -55,7 +55,7 @@ console.log(button.ariaPressed)                   // "blah", IDL attribute value
 </script>
 ```
 
-Contrast the JavaScript experience of the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes that reflect as `DOMString?`, and that should behave like the `type` attribute, aren't formally defined as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes) per HTML spec with predefined, JavaScript-enforced keywords, states and missing/invalid value defaults.
+Contrast the developer experience for the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes that reflect as `DOMString?`, and that should behave like the `type` attribute, aren't defined as [enumerated attributes](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes) per HTML spec with predefined, JavaScript-enforced keywords, states and missing/invalid value defaults.
 
 To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts a large swath of ARIA content attributes to be enumerated. Doing so will have many benefits including:
 * **Easier authoring**: Authors benefit from normalized, spec-defined values for attributes that align with HTML's treatment and usage of enumerated attributes.
@@ -65,7 +65,7 @@ To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484)
 * **Support accessibility**: Supports greater flexibility for accessibility APIs that handle validation downstream.
 * **More exhaustive testing via [WPT](https://web-platform-tests.org)**: A closed set of valid/invalid keywords enables complete test coverage.
 
-The following ARIA attributes will be converted to enumerated:
+The following ARIA attributes will be updated other be enumerated:
 * aria-atomic
 * aria-autocomplete
 * aria-busy
