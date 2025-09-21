@@ -59,7 +59,7 @@ Contrast the developer experience for the `type` attribute (for `<input>` elemen
 
 To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts a large swath of ARIA content attributes to be enumerated. Doing so will have many benefits including:
 * **Easier authoring**: Authors benefit from normalized, spec-defined values for attributes that better align with HTML's reflection framework.
-* **Validation and error handling**: Browsers normalize invalid and missing values to defaults instead of arbitrary strings.
+* **Validation and error handling**: Browsers normalize invalid and missing values to known defaults.
 * **Feature detection**: Developers and user agent implementors can reliably check for supported keywords, and easily provide fallback behavior (e.g., a new `diagonal` value for `aria-orientation` would return either `diagonal` or the invalid value default).
 * **Spec alignment and interoperability**: Ensure all browsers handle values the same way.
 * **Support accessibility**: Supports greater flexibility for accessibility APIs that handle validation downstream.
