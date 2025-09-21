@@ -29,7 +29,7 @@ console.log(input.type)                  // "text", IDL attribute value (and inv
 
 This example demonstrates one of the primary advantages of IDL attributes, which is attribute validation. For the `type` attribute, when its value is invalid, the browser falls back to a value of `text` (i.e., invalid value default0); the value `text` is also used when the `type` attribute is missing (i.e., missing value default).
 
-# Improving ARIA IDL
+# Motivation for Improving ARIA IDL
 
 Each ARIA IDL attribute reflects as one of the following three types:
 - **Nullable `FrozenArray<Element>?`** - E.g., `ariaActiveDescendantElement`
