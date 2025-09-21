@@ -93,7 +93,7 @@ The following ARIA attributes will be updated other be enumerated:
 
 Here's a table for all the updated attributes, with keyboard, states, and missing/invalid default states:
 
-<table style="border-collapse: collapse; border: 1px solid black;">
+<table style="border-collapse: collapse; border: 1px solid black; width: 100%">
   <thead>
     <tr>
       <th style="border: 1px solid black; padding: 4px;">Content Attribute</th>
