@@ -20,7 +20,7 @@ Content attributes are simply strings set in the HTML markup, or using the `setA
 <input id="my-input" type="foo">
 ...
 <script>
-var input = document.getElementById("my-input");
+let input = document.getElementById("my-input");
 
 console.log(input.getAttribute("type"))  // "foo", content attribute value
 console.log(input.type)                  // "text", IDL attribute value (and invalid value default)
@@ -48,7 +48,7 @@ However, like `<input>`'s `type` attribute, a large set of ARIA content attribut
 <button id="my-button" aria-pressed="blah">
 ...
 <script>
-var button = document.getElementById("my-button");
+let button = document.getElementById("my-button");
 
 console.log(button.getAttribute("aria-pressed"))  // "blah", content attribute value
 console.log(button.ariaPressed)                   // "blah", IDL attribute value
