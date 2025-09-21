@@ -64,6 +64,7 @@ To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484)
 * **Spec alignment and interoperability**: Ensure all browsers handle values the same way.
 * **Support accessibility**: Supports greater flexibility for accessibility APIs that handle validation downstream.
 * **More exhaustive testing via [WPT](https://web-platform-tests.org)**: A closed set of valid/invalid keywords enables complete test coverage.
+* **Support future ARIA spec work**: New ARIA content attributes will benefit from clear direction in IDL behavior.
 
 The following ARIA attributes will be updated other be enumerated:
 * aria-atomic
