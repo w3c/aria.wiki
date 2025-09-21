@@ -93,7 +93,7 @@ The following ARIA attributes will be updated other be enumerated:
 
 Here's a table for all the updated attributes, with keyboard, states, and missing/invalid default states:
 
-<table style="border-collapse: collapse; border: 1px solid black; table-layout: fixed;">
+<table style="border-collapse: collapse; border: 1px solid black; table-layout: fixed; width: 1200px;">
   <thead>
     <tr>
       <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Content Attribute</th>
@@ -101,7 +101,7 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
       <th style="border: 1px solid black; padding: 6px; min-width: 220px;">Keywords → States</th>
       <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Missing Value Default</th>
       <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Invalid Value Default</th>
-      <th style="border: 1px solid black; padding: 6px; min-width: 260px;">Notes</th>
+      <th style="border: 1px solid black; padding: 6px; min-width: 320px;">Notes</th>
     </tr>
   </thead>
   <tbody>
