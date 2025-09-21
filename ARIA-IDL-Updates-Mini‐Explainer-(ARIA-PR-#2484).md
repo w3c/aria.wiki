@@ -67,7 +67,7 @@ To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484)
 * **More exhaustive testing via [WPT](https://web-platform-tests.org)**: A closed set of valid/invalid keywords enables complete test coverage.
 * **Support future ARIA spec work**: New ARIA content attributes will benefit from clear direction in IDL behavior.
 
-The following ARIA attributes will be updated other be enumerated:
+The following ARIA attributes are now enumerated:
 * aria-atomic
 * aria-autocomplete
 * aria-busy
@@ -91,7 +91,7 @@ The following ARIA attributes will be updated other be enumerated:
 
 # Enumerated ARIA Attribute Definitions
 
-Here's a table for all the updated attributes, with keyboard, states, and missing/invalid default states:
+Here's a table for all the updated attributes, with keyword, states, and missing/invalid default states:
 
 <table style="border-collapse: collapse; border: 1px solid black; table-layout: auto; width: auto;">
   <thead>
@@ -149,9 +149,9 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
         "false" → False<br>
         "mixed" → Mixed<br>
       </td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined (null)</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 4px;"><code>aria-current</code></td>
@@ -167,7 +167,7 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
       </td>
       <td style="border: 1px solid black; padding: 4px;">False</td>
       <td style="border: 1px solid black; padding: 4px;">True</td>
-      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined (null)</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 4px;"><code>aria-disabled</code></td>
@@ -187,9 +187,9 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
         "true" → True<br>
         "false" → False<br>
       </td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined (null)</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 4px;"><code>aria-haspopup</code></td>
@@ -283,9 +283,9 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
         "horizontal" → Horizontal<br>
         "vertical" → Vertical<br>
       </td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined (null)</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 4px;"><code>aria-pressed</code></td>
@@ -295,9 +295,9 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
         "false" → False<br>
         "mixed" → Mixed<br>
       </td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined (null)</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 4px;"><code>aria-readonly</code></td>
@@ -328,9 +328,9 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
         "true" → True<br>
         "false" → False<br>
       </td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
-      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined (null)</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined (null)</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 4px;"><code>aria-sort</code></td>
@@ -358,7 +358,15 @@ For example, `<button disabled="">` evaluates to `true` for the `disabled` IDL a
 
 ## How is the "undefined" string being treated for enumerated ARIA attributes? Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
 
-See the new section in the PR titled "Relationship Between the Undefined State and "undefined" String Value". 
+When the following ARIA attributes are assigned a literal string value of "undefined", they map to values that align with ARIA spec and the intent of authors:
+* `aria-checked` ("undefined" maps to null)
+* `aria-expanded` ("undefined" maps to null)
+* `aria-hidden` ("undefined" maps to False state)
+* `aria-orientation` ("undefined" maps to null)
+* `aria-pressed` ("undefined" maps to null)
+* `aria-selected` ("undefined" maps to null) 
+
+For more details, please see the new section in the PR titled "Relationship Between the Undefined State and "undefined" String Value". 
 
 ## What is the purpose of a "canonical keyword"?
 
