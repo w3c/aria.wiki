@@ -365,7 +365,7 @@ When the following ARIA attributes are assigned a literal string value of "undef
 * `aria-pressed`: "undefined" maps to Undefined state (null)
 * `aria-selected`: "undefined" maps to Undefined state (null)
 
-For more details, please see the new section in the PR titled "Relationship Between the Undefined State and "undefined" String Value". 
+For more details, please see the new section in [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) titled "Relationship Between the Undefined State and "undefined" String Value". 
 
 ## What is the purpose of a "canonical keyword"?
 
