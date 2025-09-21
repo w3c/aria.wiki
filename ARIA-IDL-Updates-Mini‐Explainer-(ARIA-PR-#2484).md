@@ -1,8 +1,8 @@
 This is a mini-explainer for: https://github.com/w3c/aria/pull/2484.
 
-# Purpose of IDL
+# Purpose of Web IDL
 
-Interface Definition Language (IDL), its purpose and ARIA's IDL is thoroughly documented here: https://github.com/w3c/aria/blob/main/documentation/aria-idl.md.
+Web Interface Definition Language (IDL), its purpose and ARIA's Web IDL is thoroughly documented here: https://github.com/w3c/aria/blob/main/documentation/aria-idl.md.
 
 Essentially, IDL defines the interfaces and APIs implemented in browsers which includes attributes. ARIA (and HTML) attributes have two aspects that represent the same thing:
 - The **content attribute** which is found in HTML markup, e.g., `<button aria-current>`
