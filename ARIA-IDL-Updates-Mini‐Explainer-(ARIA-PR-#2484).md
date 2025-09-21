@@ -101,7 +101,7 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
       <th style="border: 1px solid black; padding: 4px;">Keywords → States</th>
       <th style="border: 1px solid black; padding: 4px;">Missing Value Default</th>
       <th style="border: 1px solid black; padding: 4px;">Invalid Value Default</th>
-      <th style="border: 1px solid black; padding: 4px;">Notes</th>
+      <th style="border: 1px solid black; padding: 4px; min-width: 200px;">Notes</th>
     </tr>
   </thead>
   <tbody>
