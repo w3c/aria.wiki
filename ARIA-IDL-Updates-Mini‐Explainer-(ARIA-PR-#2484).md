@@ -62,7 +62,7 @@ Conversely, the HTML spec defines attributes like [`type`](https://html.spec.wha
 - Support accessibility - Invalid string assignments map to a defined fallback, preventing AT from receiving junk values.
 - More exhaustive testing via WPT
 
-For these reasons, any ARIA attributes like `type` (for <input>) should be migrated to enumerated. The following ARIA attributes meet this criteria:
+For these reasons, any ARIA attributes like `type` (for `<input>`) should be migrated to enumerated. The following ARIA attributes meet this criteria:
 * aria-atomic
 * aria-autocomplete
 * aria-busy
