@@ -372,23 +372,23 @@ Ensuring that attributes reflect as the best possible type is beneficial for aut
 
 Although changing the IDL type of numeric ARIA attributes (such as `DOMString?` to `long`) is not possible due to webcompat, the ARIA WG could explore providing numeric IDL counterparts to existing numeric attributes. For example:
 
-| Content Attribute | IDL Attribute        | Type         |
-|-------------------|----------------------|--------------|
-| `aria-colcount`   | `ariaColCount`       | DOMString?   |
-|                   | 🆕 `ariaColCountNumeric` | Long         |
-| `aria-colindex`   | `ariaColIndex`       | DOMString?   |
-|                   | 🆕 `ariaColIndexNumeric` | Unsigned Long |
-| `aria-colspan`    | `ariaColSpan`        | DOMString?   |
-|                   | 🆕 `ariaColSpanNumeric`  | Unsigned Long |
-| `aria-level`      | `ariaLevel`          | DOMString?   |
-|                   | 🆕 `ariaLevelNumeric`   | Unsigned Long |
-| `aria-posinset`   | `ariaPosInSet`       | DOMString?   |
-|                   | 🆕 `ariaPosInSetNumeric` | Unsigned Long |
-| `aria-rowcount`   | `ariaRowCount`       | DOMString?   |
-|                   | 🆕 `ariaRowCountNumeric` | Long         |
-| `aria-rowindex`   | `ariaRowIndex`       | DOMString?   |
-|                   | 🆕 `ariaRowIndexNumeric` | Long         |
-| `aria-rowspan`    | `ariaRowSpan`        | DOMString?   |
-|                   | 🆕 `ariaRowSpanNumeric`  | Long         |
-| `aria-setsize`    | `ariaSetSize`        | DOMString?   |
-|                   | 🆕 `ariaSetSizeNumeric`  | Long         |
+| Content Attribute | IDL Attribute        | Type           |
+|-------------------|----------------------|----------------|
+| `aria-colcount`   | `ariaColCount`       | `DOMString?`   |
+|                   | 🆕 `ariaColCountNumeric` | `Long`         |
+| `aria-colindex`   | `ariaColIndex`       | `DOMString?`   |
+|                   | 🆕 `ariaColIndexNumeric` | `Unsigned Long` |
+| `aria-colspan`    | `ariaColSpan`        | `DOMString?`   |
+|                   | 🆕 `ariaColSpanNumeric`  | `Unsigned Long` |
+| `aria-level`      | `ariaLevel`          | `DOMString?`   |
+|                   | 🆕 `ariaLevelNumeric`   | `Unsigned Long` |
+| `aria-posinset`   | `ariaPosInSet`       | `DOMString?`   |
+|                   | 🆕 `ariaPosInSetNumeric` | `Unsigned Long` |
+| `aria-rowcount`   | `ariaRowCount`       | `DOMString?`   |
+|                   | 🆕 `ariaRowCountNumeric` | `Long`         |
+| `aria-rowindex`   | `ariaRowIndex`       | `DOMString?`   |
+|                   | 🆕 `ariaRowIndexNumeric` | `Long`         |
+| `aria-rowspan`    | `ariaRowSpan`        | `DOMString?`   |
+|                   | 🆕 `ariaRowSpanNumeric`  | `Long`         |
+| `aria-setsize`    | `ariaSetSize`        | `DOMString?`   |
+|                   | 🆕 `ariaSetSizeNumeric`  | `Long`         |
