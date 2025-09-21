@@ -369,7 +369,7 @@ For more details, please see the new section in [ARIA PR #2484](https://github.c
 
 ## What is the purpose of a "canonical keyword"?
 
-Where multiple keywords map to a single state, the canonical keyword is the keyword that is returned for reflection purposes. For example, if an enumerated attribute maps "false" and the empty string to the False state, the canonical keyword would likely be "false".
+Where multiple keywords map to a single state, the canonical keyword is the keyword that is returned for reflection purposes. For example, if an enumerated attribute maps the keywords "false" and the empty string to the False state, the canonical keyword would likely be "false".
 
 See HTML [Keywords and enumerated attributes](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes).
 
