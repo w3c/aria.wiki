@@ -34,6 +34,21 @@ Each ARIA IDL attribute reflects as one of the following three types:
 - **Nullable `Element?`** - E.g., `ariaLabelledByElements`, `ariaDescribedByElements`
 - **Nullable `DOMString?`** - E.g., `ariaCurrent`, `ariaChecked`, `ariaHidden`, `ariaLabel`, `ariaPressed`, `ariaSort`
 
-ARIA IDL attributes that reflect as `FrozenArray<Element>?` and `Element?` behave without issue in IDL.
+ARIA IDL attributes that reflect as `FrozenArray<Element>?` and `Element?` behave without issue in IDL. However, taking a closer look at ARIA IDL attributes that currently reflect as `DOMString?`: this means that the IDL attribute reflects either a null value (a content attribute's absence), or the string value of the corresponding content attribute. This is OK for attributes such as `aria-label` where the IDL attribute simply string-reflects (e.g., `<button aria-label="my accessible button">`). 
 
-However, taking a closer look at ARIA IDL attributes that currently reflect as `DOMString?`: this means that the IDL attribute reflects either a null value, or the string value of the corresponding content attribute. This is OK for attributes such as aria-label where the IDL attribute simply reflects its content attribute value (e.g., `<button aria-label="my accessible button">`). However, a large set of ARIA attributes have predefined, legal values that correspond to unique states. For example, `aria-checked` supports the following values: `true`, `false`, `mixed`.
+However, a large set of ARIA content attributes have a predefined set of values that correspond to unique states. For example, `aria-checked` supports `true`, `false`, `mixed`. These types of ARIA attributes also string-reflect in IDL, e.g.,:
+
+```html
+// example HTML file
+
+<button id="my-button" aria-pressed="blah">
+...
+<script>
+var button = document.getElementById("my-button");
+
+console.log(button.getAttribute("aria-pressed"))  // "blah", content attribute value
+console.log(button.ariaPressed)                   // "blah", IDL attribute value
+</script>
+```
+
+Note that the browser isn't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the aforementioned HTML `type` attribute. This is because HTML spec defines attributes like `[type](https://html.spec.whatwg.org/#attr-input-type)` as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), and enumerated attributes have keywords, state and missing/invalid value defaults. 
