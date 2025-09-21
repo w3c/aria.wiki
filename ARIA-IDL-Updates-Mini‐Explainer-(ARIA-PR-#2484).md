@@ -93,15 +93,15 @@ The following ARIA attributes will be updated other be enumerated:
 
 Here's a table for all the updated attributes, with keyboard, states, and missing/invalid default states:
 
-<table style="border-collapse: collapse; border: 1px solid black; table-layout: fixed; width: 1200px;">
+<table style="border-collapse: collapse; border: 1px solid black; table-layout: auto; width: auto;">
   <thead>
     <tr>
-      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Content Attribute</th>
-      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">IDL Attribute</th>
-      <th style="border: 1px solid black; padding: 6px; min-width: 220px;">Keywords → States</th>
-      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Missing Value Default</th>
-      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Invalid Value Default</th>
-      <th style="border: 1px solid black; padding: 6px; min-width: 250px;">Notes</th>
+      <th style="border: 1px solid black; padding: 8px;">Content Attribute</th>
+      <th style="border: 1px solid black; padding: 8px;">IDL Attribute</th>
+      <th style="border: 1px solid black; padding: 8px;">Keywords → States</th>
+      <th style="border: 1px solid black; padding: 8px;">Missing Value Default</th>
+      <th style="border: 1px solid black; padding: 8px;">Invalid Value Default</th>
+      <th style="border: 1px solid black; padding: 8px; min-width: 220px;">Notes</th>
     </tr>
   </thead>
   <tbody>
