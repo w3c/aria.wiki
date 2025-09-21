@@ -135,7 +135,6 @@ Here's a table for all the updated attributes, with keyword, states, and missing
       <td style="border: 1px solid black; padding: 4px;">
         "true" → True<br>
         "false" → False<br>
-        "" → False
       </td>
       <td style="border: 1px solid black; padding: 4px;">False</td>
       <td style="border: 1px solid black; padding: 4px;">False</td>
