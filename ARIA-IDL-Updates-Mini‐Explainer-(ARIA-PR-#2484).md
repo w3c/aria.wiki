@@ -1,4 +1,4 @@
-This is a mini-explainer for: https://github.com/w3c/aria/pull/2484.
+This is a mini-explainer for: [ARIA PR #2484](https://github.com/w3c/aria/pull/2484).
 
 # Purpose of Web IDL
 
@@ -27,7 +27,7 @@ console.log(input.type)                  // "text", IDL attribute value (and inv
 </script>
 ```
 
-This example demonstrates one of the primary advantages of IDL attributes, which is attribute validation. In this case, when the `type` attribute is invalid, the browser falls back to a value of `text`; the value `text` is also used when the `type` attribute is missing.
+This example demonstrates one of the primary advantages of IDL attributes, which is attribute validation. For the `type` attribute, when its value is invalid, the browser falls back to a value of `text` (i.e., invalid value default0); the value `text` is also used when the `type` attribute is missing (i.e., missing value default).
 
 # Improving ARIA IDL
 
@@ -36,9 +36,11 @@ Each ARIA IDL attribute reflects as one of the following three types:
 - **Nullable `Element?`** - E.g., `ariaLabelledByElements`, `ariaDescribedByElements`
 - **Nullable `DOMString?`** - E.g., `ariaCurrent`, `ariaChecked`, `ariaHidden`, `ariaLabel`, `ariaPressed`, `ariaSort`
 
-ARIA IDL attributes that reflect as `FrozenArray<Element>?` and `Element?` behave without issue in IDL. However, taking a closer look at ARIA IDL attributes that currently reflect as `DOMString?`: this means that the IDL attribute reflects either a null value (a content attribute's absence), or the string value of the corresponding content attribute. This is OK for attributes such as `aria-label` where the IDL attribute simply string-reflects (e.g., `<button aria-label="my accessible button">`). 
+ARIA IDL attributes that reflect as `FrozenArray<Element>?` and `Element?` behave without issue in IDL. 
 
-However, a large set of ARIA content attributes have a predefined set of values that correspond to unique states. For example, `aria-checked` supports `true`, `false`, `mixed`. These types of ARIA attributes also currently string-reflect in IDL, e.g.,:
+However, taking a closer look at the vast majority of ARIA IDL attributes that currently reflect as `DOMString?`: this means that the IDL attribute reflects either a null value (a content attribute's absence), or the string value of the corresponding content attribute. This is OK for attributes such as `aria-label` where the IDL attribute simply string-reflects (e.g., `<button aria-label="my accessible button">`). 
+
+However, like `<input>`'s `type` attribute, a large set of ARIA content attributes have a predefined set of values that correspond to unique states. For example, `aria-checked` supports `true`, `false`, `mixed`. These types of ARIA attributes also currently string-reflect in browsers, e.g.,:
 
 ```html
 // example HTML file
@@ -53,18 +55,17 @@ console.log(button.ariaPressed)                   // "blah", IDL attribute value
 </script>
 ```
 
-Contrast the current JavaScript experience of the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes, that should behave like the `type` attribute, aren't formally defined as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), with predefined, browser-enforced keywords, states and missing/invalid value defaults. 
+Contrast the current JavaScript experience of the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes that reflect as `DOMString?`, and that should behave like the `type` attribute, aren't formally defined as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes) per HTML spec with predefined, JavaScript-enforced keywords, states and missing/invalid value defaults.
 
-Conversely, the HTML spec defines attributes like [`type`](https://html.spec.whatwg.org/#attr-input-type) as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), and enumerated attributes have keywords, state and missing/invalid value defaults. Enumerated attributes have several benefits:
-- Validation and error handling
-- Feature detection
-- Type safety 
-- Easier authoring and predictability
-- Spec alignment and interoperability
-- Support accessibility - Invalid string assignments map to a defined fallback, preventing AT from receiving junk values.
-- More exhaustive testing via WPT
+To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts a large swath of ARIA content attributes to be enumerated. Doing so will have many benefits including:
+* **Easier authoring**: Authors benefit from normalized, spec-defined values for attributes that align with HTML's treatment and usage of enumerated attributes.
+* **Validation and error handling**: Browsers normalize invalid and missing values to defaults instead of arbitrary strings.
+* **Feature detection**: Developers and user agent implementors can reliably check for supported keywords, and easily provide fallback behavior (e.g., a new `diagonal` value for `aria-orientation` would return either `diagonal` or the invalid value default).
+* **Spec alignment and interoperability**: Ensure all browsers handle values the same way.
+* **Support accessibility**: Supports greater flexibility for accessibility APIs that handle validation downstream.
+* **More exhaustive testing via [WPT](https://web-platform-tests.org)**: A closed set of valid/invalid keywords enables complete test coverage.
 
-For these reasons, any ARIA attributes like `type` (for `<input>`) should be migrated to enumerated. The following ARIA attributes meet this criteria:
+The following ARIA attributes will be converted to enumerated:
 * aria-atomic
 * aria-autocomplete
 * aria-busy
