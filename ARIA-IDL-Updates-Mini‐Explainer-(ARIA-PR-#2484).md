@@ -51,7 +51,7 @@ console.log(button.ariaPressed)                   // "blah", IDL attribute value
 </script>
 ```
 
-Contrast the current JavaScript experience of the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the aforementioned HTML `type` attribute. This is because these attributes aren't defined as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), with predefined, browser-enforced keywords, states and missing/invalid value defaults. 
+Contrast the current JavaScript experience of the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes, that should behave like the `type` attribute, aren't formally defined as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), with predefined, browser-enforced keywords, states and missing/invalid value defaults. 
 
 Conversely, the HTML spec defines attributes like [`type`](https://html.spec.whatwg.org/#attr-input-type) as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), and enumerated attributes have keywords, state and missing/invalid value defaults. 
 
