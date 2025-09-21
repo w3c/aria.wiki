@@ -351,7 +351,7 @@ Here's a table for all the updated attributes, with keyword, states, and missing
 
 ## How is the empty string being treated for enumerated ARIA attributes?
 
-Some attributes allow an empty string assignment which can map to a False state ("false") or Undefined (null). Note that enumerated ARIA content attributes with "true"/"false" as keywords are boolean-like but do not behave the same way as HTML [boolean attributes](https://html.spec.whatwg.org/#boolean-attributes).
+Some attributes allow an empty string assignment which can map to a False state ("false") or Undefined state (null). Note that enumerated ARIA content attributes with "true"/"false" as keywords are boolean-like but do not behave the same way as HTML [boolean attributes](https://html.spec.whatwg.org/#boolean-attributes).
 
 For example, `<button disabled="">` evaluates to `true` for the `disabled` IDL attribute, whereas `<button aria-disabled="">` evaluates to "false" for the `ariaDisabled` IDL attribute.
 
