@@ -1,6 +1,6 @@
 This is a mini-explainer for: [ARIA PR #2484](https://github.com/w3c/aria/pull/2484).
 
-# Purpose of Web IDL
+# Purpose of WebIDL
 
 Web Interface Definition Language (IDL), its purpose and ARIA's Web IDL is thoroughly documented here: https://github.com/w3c/aria/blob/main/documentation/aria-idl.md.
 
@@ -57,17 +57,7 @@ console.log(button.ariaPressed)                   // "blah", IDL attribute value
 
 Contrast the developer experience for the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes that reflect as `DOMString?`, and that should behave like the `type` attribute, aren't defined as [enumerated attributes](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes) per HTML spec with predefined, JavaScript-enforced keywords, states and missing/invalid value defaults.
 
-To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts a large swath of ARIA content attributes to be enumerated. Doing so will have many benefits including:
-* **Easier authoring**: Authors benefit from normalized, spec-defined values for attributes that better align with HTML's reflection framework.
-* **Validation and error handling**: Browsers normalize invalid and missing values to known defaults.
-* **Feature detection**: Developers and user agent implementors can reliably check for supported keywords, and easily provide fallback behavior (e.g., a new `diagonal` value for `aria-orientation` would return either `diagonal` or the invalid value default).
-* **Spec alignment and interoperability**: Ensure all browsers handle values the same way.
-* **Support accessibility**: Support greater flexibility for accessibility APIs that handle validation downstream.
-* **Reduce ambiguity around "undefined"**: Clarify what happens for "undefined" literal string value assignment, as opposed to an Undefined state (i.e., null).
-* **More exhaustive testing via [WPT](https://web-platform-tests.org)**: Enables complete test coverage with known permissible values.
-* **Support future ARIA spec work**: New ARIA content attributes will benefit from clear direction in IDL behavior.
-
-Thus, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts the following ARIA content attributes to enumerated:
+To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts a large swath of ARIA content attributes to be enumerated:
 * aria-atomic
 * aria-autocomplete
 * aria-busy
@@ -88,6 +78,16 @@ Thus, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts the follow
 * aria-required
 * aria-selected
 * aria-sort
+
+Doing so will have many benefits including:
+* **Easier authoring**: Authors benefit from normalized, spec-defined values for attributes that better align with HTML's reflection framework.
+* **Validation and error handling**: Browsers normalize invalid and missing values to known defaults.
+* **Feature detection**: Developers and user agent implementors can reliably check for supported keywords, and easily provide fallback behavior (e.g., a new `diagonal` value for `aria-orientation` would return either `diagonal` or the invalid value default).
+* **Spec alignment and interoperability**: Ensure all browsers handle values the same way.
+* **Support accessibility**: Support greater flexibility for accessibility APIs that handle validation downstream.
+* **Reduce ambiguity around "undefined"**: Clarify what happens for "undefined" literal string value assignment, as opposed to an Undefined state (i.e., null).
+* **More exhaustive testing via [WPT](https://web-platform-tests.org)**: Enables complete test coverage with known permissible values.
+* **Support future ARIA spec work**: New ARIA content attributes will benefit from clear direction in IDL behavior.
 
 # Enumerated ARIA Attribute Definitions
 
