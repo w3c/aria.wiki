@@ -67,7 +67,7 @@ To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484)
 * **More exhaustive testing via [WPT](https://web-platform-tests.org)**: Enables complete test coverage with known permissible values.
 * **Support future ARIA spec work**: New ARIA content attributes will benefit from clear direction in IDL behavior.
 
-The following ARIA attributes are now enumerated:
+Thus, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts the following ARIA content attributes to enumerated:
 * aria-atomic
 * aria-autocomplete
 * aria-busy
