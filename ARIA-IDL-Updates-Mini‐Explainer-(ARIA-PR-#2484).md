@@ -51,4 +51,28 @@ console.log(button.ariaPressed)                   // "blah", IDL attribute value
 </script>
 ```
 
-Note that the browser isn't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the aforementioned HTML `type` attribute. This is because HTML spec defines attributes like `[type](https://html.spec.whatwg.org/#attr-input-type)` as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), and enumerated attributes have keywords, state and missing/invalid value defaults. 
+Contrast the current JavaScript experience of the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the aforementioned HTML `type` attribute. This is because these attributes aren't defined as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), with predefined, browser-enforced keywords, states and missing/invalid value defaults. 
+
+Conversely, the HTML spec defines attributes like [`type`](https://html.spec.whatwg.org/#attr-input-type) as [enumerated](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes), and enumerated attributes have keywords, state and missing/invalid value defaults. 
+
+The following ARIA attributes may be mistaken as enumerated attributes, but are not currently defined as such in ARIA spec:
+* aria-atomic
+* aria-autocomplete
+* aria-busy
+* aria-checked
+* aria-current
+* aria-disabled
+* aria-expanded
+* aria-haspopup
+* aria-hidden
+* aria-invalid
+* aria-live
+* aria-modal
+* aria-multiline
+* aria-multiselectable
+* aria-orientation
+* aria-pressed
+* aria-readonly
+* aria-required
+* aria-selected
+* aria-sort
