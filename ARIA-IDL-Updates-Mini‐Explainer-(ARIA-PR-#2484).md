@@ -102,10 +102,11 @@ TBD.
 
 TBD.
 
-## How is the empty string being treated for enumerated ARIA attributes?
+
+## What is the purpose of a "canonical keyword"?
 
 TBD.
 
-## What is the purpose of a "canonical keyword"?
+## What about ARIA content attributes that are numeric? Is the ARIA spec making changes to such attributes, and how should they reflect?
 
 TBD.
