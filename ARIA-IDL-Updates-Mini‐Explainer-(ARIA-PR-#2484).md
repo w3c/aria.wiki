@@ -83,3 +83,21 @@ For these reasons, any ARIA attributes like `type` (for <input>) should be migra
 * aria-required
 * aria-selected
 * aria-sort
+
+# Enumerated ARIA Attribute Definitions
+
+Here's a table for all the updated attributes, with keyboard, states, and missing/invalid defaults:
+
+# FAQs
+
+## How is the empty string being treated for enumerated ARIA attributes?
+
+
+## How is the "undefined" string being treated for enumerated ARIA attributes? Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
+
+## Some attributes appear to have different missing and invalid value defaults. Why?
+
+
+## How is the empty string being treated for enumerated ARIA attributes?
+
+## What is the purpose of a "canonical keyword"?
