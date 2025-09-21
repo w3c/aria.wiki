@@ -91,30 +91,31 @@ The following ARIA attributes will be updated other be enumerated:
 
 # Enumerated ARIA Attribute Definitions
 
-Here's a table for all the updated attributes, with keyboard, states, and missing/invalid defaults:
+Here's a table for all the updated attributes, with keyboard, states, and missing/invalid default states:
 
-| Content Attribute   | IDL Attribute   | Keywords | States | Notes |
-|---------------------|-----------------|----------|--------|-------|
-| aria-atomic         | ariaAtomic      |          |        |       |
-| aria-autocomplete   | ariaAutoComplete|          |        |       |
-| aria-busy           | ariaBusy        |          |        |       |
-| aria-checked        | ariaChecked     |          |        |       |
-| aria-current        | ariaCurrent     |          |        |       |
-| aria-disabled       | ariaDisabled    |          |        |       |
-| aria-expanded       | ariaExpanded    |          |        |       |
-| aria-haspopup       | ariaHasPopup    |          |        |       |
-| aria-hidden         | ariaHidden      |          |        |       |
-| aria-invalid        | ariaInvalid     |          |        |       |
-| aria-live           | ariaLive        |          |        |       |
-| aria-modal          | ariaModal       |          |        |       |
-| aria-multiline      | ariaMultiLine   |          |        |       |
-| aria-multiselectable| ariaMultiSelectable |      |        |       |
-| aria-orientation    | ariaOrientation |          |        |       |
-| aria-pressed        | ariaPressed     |          |        |       |
-| aria-readonly       | ariaReadOnly    |          |        |       |
-| aria-required       | ariaRequired    |          |        |       |
-| aria-selected       | ariaSelected    |          |        |       |
-| aria-sort           | ariaSort        |          |        |       |
+| Content Attribute    | IDL Attribute       | Keywords | States | Missing Value Default | Invalid Value Default | Notes |
+|:----:                | :----:              | :----:   | :----:  | :----:     | :----:  | :----: |
+| aria-atomic         | ariaAtomic          | "true", "false", "" | True, False | null | False       | "" maps to False |
+| aria-autocomplete   | ariaAutoComplete    | "inline", "list", "both", "none" | Inline, List, Both, None | None | None |       |
+| aria-busy           | ariaBusy            |          |        |                       |                       |       |
+| aria-checked        | ariaChecked         |          |        |                       |                       |       |
+| aria-current        | ariaCurrent         |          |        |                       |                       |       |
+| aria-disabled       | ariaDisabled        |          |        |                       |                       |       |
+| aria-expanded       | ariaExpanded        |          |        |                       |                       |       |
+| aria-haspopup       | ariaHasPopup        |          |        |                       |                       |       |
+| aria-hidden         | ariaHidden          |          |        |                       |                       |       |
+| aria-invalid        | ariaInvalid         |          |        |                       |                       |       |
+| aria-live           | ariaLive            |          |        |                       |                       |       |
+| aria-modal          | ariaModal           |          |        |                       |                       |       |
+| aria-multiline      | ariaMultiLine       |          |        |                       |                       |       |
+| aria-multiselectable| ariaMultiSelectable |          |        |                       |                       |       |
+| aria-orientation    | ariaOrientation     |          |        |                       |                       |       |
+| aria-pressed        | ariaPressed         |          |        |                       |                       |       |
+| aria-readonly       | ariaReadOnly        |          |        |                       |                       |       |
+| aria-required       | ariaRequired        |          |        |                       |                       |       |
+| aria-selected       | ariaSelected        |          |        |                       |                       |       |
+| aria-sort           | ariaSort            |          |        |                       |                       |       |
+
 
 # FAQs
 
