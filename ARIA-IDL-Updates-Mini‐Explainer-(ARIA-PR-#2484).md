@@ -58,7 +58,7 @@ console.log(button.ariaPressed)                   // "blah", IDL attribute value
 Contrast the developer experience for the `type` attribute (for `<input>` elements) with the `ariaPressed` attribute. Notably, browsers aren't currently doing any validation of ARIA IDL `DOMString?` attributes, unlike the HTML `type` attribute. This is because many ARIA content attributes that reflect as `DOMString?`, and that should behave like the `type` attribute, aren't defined as [enumerated attributes](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes) per HTML spec with predefined, JavaScript-enforced keywords, states and missing/invalid value defaults.
 
 To improve ARIA's WebIDL, [ARIA PR #2484](https://github.com/w3c/aria/pull/2484) converts a large swath of ARIA content attributes to be enumerated. Doing so will have many benefits including:
-* **Easier authoring**: Authors benefit from normalized, spec-defined values for attributes that align with HTML's treatment and usage of enumerated attributes.
+* **Easier authoring**: Authors benefit from normalized, spec-defined values for attributes that better align with HTML's reflection framework.
 * **Validation and error handling**: Browsers normalize invalid and missing values to defaults instead of arbitrary strings.
 * **Feature detection**: Developers and user agent implementors can reliably check for supported keywords, and easily provide fallback behavior (e.g., a new `diagonal` value for `aria-orientation` would return either `diagonal` or the invalid value default).
 * **Spec alignment and interoperability**: Ensure all browsers handle values the same way.
