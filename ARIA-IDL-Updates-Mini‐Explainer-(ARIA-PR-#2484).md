@@ -92,12 +92,20 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
 
 ## How is the empty string being treated for enumerated ARIA attributes?
 
+TBD.
 
 ## How is the "undefined" string being treated for enumerated ARIA attributes? Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
 
+TBD.
+
 ## Some attributes appear to have different missing and invalid value defaults. Why?
 
+TBD.
 
 ## How is the empty string being treated for enumerated ARIA attributes?
 
+TBD.
+
 ## What is the purpose of a "canonical keyword"?
+
+TBD.
