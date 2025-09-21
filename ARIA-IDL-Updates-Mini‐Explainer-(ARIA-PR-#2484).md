@@ -352,25 +352,43 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
 
 ## How is the empty string being treated for enumerated ARIA attributes?
 
-TBD.
+Some attributes allow an empty string assignment which can map to a False state ("false") or Undefined (null). Note that enumerated ARIA content attributes with "true"/"false" as keywords are boolean-like but do not behave the same way as HTML [boolean attributes](https://html.spec.whatwg.org/#boolean-attributes).
 
-## How is the "undefined" string being treated for enumerated ARIA attributes?
+For example, `<button disabled="">` evaluates to `true` for the `disabled` IDL attribute, whereas `<button aria-disabled="">` evaluates to "false" for the `ariaDisabled` IDL attribute.
 
-TBD.
+## How is the "undefined" string being treated for enumerated ARIA attributes? Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
 
-## Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
-
-TBD.
-
-## Some attributes appear to have different missing and invalid value defaults. Why?
-
-TBD.
-
+See the new section in the PR titled "Relationship Between the Undefined State and "undefined" String Value". 
 
 ## What is the purpose of a "canonical keyword"?
 
-TBD.
+Where multiple keywords map to a single state, the canonical keyword is the keyword that is returned for reflection purposes. For example, if an enumerated attribute maps "false" and the empty string to the False state, the canonical keyword would likely be "false".
 
-## What about ARIA content attributes that are numeric? Is the ARIA spec making changes to such attributes, and how should they reflect?
+See HTML [Keywords and enumerated attributes](https://html.spec.whatwg.org/#keywords-and-enumerated-attributes).
 
-TBD.
+## What about ARIA content attributes that are numeric? Should their IDL attributes be numeric rather than string-reflect?
+
+Ensuring that attributes reflect as the best possible type is beneficial for authors thus, a similar exercise could be performed for improving numeric ARIA attributes.
+
+Although changing the IDL type of numeric ARIA attributes (such as `DOMString?` to `long`) is not possible due to webcompat, the ARIA WG could explore providing numeric IDL counterparts to existing numeric attributes. For example:
+
+| Content Attribute | IDL Attribute        | Type         |
+|-------------------|----------------------|--------------|
+| `aria-colcount`   | `ariaColCount`       | DOMString?   |
+|                   | 🆕 `ariaColCountNumeric` | Long         |
+| `aria-colindex`   | `ariaColIndex`       | DOMString?   |
+|                   | 🆕 `ariaColIndexNumeric` | Unsigned Long |
+| `aria-colspan`    | `ariaColSpan`        | DOMString?   |
+|                   | 🆕 `ariaColSpanNumeric`  | Unsigned Long |
+| `aria-level`      | `ariaLevel`          | DOMString?   |
+|                   | 🆕 `ariaLevelNumeric`   | Unsigned Long |
+| `aria-posinset`   | `ariaPosInSet`       | DOMString?   |
+|                   | 🆕 `ariaPosInSetNumeric` | Unsigned Long |
+| `aria-rowcount`   | `ariaRowCount`       | DOMString?   |
+|                   | 🆕 `ariaRowCountNumeric` | Long         |
+| `aria-rowindex`   | `ariaRowIndex`       | DOMString?   |
+|                   | 🆕 `ariaRowIndexNumeric` | Long         |
+| `aria-rowspan`    | `ariaRowSpan`        | DOMString?   |
+|                   | 🆕 `ariaRowSpanNumeric`  | Long         |
+| `aria-setsize`    | `ariaSetSize`        | DOMString?   |
+|                   | 🆕 `ariaSetSizeNumeric`  | Long         |
