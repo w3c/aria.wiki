@@ -27,7 +27,7 @@ console.log(input.type)                  // "text", IDL attribute value (and inv
 </script>
 ```
 
-This example demonstrates one of the primary advantages of IDL attributes, which is attribute validation. For the `type` attribute, when its value is invalid, the browser falls back to a value of `text` (i.e., invalid value default0); the value `text` is also used when the `type` attribute is missing (i.e., missing value default).
+This example demonstrates one of the primary advantages of IDL attributes, which is attribute validation. For the `type` attribute, when its value is invalid, the browser falls back to a value of `text` (i.e., invalid value default); the value `text` is also used when the `type` attribute is missing (i.e., missing value default).
 
 # Motivation for Improving ARIA IDL
 
