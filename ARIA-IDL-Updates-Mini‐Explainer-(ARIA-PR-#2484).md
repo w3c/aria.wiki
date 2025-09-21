@@ -91,6 +91,29 @@ The following ARIA attributes will be updated other be enumerated:
 
 Here's a table for all the updated attributes, with keyboard, states, and missing/invalid defaults:
 
+| Content Attribute   | IDL Attribute   | Keywords | States | Notes |
+|---------------------|-----------------|----------|--------|-------|
+| aria-atomic         | ariaAtomic      |          |        |       |
+| aria-autocomplete   | ariaAutoComplete|          |        |       |
+| aria-busy           | ariaBusy        |          |        |       |
+| aria-checked        | ariaChecked     |          |        |       |
+| aria-current        | ariaCurrent     |          |        |       |
+| aria-disabled       | ariaDisabled    |          |        |       |
+| aria-expanded       | ariaExpanded    |          |        |       |
+| aria-haspopup       | ariaHasPopup    |          |        |       |
+| aria-hidden         | ariaHidden      |          |        |       |
+| aria-invalid        | ariaInvalid     |          |        |       |
+| aria-live           | ariaLive        |          |        |       |
+| aria-modal          | ariaModal       |          |        |       |
+| aria-multiline      | ariaMultiLine   |          |        |       |
+| aria-multiselectable| ariaMultiSelectable |      |        |       |
+| aria-orientation    | ariaOrientation |          |        |       |
+| aria-pressed        | ariaPressed     |          |        |       |
+| aria-readonly       | ariaReadOnly    |          |        |       |
+| aria-required       | ariaRequired    |          |        |       |
+| aria-selected       | ariaSelected    |          |        |       |
+| aria-sort           | ariaSort        |          |        |       |
+
 # FAQs
 
 ## How is the empty string being treated for enumerated ARIA attributes?
