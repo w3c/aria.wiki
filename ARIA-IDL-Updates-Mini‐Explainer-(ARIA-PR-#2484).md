@@ -96,12 +96,12 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
 <table style="border-collapse: collapse; border: 1px solid black;">
   <thead>
     <tr>
-      <th style="border: 1px solid black; padding: 4px;">Content Attribute</th>
-      <th style="border: 1px solid black; padding: 4px;">IDL Attribute</th>
-      <th style="border: 1px solid black; padding: 4px;">Keywords → States</th>
-      <th style="border: 1px solid black; padding: 4px;">Missing Value Default</th>
-      <th style="border: 1px solid black; padding: 4px;">Invalid Value Default</th>
-      <th style="border: 1px solid black; padding: 4px;">Notes</th>
+      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Content Attribute</th>
+      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">IDL Attribute</th>
+      <th style="border: 1px solid black; padding: 6px; min-width: 220px;">Keywords → States</th>
+      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Missing Value Default</th>
+      <th style="border: 1px solid black; padding: 6px; min-width: 160px;">Invalid Value Default</th>
+      <th style="border: 1px solid black; padding: 6px; min-width: 260px;">Notes</th>
     </tr>
   </thead>
   <tbody>
