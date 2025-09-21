@@ -26,3 +26,14 @@ console.log(input.getAttribute("type"))  // "foo", content attribute value
 console.log(input.type)                  // "text", IDL attribute value (and invalid value default)
 </script>
 ```
+
+# Improving ARIA IDL
+
+Each ARIA IDL attribute reflects as one of the following three types:
+- **Nullable `FrozenArray<Element>?`** - E.g., `ariaActiveDescendantElement`
+- **Nullable `Element?`** - E.g., `ariaLabelledByElements`, `ariaDescribedByElements`
+- **Nullable `DOMString?`** - E.g., `ariaCurrent`, `ariaChecked`, `ariaHidden`, `ariaLabel`, `ariaPressed`, `ariaSort`
+
+ARIA IDL attributes that reflect as `FrozenArray<Element>?` and `Element?` behave without issue in IDL.
+
+However, taking a closer look at ARIA IDL attributes that currently reflect as `DOMString?`: this means that the IDL attribute reflects either a null value, or the string value of the corresponding content attribute. This is OK for attributes such as aria-label where the IDL attribute simply reflects its content attribute value (e.g., `<button aria-label="my accessible button">`). However, a large set of ARIA attributes have predefined, legal values that correspond to unique states. For example, `aria-checked` supports the following values: `true`, `false`, `mixed`.
