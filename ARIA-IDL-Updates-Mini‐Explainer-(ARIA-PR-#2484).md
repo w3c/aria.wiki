@@ -93,29 +93,260 @@ The following ARIA attributes will be updated other be enumerated:
 
 Here's a table for all the updated attributes, with keyboard, states, and missing/invalid default states:
 
-| Content Attribute    | IDL Attribute       | Keywords | States | Missing Value Default | Invalid Value Default | Notes |
-|:----:                | :----:              | :----:   | :----:  | :----:     | :----:  | :----: |
-| aria-atomic         | ariaAtomic          | "true", "false", "" | True, False | null | False       | "" maps to False |
-| aria-autocomplete   | ariaAutoComplete    | "inline", "list", "both", "none" | Inline, List, Both, None | None | None |       |
-| aria-busy           | ariaBusy            |          |        |                       |                       |       |
-| aria-checked        | ariaChecked         |          |        |                       |                       |       |
-| aria-current        | ariaCurrent         |          |        |                       |                       |       |
-| aria-disabled       | ariaDisabled        |          |        |                       |                       |       |
-| aria-expanded       | ariaExpanded        |          |        |                       |                       |       |
-| aria-haspopup       | ariaHasPopup        |          |        |                       |                       |       |
-| aria-hidden         | ariaHidden          |          |        |                       |                       |       |
-| aria-invalid        | ariaInvalid         |          |        |                       |                       |       |
-| aria-live           | ariaLive            |          |        |                       |                       |       |
-| aria-modal          | ariaModal           |          |        |                       |                       |       |
-| aria-multiline      | ariaMultiLine       |          |        |                       |                       |       |
-| aria-multiselectable| ariaMultiSelectable |          |        |                       |                       |       |
-| aria-orientation    | ariaOrientation     |          |        |                       |                       |       |
-| aria-pressed        | ariaPressed         |          |        |                       |                       |       |
-| aria-readonly       | ariaReadOnly        |          |        |                       |                       |       |
-| aria-required       | ariaRequired        |          |        |                       |                       |       |
-| aria-selected       | ariaSelected        |          |        |                       |                       |       |
-| aria-sort           | ariaSort            |          |        |                       |                       |       |
-
+<table style="border-collapse: collapse; border: 1px solid black;">
+  <thead>
+    <tr>
+      <th style="border: 1px solid black; padding: 4px;">Content Attribute</th>
+      <th style="border: 1px solid black; padding: 4px;">IDL Attribute</th>
+      <th style="border: 1px solid black; padding: 4px;">Keywords → States</th>
+      <th style="border: 1px solid black; padding: 4px;">Missing Value Default</th>
+      <th style="border: 1px solid black; padding: 4px;">Invalid Value Default</th>
+      <th style="border: 1px solid black; padding: 4px;">Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-atomic</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaAtomic</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">null</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;"> Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-autocomplete</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaAutoComplete</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "inline" → Inline<br>
+        "list" → List<br>
+        "both" → Both<br>
+        "none" → None
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">None</td>
+      <td style="border: 1px solid black; padding: 4px;">None</td>
+      <td style="border: 1px solid black; padding: 4px;"></td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-busy</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaBusy</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+        "" → False
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-checked</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaChecked</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+        "mixed" → Mixed<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-current</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaCurrent</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "page" → Page<br>
+        "step" → Step<br>
+        "location" → Location<br>
+        "date" → Date<br>
+        "time" → Time<br>
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">True</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-disabled</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaDisabled</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-expanded</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaExpanded</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-haspopup</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaHasPopup</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+        "menu" → Menu<br>
+        "dialog" → Dialog<br>
+        "listbox" → Listbox<br>
+        "tree" → Tree<br>
+        "grid" → Grid
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">null</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;"></td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-hidden</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaHidden</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-invalid</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaInvalid</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+        "spelling" → Spelling<br>
+        "grammar" → Grammar<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">True</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-live</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaLive</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "polite" → Polite<br>
+        "assertive" → Assertive<br>
+        "off" → Off
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">Off</td>
+      <td style="border: 1px solid black; padding: 4px;">Off</td>
+      <td style="border: 1px solid black; padding: 4px;"></td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-modal</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaModal</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-multiline</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaMultiLine</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-multiselectable</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaMultiSelectable</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-orientation</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaOrientation</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "horizontal" → Horizontal<br>
+        "vertical" → Vertical<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-pressed</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaPressed</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+        "mixed" → Mixed<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-readonly</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaReadOnly</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-required</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaRequired</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">False</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → False</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-selected</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaSelected</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "true" → True<br>
+        "false" → False<br>
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Undefined</td>
+      <td style="border: 1px solid black; padding: 4px;">Empty string ("") → Undefined</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 4px;"><code>aria-sort</code></td>
+      <td style="border: 1px solid black; padding: 4px;"><code>ariaSort</code></td>
+      <td style="border: 1px solid black; padding: 4px;">
+        "ascending" → Ascending<br>
+        "descending" → Descending<br>
+        "other" → Other<br>
+        "none" → None
+      </td>
+      <td style="border: 1px solid black; padding: 4px;">None</td>
+      <td style="border: 1px solid black; padding: 4px;">None</td>
+      <td style="border: 1px solid black; padding: 4px;"></td>
+    </tr>
+  </tbody>
+</table>
 
 # FAQs
 
