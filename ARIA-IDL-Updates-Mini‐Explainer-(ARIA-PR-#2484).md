@@ -94,7 +94,11 @@ Here's a table for all the updated attributes, with keyboard, states, and missin
 
 TBD.
 
-## How is the "undefined" string being treated for enumerated ARIA attributes? Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
+## How is the "undefined" string being treated for enumerated ARIA attributes?
+
+TBD.
+
+## Which attributes support this in ARIA spec, and how does this differ from `undefined` the value?
 
 TBD.
 
