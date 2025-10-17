@@ -22,7 +22,7 @@ Candidate topics:
 
 | Time | Session | GitHub issue | Lead | Deliverable |
 |---|---|---|---:|---|
-| 09:00–09:30 | Welcome, logistics, objectives, decision rules | — | WG chairs (@spectranaut & @jnurthen) |  |
+| 09:00–09:30 | Welcome Intros | — | WG chairs (@spectranaut & @jnurthen) |  |
 | 09:30–10:30 | AT interop coordination (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @mcking65 (with AG WG co‑lead) |  |
 | 10:30–11:00 | Break (drinks & snacks) | — | — |  |
 | 11:00–12:30 | Workshop: screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65 |  |
