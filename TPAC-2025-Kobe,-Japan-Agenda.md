@@ -3,7 +3,7 @@
 10-14 November in Kobe, Japan
  
 * [TPAC 2025 Website](https://www.w3.org/2025/11/TPAC/)
-* [Attendance]()
+* [Attendance](https://www.w3.org/register/tpac2025/registrants#meeting-379)
 
 Locations of breaks and lunch from [TPAC Detailed Schedule]():
 * tbd
