@@ -16,6 +16,8 @@ Candidate topics:
 * [HTML-AAM Issues](https://github.com/w3c/html-aam/labels/F2FCandidate)
 * [CORE-AAM Issues](https://github.com/w3c/core-aam/labels/F2FCandidate)
 
+Lunch: Portopia Hotel, South wing, Ohwada 2/3, 1F
+
 ## Agenda (Draft):
 
 ## Nov 10, 2025
@@ -24,11 +26,11 @@ Candidate topics:
 |---|---|---|---:|---|
 | 09:00–09:30 | Welcome Intros | — | WG chairs (@spectranaut & @jnurthen) |  |
 | 09:30–10:30 | AT interop coordination (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @mcking65 (with AG WG co‑lead) |  |
-| 10:30–11:00 | Break (drinks & snacks) | — | — |  |
+| 10:30–11:00 | Break | — | — |  |
 | 11:00–12:30 | Workshop: screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65 |  |
-| 12:30–13:45 | Lunch — Portopia Hotel, South wing, Ohwada 2/3, 1F | — | — |  |
+| 12:30–13:45 | Lunch | — | — |  |
 | 13:45–15:00 | AccName: split name/label from contents? | [#2623](https://github.com/w3c/aria/issues/2623) | @cookiecrook |  |
-| 15:00–15:30 | Break (drinks & snacks) | — | — |  |
+| 15:00–15:30 | Break | — | — |  |
 | 15:30–16:45 | Should a label override content? | [#2569](https://github.com/w3c/aria/issues/2569) | @pkra |  |
 
 ---
@@ -38,11 +40,11 @@ Candidate topics:
 | Time | Session | GitHub issue | Lead | Deliverable |
 |---|---|---|---:|---|
 | 09:00–10:30 | <model> element & OpenUSD Accessibility API | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook |  |
-| 10:30–11:00 | Break (drinks & snacks) | — | — |  |
+| 10:30–11:00 | Break  | — | — |  |
 | 11:00–12:30 | CSS features → accessibility mapping process | [#2496](https://github.com/w3c/aria/issues/2496) | @scottaohara |  |
-| 12:30–13:45 | Lunch — Portopia Hotel, South wing, Ohwada 2/3, 1F | — | — |  |
+| 12:30–13:45 | Lunch | — | — |  |
 | 13:45–15:00 | HTML AAM: anchor positioning & td/th naming alignment | [html-aam #545](https://github.com/w3c/html-aam/issues/545) | @scottaohara with HTML‑AAM editors (@keithamus, @aardrian) |  |
-| 15:00–15:30 | Break (drinks & snacks) | — | — |  |
+| 15:00–15:30 | Break | — | — |  |
 | 15:30–16:45 | Wrap-up plenary: decisions, unresolved items, owners & timelines | WG chairs (@spectranaut & @jnurthen) |  |
 
 ---
