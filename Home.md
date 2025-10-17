@@ -16,7 +16,7 @@ Please see the project [README.md](https://github.com/w3c/aria/blob/main/README.
 
 ## Face to Face meetings
 ### 2025
-* November 10-14, Kobe, Japan [Details](https://www.w3.org/events/tpac/2025/tpac-2025/)
+* November 10-14, Kobe, Japan [Details](https://github.com/w3c/aria/wiki/TPAC-2025-Kobe,-Japan-Agenda)
 ### 2024
 * September 23–27 September, Anaheim CA [Details](https://github.com/w3c/aria/wiki/TPAC-2024-ARIA-Meetings)
 ### 2023
