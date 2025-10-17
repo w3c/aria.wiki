@@ -6,9 +6,9 @@
 * [TPAC 2025 Website](https://www.w3.org/2025/11/TPAC/)
 * [Attendance](https://www.w3.org/register/tpac2025/registrants#meeting-379)
 
-Locations of breaks and lunch from [TPAC Detailed Schedule]():
+Locations of breaks and lunch:
 * Lunch: Portopia Hotel, South wing, Ohwada 2/3, 1F
-* Breaks:
+* Breaks: Kobe International Convention Center, Reception Hall, 3F, 4F, 5F
 
 Candidate topics:
 * [Discussion board](https://github.com/w3c/aria/discussions/2283)
@@ -19,7 +19,11 @@ Candidate topics:
 
 ## Agenda (Draft):
 
-## Nov 10, 2025
+## Monday Nov 10, 2025
+
+Links:
+* [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#monday)
+* [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/f59d41da-06cf-44d9-9723-2a8abf2db6a9/)
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
@@ -32,7 +36,11 @@ Candidate topics:
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | **???** |  | **???** |  |
 
-## Nov 11, 2025
+## Tuesday Nov 11, 2025
+
+Links:
+* [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#tuesday)
+* [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/a5b5a614-83da-4906-8a35-1b913c6293c1/)
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
