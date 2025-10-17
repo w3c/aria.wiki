@@ -26,7 +26,7 @@ This page summarizes the 2‑day ARIA WG face‑to‑face agenda, session leads,
 
 | Day | Time | Session | GitHub issue | Lead | Deliverable |
 |---|---:|---|---|---|---|
-| Day 1 (Morning) | 09:00–09:30 | Welcome, logistics, objectives, decision rules | — | WG chairs (@cookiecrook & @jnurthen) | Confirm priorities & decision rules; publish short "meeting goals" note |
+| Day 1 (Morning) | 09:00–09:30 | Welcome, logistics, objectives, decision rules | — | WG chairs | Confirm priorities & decision rules; publish short "meeting goals" note |
 | Day 1 (Morning) | 09:30–11:00 | AT interop coordination (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @mcking65 (with AG WG co‑lead) | Prioritized list of ATs & scenarios, owners for outreach, schedule for vendor invites |
 | Day 1 (Late morning) | 11:15–13:00 | Workshop: screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65 | 3–6 test templates, owners, mapping to WPT or other harness |
 | Day 1 (Afternoon) | 14:00–15:45 | AccName: split name/label from contents? | [#2623](https://github.com/w3c/aria/issues/2623) | @cookiecrook | Proposed spec language or change list, examples, tests to add to WPT |
