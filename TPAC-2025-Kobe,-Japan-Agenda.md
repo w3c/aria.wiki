@@ -22,7 +22,7 @@ Candidate topics:
 ## Nov 10, 2025
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
-|---|---|---|---|---:|---|
+|---|---|---|---|---|---|
 | 09:00–09:30 | 30m | Intros |  | WG chairs (@spectranaut & @jnurthen) | |
 | 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | **???** | Americas friendly time |
 | 10:30–11:00 | 30m | Break | — | — | — |
@@ -35,7 +35,7 @@ Candidate topics:
 ## Nov 11, 2025
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
-|---|---|---|---|---:|---|
+|---|---|---|---|---|---|
 | 09:00–10:30 | 1h 30m | <model> element & OpenUSD Accessibility API | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook | Americas friendly time |
 | 10:30–11:00 | 30m | Break  | — | — | — |
 | 11:00–12:30 | 1h 30m | HTML AAM: anchor positioning & td/th naming alignment | [#545](https://github.com/w3c/html-aam/issues/545) | @keithamus | Americas friendly time |
