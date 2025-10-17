@@ -16,17 +16,9 @@ Candidate topics:
 * [HTML-AAM Issues](https://github.com/w3c/html-aam/labels/F2FCandidate)
 * [CORE-AAM Issues](https://github.com/w3c/core-aam/labels/F2FCandidate)
 
-## Agenda:
+## Agenda (Draft):
 
-# ARIA WG — Kobe F2F (Nov 10–11, 2025) — Draft Agenda
-
-This page summarizes the 2‑day ARIA WG face‑to‑face agenda, session leads, goals, and deliverables. Links to the GitHub issues considered for F2F are listed below.
-
-Chairs / convenors: @spectranaut, @jnurthen
-
----
-
-## Day 1 — Nov 10, 2025
+## Nov 10, 2025
 
 | Time | Session | GitHub issue | Lead | Deliverable |
 |---|---|---|---:|---|
@@ -41,7 +33,7 @@ Chairs / convenors: @spectranaut, @jnurthen
 
 ---
 
-## Day 2 — Nov 11, 2025
+## Nov 11, 2025
 
 | Time | Session | GitHub issue | Lead | Deliverable |
 |---|---|---|---:|---|
@@ -55,7 +47,5 @@ Chairs / convenors: @spectranaut, @jnurthen
 
 ---
 
-The timezone of these meetings will be UTC-7.
+The timezone of these meetings will be 
 
-## Monday, September 23
-[Meeting Link For Full Day](https://www.w3.org/events/meetings/76c7e7a2-7fc9-4498-bdab-ae61cb573696/) 4 Concourse Level - Redondo
