@@ -30,7 +30,7 @@ Links:
 | 09:00–09:30 | 30m | Intros |  | WG chairs (@spectranaut & @jnurthen) | |
 | 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | **???** | Americas friendly time |
 | 10:30–11:00 | 30m | Break | — | — | — |
-| 11:00–12:30 | 1h 30m | Overview of Accessibility Testing (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @dmontalvo | Americas friendly time |
+| 11:00–12:30 | 1h 30m | Overview of Accessibility Testing (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo | Americas friendly time |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
 | 13:45–15:00 | 1h 15m | Workshop: Screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65  |  |
 | 15:00–15:30 | 30m | Break | — | — | — |
