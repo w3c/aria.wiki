@@ -2,6 +2,7 @@
 
 10-14 November in Kobe, Japan
 
+For anyone who wants to help or would like assistance going from the airport to hotels, or from hotels to the TPAC venue, here is a [google spreadsheet with arrival times](https://docs.google.com/spreadsheets/d/1ANPm3ydioLxRLtFAlpvF20kHvQTzEcdmG7DtBEPDOz0/edit?gid=0#gid=0). Please request access.
  
 * [TPAC 2025 Website](https://www.w3.org/2025/11/TPAC/)
 * [Attendance](https://www.w3.org/register/tpac2025/registrants#meeting-379)
