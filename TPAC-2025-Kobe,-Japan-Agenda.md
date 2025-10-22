@@ -22,7 +22,7 @@ Candidate topics:
 * [HTML-AAM Issues](https://github.com/w3c/html-aam/labels/F2FCandidate)
 * [CORE-AAM Issues](https://github.com/w3c/core-aam/labels/F2FCandidate)
 
-## Monday Nov 10, 2025
+### Monday Nov 10, 2025
 
 Meeting links:
 * [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#monday)
@@ -39,7 +39,7 @@ Meeting links:
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | **???** |  | **???** |  |
 
-## Tuesday Nov 11, 2025
+### Tuesday Nov 11, 2025
 
 Meeting links:
 * [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#tuesday)
