@@ -9,7 +9,7 @@ Locations of breaks and lunch:
 * Lunch: Portopia Hotel, South wing, Ohwada 2/3, 1F
 * Breaks: Kobe International Convention Center, Reception Hall, 3F, 4F, 5F
 
-### Accessibility
+## Accessibility
 
 For anyone who wants to help or would like assistance going from the airport to hotels, or from hotels to the TPAC venue, here is a [google spreadsheet with arrival times](https://docs.google.com/spreadsheets/d/1ANPm3ydioLxRLtFAlpvF20kHvQTzEcdmG7DtBEPDOz0/edit?gid=0#gid=0). Please request access.
 
