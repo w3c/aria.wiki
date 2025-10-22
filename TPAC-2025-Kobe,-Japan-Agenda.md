@@ -1,8 +1,6 @@
-## Details:
+## Details
 
 10-14 November in Kobe, Japan
-
-For anyone who wants to help or would like assistance going from the airport to hotels, or from hotels to the TPAC venue, here is a [google spreadsheet with arrival times](https://docs.google.com/spreadsheets/d/1ANPm3ydioLxRLtFAlpvF20kHvQTzEcdmG7DtBEPDOz0/edit?gid=0#gid=0). Please request access.
  
 * [TPAC 2025 Website](https://www.w3.org/2025/11/TPAC/)
 * [Attendance](https://www.w3.org/register/tpac2025/registrants#meeting-379)
@@ -11,6 +9,12 @@ Locations of breaks and lunch:
 * Lunch: Portopia Hotel, South wing, Ohwada 2/3, 1F
 * Breaks: Kobe International Convention Center, Reception Hall, 3F, 4F, 5F
 
+### Accessibility
+
+For anyone who wants to help or would like assistance going from the airport to hotels, or from hotels to the TPAC venue, here is a [google spreadsheet with arrival times](https://docs.google.com/spreadsheets/d/1ANPm3ydioLxRLtFAlpvF20kHvQTzEcdmG7DtBEPDOz0/edit?gid=0#gid=0). Please request access.
+
+## Agenda (Draft):
+
 Candidate topics:
 * [Discussion board](https://github.com/w3c/aria/discussions/2283)
 * [ARIA Issues](https://github.com/w3c/aria/labels/F2FCandidate)
@@ -18,11 +22,9 @@ Candidate topics:
 * [HTML-AAM Issues](https://github.com/w3c/html-aam/labels/F2FCandidate)
 * [CORE-AAM Issues](https://github.com/w3c/core-aam/labels/F2FCandidate)
 
-## Agenda (Draft):
-
 ## Monday Nov 10, 2025
 
-Links:
+Meeting links:
 * [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#monday)
 * [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/f59d41da-06cf-44d9-9723-2a8abf2db6a9/)
 
@@ -39,7 +41,7 @@ Links:
 
 ## Tuesday Nov 11, 2025
 
-Links:
+Meeting links:
 * [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#tuesday)
 * [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/a5b5a614-83da-4906-8a35-1b913c6293c1/)
 
