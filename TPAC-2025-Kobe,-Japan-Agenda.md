@@ -33,7 +33,7 @@ Meeting links:
 | 09:00–09:30 | 30m | Intros |  | WG chairs (@spectranaut & @jnurthen) | |
 | 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | **???** | Americas friendly time (Sunday evening) |
 | 10:30–11:00 | 30m | Break | — | — | — |
-| 11:00-11:45 | 45m | Update on Open UI intiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley | Americas friendly time (Monday evening) |
+| 11:00-11:45 | 45m | Update on Open UI intiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley @keithamus | Americas friendly time (Monday evening) |
 | 11:45–12:30 | 45m | AT interop (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | Americas friendly time (Sunday evening) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
 | 13:45–15:00 | 1h 15m | Overview of all (other) testing initiatives | [2666](https://github.com/w3c/aria/issues/2666) | @jnurthen  |  |
@@ -48,11 +48,11 @@ Meeting links:
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
-| 09:00–10:00 | 1h | Update on Open UI intiatives with accessibility implications, Part 2 | [#2665](https://github.com/w3c/aria/issues/2665) |  | @smhigley | Americas friendly time (Monday evening) |
+| 09:00–10:00 | 1h | Update on Open UI intiatives with accessibility implications, Part 2 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley | Americas friendly time (Monday evening) |
 | 10:00–10:30 | 30m | Menu Element | [#2658](https://github.com/w3c/aria/issues/2658) | @chrishtr | Americas friendly time (Monday evening) |
 | 10:30–11:00 | 30m | Break  | — | — | — |
 | 11:00–11:30 | 30m | snap-to-activate | [#2659](https://github.com/w3c/aria/issues/2659) | @dbaron | Americas friendly time (Monday evening) |
-| 11:30–12:30 | 1h |  | |  | Americas friendly time (Monday evening) |
+| 11:30–12:30 | 1h | **??** | |  | Americas friendly time (Monday evening) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
 | 13:45–15:00 | 1h 15m | <model> element & OpenUSD Accessibility API | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook |  |
 | 15:00–15:30 | 30m | Break | — | — | — |
