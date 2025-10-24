@@ -33,10 +33,10 @@ Meeting links:
 | 09:00–09:30 | 30m | Intros |  | WG chairs (@spectranaut & @jnurthen) | |
 | 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | **???** | Americas friendly time (Sunday evening) |
 | 10:30–11:00 | 30m | Break | — | — | — |
-| 11:00–12:45 | 45m | **???** | **???** | **???** | Americas friendly time (Sunday evening) |
-| 11:45–12:30 | 45m | AT interop (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo | Americas friendly time (Sunday evening) |
+| 11:00–11:45 | 45m | **???** | **???** | **???** | Americas friendly time (Sunday evening) |
+| 11:45–12:30 | 45m | AT interop (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | Americas friendly time (Sunday evening) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
-| 13:45–15:00 | 1h 15m | Overview of all (other) testing initiatives | [2666](https://github.com/w3c/aria/issues/2666) |   |  |
+| 13:45–15:00 | 1h 15m | Overview of all (other) testing initiatives | [2666](https://github.com/w3c/aria/issues/2666) | @jnurthen  |  |
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Workshop: Screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65 |  |
 
