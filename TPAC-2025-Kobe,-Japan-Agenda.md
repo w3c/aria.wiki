@@ -48,11 +48,12 @@ Meeting links:
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
-| 09:00–10:30 | 1h 30m | <model> element & OpenUSD Accessibility API | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook | Americas friendly time (Monday evening) |
+| 09:00–10:30 | 1h 30m | Update on Open UI intiatives with accessibility implications | [#2665](https://github.com/w3c/aria/issues/2665) and [#545](https://github.com/w3c/html-aam/issues/545) |  | @smhigley | Americas friendly time (Monday evening) |
 | 10:30–11:00 | 30m | Break  | — | — | — |
-| 11:00–12:30 | 1h 30m | HTML AAM: anchor positioning & td/th naming alignment | [#545](https://github.com/w3c/html-aam/issues/545) | @keithamus | Americas friendly time (Monday evening) |
+| 11:00–11:45 | 45m | Menu Element | [#2658](https://github.com/w3c/aria/issues/2658) | @chrishtr | Americas friendly time (Monday evening) |
+| 11:45–12:30 | 45m | snap-to-activate | [#2659](https://github.com/w3c/aria/issues/2659) | @dbaron | Americas friendly time (Monday evening) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
-| 13:45–15:00 | 1h 15m | **???** |  | **???** |  |
+| 13:45–15:00 | 1h 15m | <model> element & OpenUSD Accessibility API | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook |  |
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Purpose and priorities of the ARIA WG, including review of new web features? | [#2496](https://github.com/w3c/aria/issues/2496) & ? | @spectranaut & @jnurthen |  |
 
