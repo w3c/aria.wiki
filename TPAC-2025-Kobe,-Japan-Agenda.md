@@ -33,7 +33,7 @@ Meeting links:
 | 09:00–09:30 | 30m | Intros |  | WG chairs (@spectranaut & @jnurthen) | |
 | 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | **???** | Americas friendly time (Sunday evening) |
 | 10:30–11:00 | 30m | Break | — | — | — |
-| 11:00-11:45 | 45m | Update on Open UI intiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley @keithamus | Americas friendly time (Monday evening) |
+| 11:00-11:45 | 45m | Update on Open UI intiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley @keithamus | Americas friendly time (Sunday evening) |
 | 11:45–12:30 | 45m | AT interop (joint planning with AG WG) | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | Americas friendly time (Sunday evening) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
 | 13:45–15:00 | 1h 15m | Overview of all (other) testing initiatives | [2666](https://github.com/w3c/aria/issues/2666) | @jnurthen  |  |
