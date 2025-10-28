@@ -2,10 +2,10 @@
 ## Meeting Schedules
 
 ARIA WG - Thursdays, 1pm Boston Time 
-https://www.w3.org/2017/08/telecon-info_aria
+https://www.w3.org/groups/wg/aria/calendar/
 
 ARIA APG TF - Tuesdays, 2pm Boston Time
-https://www.w3.org/2017/08/telecon-info_apg
+https://www.w3.org/groups/tf/aria-practices/calendar/
 
 ## Documentation
 
