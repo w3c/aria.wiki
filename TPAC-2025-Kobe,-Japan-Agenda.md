@@ -61,7 +61,7 @@ Meeting links:
 ### Thursday Nov 13, 2025
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
-| 13:45–15:00 | 1h15 | Joint meeting with APA |  |  |  |
+| 13:45–15:00 | 1h15 | Joint meeting with APA |  |  | Horizontal Review of specs that requires expertise on browser APIs and accessibility API mappings |
 
 ### Friday Nov 14, 2025
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
