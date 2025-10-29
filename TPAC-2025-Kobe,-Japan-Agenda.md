@@ -36,7 +36,7 @@ Meeting links:
 | 11:00-11:45 | 45m | Update on Open UI intiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley @keithamus | Americas friendly time (Sunday evening) |
 | 11:45–12:30 | 45m | AT interop | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | Americas friendly time (Sunday evening) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
-| 13:45–15:00 | 1h 15m | Overview of all (other) testing initiatives | [2666](https://github.com/w3c/aria/issues/2666) | @jnurthen  |  |
+| 13:45–15:00 | 1h 15m | Overview of all (other) testing initiatives | [#2629](https://github.com/w3c/aria/issues/2629) | @jnurthen  |  |
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Workshop: Screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65 |  |
 
@@ -66,4 +66,4 @@ Meeting links:
 ### Friday Nov 14, 2025
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
-| 09:00–10:30 | 1h30 | Joint meeting with AGWG |  |  | Americas friendly time (Thursday evening) |
+| 09:00–10:30 | 1h30 | Joint meeting with AGWG | https://github.com/w3c/aria/issues/2629) |  | Americas friendly time (Thursday evening) |
