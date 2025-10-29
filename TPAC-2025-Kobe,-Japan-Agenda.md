@@ -66,4 +66,4 @@ Meeting links:
 ### Friday Nov 14, 2025
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
-| 09:00–10:30 | 1h30 | Joint meeting with AGWG | https://github.com/w3c/aria/issues/2629) |  | Americas friendly time (Thursday evening) |
+| 09:00–10:30 | 1h30 | Joint meeting with AGWG | [2666](https://github.com/w3c/aria/issues/2666) |  | Americas friendly time (Thursday evening) |
