@@ -59,11 +59,17 @@ Meeting links:
 | 15:30–16:45 | 1h 15m | Purpose and priorities of the ARIA WG, including review of new web features? | [#2496](https://github.com/w3c/aria/issues/2496) & ? | @spectranaut & @jnurthen |  |
 
 ### Thursday Nov 13, 2025
+
+[Joint meeting with APA Calendar Link](https://www.w3.org/events/meetings/312f1ce1-505a-4681-9345-14c970c25911/)
+
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
 | 13:45–15:00 | 1h15 | Joint meeting with APA | [tpac-meetings#71](https://github.com/w3c/tpac2025-meetings/issues/71) |  | Horizontal Review of specs that requires expertise on browser APIs and accessibility API mappings |
 
 ### Friday Nov 14, 2025
+
+[Joint meeting with AGWG Calendar Link](https://www.w3.org/events/meetings/c0e2efb3-fc9c-4f5e-b391-5fd29e3364c9/)
+
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
 | 09:00–10:30 | 1h30 | Joint meeting with AGWG | [2666](https://github.com/w3c/aria/issues/2666) |  | Americas friendly time (Thursday evening) |
