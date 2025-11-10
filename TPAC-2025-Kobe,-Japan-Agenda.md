@@ -26,7 +26,7 @@ Candidate topics:
 
 Meeting links:
 * [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#monday)
-* [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/f59d41da-06cf-44d9-9723-2a8abf2db6a9/)
+* [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/827ca43f-43bf-438c-9e89-4045e301eae3/)
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
