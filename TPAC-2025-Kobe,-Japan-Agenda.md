@@ -42,7 +42,8 @@ Meeting links:
 
 #### Breakout sessions
 
-* Accessibility Wide Review 17:15
+* [Accessibility Wide Review 17:00](https://www.w3.org/events/meetings/af242c02-5463-4aea-9203-7b2616111a6e/)
+
 
 ### Tuesday Nov 11, 2025
 
