@@ -53,16 +53,17 @@ Meeting links:
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
-| 09:00–10:00 | 1h | Update on Open UI initiatives with accessibility implications, Part 2 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley | Americas friendly time (Monday evening) |
-| 10:00–10:30 | 30m | Menu Element | [#2658](https://github.com/w3c/aria/issues/2658) | @domfarolino | Americas friendly time (Monday evening) |
-| 10:30–11:00 | 30m | Break  | — | — | — |
+| 09:45–10:15 | 30m | Update from Open UI, Part 2 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley | Americas friendly time (Monday evening) |
+| 10:15–10:45 | 30m | Menu Element | [#2658](https://github.com/w3c/aria/issues/2658) | @domfarolino | Americas friendly time (Monday evening) |
+| 10:45–11:00 | 15m | Break  | — | — | — |
 | 11:00–11:30 | 30m | snap-to-activate | [#2659](https://github.com/w3c/aria/issues/2659) | @dbaron | Americas friendly time (Monday evening) |
-| 11:30–12:00 | 30m | Process discussion with W3C | |  | Americas friendly time (Monday evening) |
-| 12:00–12:30 | 30m | [#2623](https://github.com/w3c/aria/issues/2623) | @jnurthen |  | Americas friendly time (Monday evening) |
+| 11:30–12:50 | 20m | Process discussion with W3C | |  | Americas friendly time (Monday evening) |
+| 11:50–12:30 | 40m | Update from Open UI, Part 3 |  |  | Americas friendly time (Monday evening) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
 | 13:45–15:00 | 1h 15m | OpenUSD Accessibility API, `<model>` element, and other accessible format types like SVG+ARIA | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook |  |
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Purpose and priorities of the ARIA WG, including review of new web features? | [#2496](https://github.com/w3c/aria/issues/2496) & ? | @spectranaut & @jnurthen |  |
+
 
 #### Breakout Sessions
 
