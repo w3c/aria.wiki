@@ -40,7 +40,9 @@ Meeting links:
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Workshop: Screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65 |  |
 
-* Breakout session: Accessibility Wide Review 17:15
+#### Breakout sessions
+
+* Accessibility Wide Review 17:15
 
 ### Tuesday Nov 11, 2025
 
@@ -61,7 +63,7 @@ Meeting links:
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Purpose and priorities of the ARIA WG, including review of new web features? | [#2496](https://github.com/w3c/aria/issues/2496) & ? | @spectranaut & @jnurthen |  |
 
-###
+#### Breakout Sessions
 
 * HTML element ID-ref/css selector 17:30
 * Lola Accessibility web compat 17:15
