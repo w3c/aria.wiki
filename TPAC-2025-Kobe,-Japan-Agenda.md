@@ -46,7 +46,7 @@ Meeting links:
 
 Meeting links:
 * [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#tuesday)
-* [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/a5b5a614-83da-4906-8a35-1b913c6293c1/)
+* [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/a4b0e300-9879-4438-aada-e25608803f21/)
 
 | Time | Session Length | Session | GitHub issue | Lead | Notes |
 |---|---|---|---|---|---|
