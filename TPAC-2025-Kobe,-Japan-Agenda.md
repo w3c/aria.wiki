@@ -69,9 +69,12 @@ Meeting links:
 
 #### Breakout Sessions
 
-* HTML element ID-ref/css selector 17:30
-* Lola Accessibility web compat 17:15
-* Background/explainer for ARIA-AT 17:15
+17:30–18:30 Japan Standard Time
+| Session | Room | Meeting link |
+|---|---|---|
+| The Future of Assistive Tech Interoperability with ARIA-AT | 402 | https://www.w3.org/events/meetings/d0785eaf-62d6-42da-8afd-a7e3318a333d/ |
+| Accessibility Compat Data Update | 401 | https://www.w3.org/events/meetings/2d4dd8b1-76dc-4dba-8b1d-5986cb27b6dd/ |
+| Fixing HTML element references (IDREFs) on the Web | 406 | https://www.w3.org/events/meetings/505c634b-f4e2-460a-a620-60f9c89267f0/ |
 
 ### Thursday Nov 13, 2025
 
