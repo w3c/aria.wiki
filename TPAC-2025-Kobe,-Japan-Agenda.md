@@ -67,9 +67,7 @@ Meeting links:
 
 ### Wednesday Nov 12, 2025
 
-#### Breakout Sessions
-
-17:30–18:30 Japan Standard Time
+#### Breakout Sessions at 17:30–18:30 Japan Standard Time
 | Session | Room | Meeting link |
 |---|---|---|
 | The Future of Assistive Tech Interoperability with ARIA-AT | 402 | https://www.w3.org/events/meetings/d0785eaf-62d6-42da-8afd-a7e3318a333d/ |
