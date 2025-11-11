@@ -64,6 +64,7 @@ Meeting links:
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Purpose and priorities of the ARIA WG, including review of new web features? | [#2496](https://github.com/w3c/aria/issues/2496) & ? | @spectranaut & @jnurthen |  |
 
+### Wednesday Nov 12, 2025
 
 #### Breakout Sessions
 
