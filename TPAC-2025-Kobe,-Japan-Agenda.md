@@ -55,10 +55,9 @@ Meeting links:
 |---|---|---|---|---|---|
 | 09:45–10:15 | 30m | Update from Open UI, Part 2 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley | Americas friendly time (Monday evening) |
 | 10:15–10:45 | 30m | Menu Element | [#2658](https://github.com/w3c/aria/issues/2658) | @domfarolino | Americas friendly time (Monday evening) |
-| 10:45–11:00 | 15m | Break  | — | — | — |
-| 11:00–11:30 | 30m | snap-to-activate | [#2659](https://github.com/w3c/aria/issues/2659) | @dbaron | Americas friendly time (Monday evening) |
-| 11:30–11:50 | 20m | Process discussion with W3C | |  | Americas friendly time (Monday evening) |
-| 11:50–12:00 | 10m | Break  | — | — | — |
+| 10:50–11:10 | 10m | Break  | — | — | — |
+| 11:10–11:40 | 30m | snap-to-activate | [#2659](https://github.com/w3c/aria/issues/2659) | @dbaron | Americas friendly time (Monday evening) |
+| 11:40–12:00 | 20m | Process discussion with W3C | |  | Americas friendly time (Monday evening) |
 | 12:00–13:00 | 1h | Update from Open UI, Part 3 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley | Americas friendly time (Monday evening) |
 | 13:00–14:15 | 1h 15m | Lunch | — | — | — |
 | 14:15-14:45 | 30m | Updates from Open UI, Part 4 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley  |
