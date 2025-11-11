@@ -59,7 +59,7 @@ Meeting links:
 | 11:00–11:30 | 30m | snap-to-activate | [#2659](https://github.com/w3c/aria/issues/2659) | @dbaron | Americas friendly time (Monday evening) |
 | 11:30–11:50 | 20m | Process discussion with W3C | |  | Americas friendly time (Monday evening) |
 | 11:50–12:00 | 10m | Break  | — | — | — |
-| 12:00–13:00 | 1h10m | Update from Open UI, Part 3 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley | Americas friendly time (Monday evening) |
+| 12:00–13:00 | 1h | Update from Open UI, Part 3 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley | Americas friendly time (Monday evening) |
 | 13:00–14:15 | 1h 15m | Lunch | — | — | — |
 | 14:15-14:45 | 30m | Updates from Open UI, Part 4 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley  |
 | 14:45–16:00 | 1h 15m | OpenUSD Accessibility API, `<model>` element, and other accessible format types like SVG+ARIA | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook |  |
