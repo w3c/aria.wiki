@@ -31,14 +31,15 @@ Meeting links:
 | Time | Session Length | Session | GitHub issue | Lead | Meeting Minutes |
 |---|---|---|---|---|---|
 | 09:00–09:30 | 30m | Intros |  | WG chairs (@spectranaut & @jnurthen) | |
-| 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | @jnurthen | Americas friendly time (Sunday evening) |
+| 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | @jnurthen | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#a920) |
 | 10:30–11:00 | 30m | Break | — | — | — |
-| 11:00-11:45 | 45m | Update on Open UI initiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley @keithamus | Americas friendly time (Sunday evening) |
-| 11:45–12:30 | 45m | Accessibility Testing: ARIA-AT and AT interop | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | Americas friendly time (Sunday evening) |
+| 11:00-11:45 | 45m | Update on Open UI initiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley @keithamus | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#531c), slides? |
+| 11:45–12:30 | 45m | Accessibility Testing: ARIA-AT and AT interop | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#aa9f) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
-| 13:45–15:00 | 1h 15m | Accessibility Testing: all (other) testing initiatives | [#2629](https://github.com/w3c/aria/issues/2629) | @cookiecrook  |  |
+| 13:45–15:00 | 1h 15m | Accessibility Testing: all (other) testing initiatives | [#2629](https://github.com/w3c/aria/issues/2629) | @cookiecrook  | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#7b40), [slides for acacia update](https://notes.igalia.com/p/ggryaQuLq#/) |
 | 15:00–15:30 | 30m | Break | — | — | — |
 | 15:30–16:45 | 1h 15m | Workshop: Screen reader interop test cases & test plans | [#2630](https://github.com/w3c/aria/issues/2630) | @mcking65 |  |
+
 
 #### Breakout sessions
 
