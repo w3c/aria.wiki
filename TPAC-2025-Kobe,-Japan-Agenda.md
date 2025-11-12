@@ -59,7 +59,7 @@ Meeting links:
 | 10:50–11:10 | 10m | Break  | — | — | — |
 | 11:10–11:40 | 30m | snap-to-activate | [#2659](https://github.com/w3c/aria/issues/2659) | @dbaron | [minutes](https://www.w3.org/2025/11/11-aria-minutes.html#c89b) |
 | 11:40–12:00 | 20m | Informal process discussion with W3C | |  | |
-| 12:00–13:00 | 1h | [Joining WHATWG meeting](https://www.w3.org/events/meetings/c33b890d-56a9-429b-ac81-aca8c5447772/) to discuss anchor positioning! Room 501 |  [WHATWG](https://github.com/whatwg/html/issues/11711#issuecomment-3499143498) | WHATWG | [minutes???]() |
+| 12:00–13:00 | 1h | [Joining WHATWG meeting](https://www.w3.org/events/meetings/c33b890d-56a9-429b-ac81-aca8c5447772/) to discuss anchor positioning! Room 501 |  [WHATWG](https://github.com/whatwg/html/issues/11711#issuecomment-3499143498) | WHATWG | [minutes](https://www.w3.org/2025/11/11-whatwg-minutes.html#08cc) |
 | 13:00–14:15 | 1h 15m | Lunch | — | — | — |
 | 14:15-15:15 | 1h | Updates from Open UI, Part 4 | [#2665](https://github.com/w3c/aria/issues/2665) | @smhigley  | [minutes](https://www.w3.org/2025/11/11-aria-minutes.html#56f5) |
 | 15:15–16:00 | 45m | OpenUSD Accessibility API, `<model>` element, and other accessible format types like SVG+ARIA | [#2644](https://github.com/w3c/aria/issues/2644) | @cookiecrook | [minutes](https://www.w3.org/2025/11/11-aria-minutes.html#3c6b) |
