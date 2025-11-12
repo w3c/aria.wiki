@@ -28,7 +28,7 @@ Meeting links:
 * [TPAC Schedule](https://www.w3.org/2025/11/TPAC/schedule.html#monday)
 * [ARIA Meeting Calendar Event](https://www.w3.org/events/meetings/827ca43f-43bf-438c-9e89-4045e301eae3/)
 
-| Time | Session Length | Session | GitHub issue | Lead | Notes |
+| Time | Session Length | Session | GitHub issue | Lead | Meeting Minutes |
 |---|---|---|---|---|---|
 | 09:00–09:30 | 30m | Intros |  | WG chairs (@spectranaut & @jnurthen) | |
 | 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | @jnurthen | Americas friendly time (Sunday evening) |
