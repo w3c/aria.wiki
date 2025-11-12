@@ -34,7 +34,7 @@ Meeting links:
 | 09:30–10:30 | 1h | AccName vs Content | [#2623](https://github.com/w3c/aria/issues/2623) & [#2569](https://github.com/w3c/aria/issues/2569) | @jnurthen | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#a920) |
 | 10:30–11:00 | 30m | Break | — | — | — |
 | 11:00-11:45 | 45m | Update on Open UI initiatives with accessibility implications, Part 1 focus on [HTML-AAM #545](https://github.com/w3c/html-aam/issues/545) | [#2665](https://github.com/w3c/aria/issues/2665)  | @smhigley @keithamus | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#531c), slides? |
-| 11:45–12:30 | 45m | Accessibility Testing: ARIA-AT and AT interop | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#aa9f) |
+| 11:45–12:30 | 45m | Accessibility Testing: ARIA-AT and AT interop | [#2629](https://github.com/w3c/aria/issues/2629) | @daniel-montalvo/Matt King | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#aa9f), [slides](https://docs.google.com/presentation/d/1vv3Ak2VlqQ-mlHdkQ_Uuotez6a6HZmkB0Tckc5UgAQI/edit?slide=id.p#slide=id.p) |
 | 12:30–13:45 | 1h 15m | Lunch | — | — | — |
 | 13:45–15:00 | 1h 15m | Accessibility Testing: all (other) testing initiatives | [#2629](https://github.com/w3c/aria/issues/2629) | @cookiecrook  | [minutes](https://www.w3.org/2025/11/10-aria-minutes.html#7b40), [slides for acacia update](https://notes.igalia.com/p/ggryaQuLq#/) |
 | 15:00–15:30 | 30m | Break | — | — | — |
