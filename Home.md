@@ -15,6 +15,8 @@ Please see the project [README.md](https://github.com/w3c/aria/blob/main/README.
 * [ARIA Test Overview](https://github.com/w3c/aria/blob/main/documentation/tests.md)
 
 ## Face to Face meetings
+### 2026
+* [March 17, Cupertino, California]()
 ### 2025
 * [November 10-14, Kobe, Japan](https://github.com/w3c/aria/wiki/TPAC-2025-Kobe,-Japan-Agenda)
 ### 2024
