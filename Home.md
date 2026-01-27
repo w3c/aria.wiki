@@ -16,7 +16,7 @@ Please see the project [README.md](https://github.com/w3c/aria/blob/main/README.
 
 ## Face to Face meetings
 ### 2026
-* [March 17, Cupertino, California](https://github.com/w3c/aria/wiki/SF-Bay-Area-ARIA-Working-Session-(Mar-17-2026))
+* [(Working session for SF-based ARIA members) March 17, Cupertino, California](https://github.com/w3c/aria/wiki/SF-Bay-Area-ARIA-Working-Session-(Mar-17-2026))
 ### 2025
 * [November 10-14, Kobe, Japan](https://github.com/w3c/aria/wiki/TPAC-2025-Kobe,-Japan-Agenda)
 ### 2024
