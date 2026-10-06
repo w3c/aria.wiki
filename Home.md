@@ -16,13 +16,14 @@ Please see the project [README.md](https://github.com/w3c/aria/blob/main/README.
 
 ## Face to Face meetings
 ### 2026
+* [**TPAC** October 26-30, Dublin, Ireland](https://github.com/w3c/aria/wiki/TPAC-2026)
 * [March 17, Cupertino, California](https://github.com/w3c/aria/wiki/SF-Bay-Area-ARIA-Working-Session-(Mar-17-2026))
 ### 2025
-* [November 10-14, Kobe, Japan](https://github.com/w3c/aria/wiki/TPAC-2025-Kobe,-Japan-Agenda)
+* [**TPAC** November 10-14, Kobe, Japan](https://github.com/w3c/aria/wiki/TPAC-2025-Kobe,-Japan-Agenda)
 ### 2024
-* [September 23–27 September, Anaheim CA(https://github.com/w3c/aria/wiki/TPAC-2024-ARIA-Meetings)
+* [**TPAC** September 23–27 September, Anaheim CA(https://github.com/w3c/aria/wiki/TPAC-2024-ARIA-Meetings)
 ### 2023
-* [September 11, 12, 14, Seville Spain](https://github.com/w3c/aria/wiki/TPAC-2023-ARIA-Meetings)
+* [**TPAC** September 11, 12, 14, Seville Spain](https://github.com/w3c/aria/wiki/TPAC-2023-ARIA-Meetings)
 * [May 3-4, Seattle,](https://github.com/w3c/aria/wiki/Spring-2023-F2F)
 ### 2022
 * Fall @TPAC, Vancouver
