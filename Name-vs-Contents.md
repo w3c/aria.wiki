@@ -43,12 +43,6 @@ This may require additions to ARIA and Acc Name to properly address specific use
 
 The proposals below are deliberately opinionated in an attempt to provide a solid starting point, but they absolutely need further input and refinement.
 
-## Explicit naming
-**Proposed rule**: whenever the name is computed from content, the name should never override the content.
-
-In this case, the name provides no additional information to users, and overriding the content means that semantic and formatting information is lost for no benefit.
-In the discussion of use cases below, only explicitly named elements (Name From: author) are relevant.
-
 ## Use cases
 There are several broad categories of use cases where both name and content might be specified and different.
 
@@ -68,9 +62,12 @@ The rule could be that [where "Name From: contents" applies](https://w3c.github.
 Unfortunately, this is problematic for role=row and the various table cell roles; see use case 3 below.
 It's also problematic for some other cases discussed in the following sub-sections.
 
-**Proposed rule**: the name should always override the content reported to an AT user for roles button, checkbox, image, link, menuitem, menuitemcheckbox, menuitemradio, radiobutton, switch and tab.
+**Proposed rule**: when the name is explicitly provided by the author (Name From: author), the name should always override the content reported to an AT user for roles button, checkbox, image, link, menuitem, menuitemcheckbox, menuitemradio, option, radio, switch, tab and treeitem.
 
 **Open question**: How do we express this in the spec? name overrides content: true?
+
+Note that some AT may wish to differentiate between Name From: author and Name From: content in order to implement this rule; e.g. to avoid the loss of semantic and formatting information when the name is computed from content.
+For AT that need this, this will require an accessibility API mechanism such as the explicit-name IA2 object attribute, which already exists but needs to be documented in the spec.
 
 ### 2. Naming a container
 Sometimes, the name is clearly for the container and should always be reported, but it should not impact reporting of the content in any way.
