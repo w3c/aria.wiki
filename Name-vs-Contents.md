@@ -94,16 +94,6 @@ When this happens, AT should report the name and the content, as well as providi
 
 **Proposed rule**: For roles alert, alertdialog and dialog, when focused authors should be advised to associated the text content using aria-describedby in most cases. AT should report both the name and description. aria-labelledby should not reference the content.
 
-#### 2.2. Other container which can be focused
-Some containers, such as role=comment, might receive focus based on current usage and convention.
-However, it's unclear why these might need a name which is separate from their content.
-
-**Proposed rule**: name from author is prohibited on role comment, but it still calculates name from content.
-
-**Open question**: Are there any good use cases for explicitly naming a comment? Should the name override or complement?
-
-**Open question**: Does role=note fit in this category too?
-
 ### 3. Name streamlines the content for efficiency
 There are some complex cases where it is useful for an AT to be able to report a streamlined version of the content as a flat string, but where the user should still be able to access the full content inside, including all of its semantics and formatting.
 However, which one gets reported depends on the context.
@@ -140,6 +130,8 @@ This currently includes roles gridcell, columnheader, row, rowheader, focusable 
 
 **Open question**: How do we express this in the spec? Name streamlines content: true? Report name when focused: true? The latter is very AT centric and doesn't quite fit in the spec as it is now.
 
+Another edge case is `role="comment"`, which is currently classified as a document structure role (or container role, to use the terms in this wiki), but in practice frequently has managed focus in apps like Google Docs or Office Online. If we officially updated the comment role to support this usage, it would presumably also fall under this category.
+
 ### 4. Name prohibited
 There are some roles for which a name should never be specified and for which AT generally should not report the name.
 This is included for completeness.
@@ -154,7 +146,7 @@ The easiest way to solve this would be to prohibit explicit naming on headings, 
 
 **Open question**: Assuming we still want to support authors focusing the heading as part of a technique used to move the user's cursor within a document, how do we support the heading's content getting announced by screen readers on focus?.
 
-**Proposed rule**: name from author is prohibited on role heading, but investigate options to specify how to support focusable headings.
+**Proposed rule**: name from author is prohibited on role heading, but investigate options to specify how to support focusable headings such as allowing name from content but not name from author.
 
 ## References/prior discussion
 - [Woe-ARIA: The Surprisingly but Ridiculously Complicated World of aria-label/ledby](https://www.jantrid.net/2015/12/woe-aria-surprisingly-but-ridiculously.html)
