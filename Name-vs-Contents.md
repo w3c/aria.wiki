@@ -62,19 +62,27 @@ The rule could be that [where "Name From: contents" applies](https://w3c.github.
 Unfortunately, this is problematic for role=row and the various table cell roles; see use case 3 below.
 It's also problematic for some other cases discussed in the following sub-sections.
 
-**Proposed rule**: when the name is explicitly provided by the author (Name From: author), the name should always override the content reported to an AT user for roles button, checkbox, image, link, menuitem, menuitemcheckbox, menuitemradio, option, radio, switch, tab and treeitem.
+**Proposed rule**: when the name is explicitly provided by the author (Name From: author), the name should always override the content reported to an AT user for roles that fall under the following two categories:
+1. Widget roles that are NOT composite widget container roles or widget roles that allow nested interactives. This includes button, checkbox, link, menuitem, menuitemcheckbox, menuitemradio, option, radio, switch, tab and treeitem.
+2. `role="image"`, as a static role with replaced children.
 
 **Open question**: How do we express this in the spec? name overrides content: true?
 
 Note that some AT may wish to differentiate between Name From: author and Name From: content in order to implement this rule; e.g. to avoid the loss of semantic and formatting information when the name is computed from content.
 For AT that need this, this will require an accessibility API mechanism such as the explicit-name IA2 object attribute, which already exists but needs to be documented in the spec.
 
+**Open question**: Are there existing mechanisms in other APIs that enable differentiating name from author vs. contents?
+
 ### 2. Naming a container
 Sometimes, the name is clearly for the container and should always be reported, but it should not impact reporting of the content in any way.
 Examples include landmarks, grid, listbox and tree.
 In these cases, the AT should always report the name and provide access to the content.
 
-**Proposed rule**: AT should always report the name and provide access to the content for roles application, article, banner, combobox, complementary, contentinfo, directory, document, feed, figure, form, grid, group, list, listbox, main, menu, menubar, navigation, radiogroup, region, rowgroup, search, searchbox, sectionfooter, sectionheader, spinbutton, table, tablist, tabpanel, textbox, toolbar, tree and treegrid.
+**Proposed rule**: AT should always report the name and provide access to the content for roles that fall into the following two categories:
+1. Composite widget container roles such as listbox, tree, grid, or menu. This includes anything in the composite widget roles category in the ARIA spec.
+2. Static containers with name from: author such as main, navigation, or dialog.
+
+The above two categories should roughly correspond to the roles: application, article, banner, combobox, complementary, contentinfo, directory, document, feed, figure, form, grid, group, list, listbox, main, menu, menubar, navigation, radiogroup, region, rowgroup, search, searchbox, sectionfooter, sectionheader, spinbutton, table, tablist, tabpanel, textbox, toolbar, tree and treegrid.
 
 **Open question**: How do we express this in the spec?
 
@@ -84,10 +92,10 @@ In these cases, the AT should always report the name and provide access to the c
 Some containers, such as roles alert, alertdialog and dialog, might receive focus directly.
 When this happens, AT should report the name and the content, as well as providing access to the content.
 
-**Proposed rule**: For roles alert, alertdialog and dialog, the content should be associated using aria-describedby. AT should report both the name and description. aria-labelledby should not reference the content.
+**Proposed rule**: For roles alert, alertdialog and dialog, when focused authors should be advised to associated the text content using aria-describedby in most cases. AT should report both the name and description. aria-labelledby should not reference the content.
 
 #### 2.2. Other container which can be focused
-Some containers, such as role=comment, might receive focus.
+Some containers, such as role=comment, might receive focus based on current usage and convention.
 However, it's unclear why these might need a name which is separate from their content.
 
 **Proposed rule**: name from author is prohibited on role comment, but it still calculates name from content.
@@ -102,7 +110,7 @@ However, which one gets reported depends on the context.
 Examples include social media posts and chat messages.
 In these cases, a user might wish to quickly navigate through the items (e.g. with the arrow keys), reading the most efficient version of the information.
 However, they might then wish to inspect more deeply, at which point the semantics and formatting information become relevant.
-This is perhaps the most controversial use case, but it can have a significant impact on a user's efficiency in daily usage.
+This is perhaps the most controversial and unsupported use case, but it can have a significant impact on a user's efficiency in daily usage.
 
 For example:
 
@@ -123,10 +131,12 @@ One solution could be that AT report the name when the element receives focus, b
 
 Currently, NVDA supports this for focusable rows and gridcells.
 However, a grid isn't always the best fit for this pattern.
-Listitem is a commonly suggested role here, but listitem isn't meant to be interactive.
-The [interactive lists](https://github.com/w3c/aria/issues/2036) [proposal](https://github.com/w3c/aria/wiki/Proposal:-Interactive-Lists) could be part of the solution.
+Focusable articles within a feed is another managed focus widget role that fits within this category. Listitem is also a commonly suggested role here, but listitem isn't meant to be interactive.
+The [interactive lists](https://github.com/w3c/aria/issues/2036) [proposal](https://github.com/w3c/aria/wiki/Proposal:-Interactive-Lists) would officially add it as a widget role supporting flow and interactive descendants.
 
-**Proposed rule**: AT should report the name when focused, but allow separate inspection of the content, for roles cell, columnheader, gridcell, row and rowheader, plus interactive lists, plus focusable article within feed.
+**Proposed rule**: AT should report the name when focused, but allow separate inspection of the content, for: widget roles that allow nested interactives and flow content, and any roles that support managed focus and allow nested interactives/flow content.
+
+This currently includes roles gridcell, columnheader, row, rowheader, focusable article within feed, and potentially listitem within an interactive list.
 
 **Open question**: How do we express this in the spec? Name streamlines content: true? Report name when focused: true? The latter is very AT centric and doesn't quite fit in the spec as it is now.
 
@@ -140,13 +150,11 @@ Currently, headings can be explicitly named by the author.
 However, headings often contain interactive controls such as buttons and links which should not be overridden.
 Various AT have tried to work around this, but it's still rather confusing to users.
 
-The easiest way to solve this would be to prohibit explicit naming on headings.
-However, it's unclear whether there are any good use cases for overriding a heading's content.
-We still want the heading to get name from contents so that it will be reported if the heading ets focus, since this technique can be used to move the user's cursor within a document.
+The easiest way to solve this would be to prohibit explicit naming on headings, as suggested, discussed, and agreed upon in [#1800](https://github.com/w3c/aria/issues/1800.)
 
-**Proposed rule**: name from author is prohibited on role heading, but it still calculates name from content.
+**Open question**: Assuming we still want to support authors focusing the heading as part of a technique used to move the user's cursor within a document, how do we support the heading's content getting announced by screen readers on focus?.
 
-**Open question**: Are there any good use cases for overriding a heading's content?
+**Proposed rule**: name from author is prohibited on role heading, but investigate options to specify how to support focusable headings.
 
 ## References/prior discussion
 - [Woe-ARIA: The Surprisingly but Ridiculously Complicated World of aria-label/ledby](https://www.jantrid.net/2015/12/woe-aria-surprisingly-but-ridiculously.html)
